@@ -102,6 +102,21 @@ export async function fetchTaskBySlug(slug: string): Promise<TaskDetails | null>
   }
 }
 
+export async function revealTaskAnswer(
+  taskId: string,
+  wrongAttempts: number,
+): Promise<string | null> {
+  const { data, error } = await getSupabase().rpc('reveal_task_answer', {
+    p_task_id: taskId,
+    p_wrong_attempts: wrongAttempts,
+  })
+
+  if (error) throw toAppError(error)
+
+  if (!isRecord(data)) return null
+  return typeof data.correct_answer === 'string' ? data.correct_answer : null
+}
+
 export async function checkTaskAnswer(taskId: string, answer: string): Promise<AnswerCheckResult> {
   const { data, error } = await getSupabase().rpc('check_task_answer', {
     task_id: taskId,

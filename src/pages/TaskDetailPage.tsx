@@ -2,7 +2,8 @@ import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useMutation, useQuery } from '@tanstack/react-query'
-import { ArrowLeft, CheckCircle2, XCircle } from 'lucide-react'
+import { ArrowLeft, CheckCircle2, Eye, XCircle } from 'lucide-react'
+import { toast } from 'sonner'
 import { PageHeader } from '@/components/common/PageHeader'
 import { PageSkeleton } from '@/components/common/Skeletons'
 import { ErrorState } from '@/components/common/ErrorState'
@@ -20,7 +21,11 @@ import {
   DIFFICULTY_LABELS,
 } from '@/features/tasks/task-labels'
 import { queryKeys } from '@/services/queryKeys'
-import { checkTaskAnswer, fetchTaskBySlug } from '@/services/tasks.service'
+import {
+  checkTaskAnswer,
+  fetchTaskBySlug,
+  revealTaskAnswer,
+} from '@/services/tasks.service'
 import { toAppError } from '@/services/errors'
 import { resolveAssetUrl } from '@/lib/assets'
 import type { AnswerCheckResult, TaskDetails } from '@/types/api'
@@ -89,11 +94,30 @@ function TaskDetailContent({ task }: { task: TaskDetails }) {
   const [answer, setAnswer] = useState('')
   const [validationError, setValidationError] = useState<string | null>(null)
   const [result, setResult] = useState<AnswerCheckResult | null>(null)
+  const [wrongAttempts, setWrongAttempts] = useState(0)
+  const [revealedAnswer, setRevealedAnswer] = useState<string | null>(null)
   const imageUrl = resolveAssetUrl(task.imageUrl)
 
   const checkMutation = useMutation({
     mutationFn: (value: string) => checkTaskAnswer(task.id, value),
-    onSuccess: (data) => setResult(data),
+    onSuccess: (data) => {
+      setResult(data)
+      if (!data.isCorrect) {
+        setWrongAttempts((count) => count + 1)
+      }
+    },
+  })
+
+  const revealMutation = useMutation({
+    mutationFn: () => revealTaskAnswer(task.id, wrongAttempts),
+    onSuccess: (value) => {
+      if (value) {
+        setRevealedAnswer(value)
+      } else {
+        toast.error('Не удалось показать ответ. Попробуйте ещё раз.')
+      }
+    },
+    onError: (error) => toast.error(toAppError(error).message),
   })
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
@@ -199,7 +223,38 @@ function TaskDetailContent({ task }: { task: TaskDetails }) {
                 {result && !result.isCorrect ? (
                   <div className="flex items-start gap-2 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800 dark:border-red-900/40 dark:bg-red-950/30 dark:text-red-200">
                     <XCircle className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-                    <p>Ответ неверный. Проверьте вычисления и попробуйте снова.</p>
+                    <div className="space-y-1">
+                      <p>Ответ неверный. Проверьте вычисления и попробуйте снова.</p>
+                      {!isSolved && !revealedAnswer && wrongAttempts < 3 ? (
+                        <p className="text-xs">
+                          До показа ответа осталось попыток: {3 - wrongAttempts}.
+                        </p>
+                      ) : null}
+                    </div>
+                  </div>
+                ) : null}
+
+                {!isSolved && wrongAttempts >= 3 && !revealedAnswer ? (
+                  <Button
+                    type="button"
+                    variant="outline"
+                    onClick={() => revealMutation.mutate()}
+                    disabled={revealMutation.isPending}
+                  >
+                    <Eye aria-hidden="true" />
+                    {revealMutation.isPending ? 'Показываем…' : 'Показать ответ'}
+                  </Button>
+                ) : null}
+
+                {revealedAnswer && !isSolved ? (
+                  <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900 dark:border-amber-900/40 dark:bg-amber-950/30 dark:text-amber-200">
+                    <p>
+                      Правильный ответ:{' '}
+                      <span className="font-semibold">{revealedAnswer}</span>
+                    </p>
+                    <p className="mt-1 text-xs opacity-80">
+                      Введите его в поле выше, чтобы открыть решение.
+                    </p>
                   </div>
                 ) : null}
 

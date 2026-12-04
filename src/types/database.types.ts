@@ -922,6 +922,10 @@ export type Database = {
         Returns: undefined
       }
       normalize_answer: { Args: { value: string }; Returns: string }
+      reveal_task_answer: {
+        Args: { p_task_id: string; p_wrong_attempts: number }
+        Returns: Json
+      }
       search_tasks: {
         Args: {
           p_difficulty?: Database["public"]["Enums"]["task_difficulty"]

@@ -27,4 +27,7 @@ export const queryKeys = {
   blitzMatch: (matchId: string) => ['blitz-match', matchId] as const,
   blitzMatches: () => ['blitz-matches'] as const,
   blitzQueue: () => ['blitz-queue'] as const,
+  statisticsOverview: () => ['statistics-overview'] as const,
+  statisticsTaskNumbers: () => ['statistics-task-numbers'] as const,
+  achievements: () => ['achievements'] as const,
 }

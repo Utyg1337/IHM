@@ -865,6 +865,17 @@ export type Database = {
       enter_blitz_queue: { Args: Record<PropertyKey, never>; Returns: string }
       finish_practice_session: { Args: { p_session_id: string }; Returns: Json }
       get_blitz_match: { Args: { p_match_id: string }; Returns: Json }
+      get_my_achievements: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          code: string
+          description: string
+          earned: boolean
+          progress: number
+          target: number
+          title: string
+        }[]
+      }
       get_my_blitz_matches: {
         Args: { p_limit?: number }
         Returns: {
@@ -890,6 +901,17 @@ export type Database = {
         }[]
       }
       get_my_practice_stats: { Args: Record<PropertyKey, never>; Returns: Json }
+      get_my_statistics: { Args: Record<PropertyKey, never>; Returns: Json }
+      get_my_task_number_stats: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          accuracy: number
+          attempts: number
+          correct_attempts: number
+          solved_tasks: number
+          task_number: number
+        }[]
+      }
       get_practice_session: { Args: { p_session_id: string }; Returns: Json }
       is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       is_blitz_participant: { Args: { p_match_id: string }; Returns: boolean }

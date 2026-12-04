@@ -206,6 +206,39 @@ export type BlitzAnswerResult = {
   correctCount: number
 }
 
+export type StatisticsOverview = {
+  solvedTasks: number
+  attempts: number
+  correctAttempts: number
+  accuracy: number
+  practiceSessions: number
+  completedSessions: number
+  blitzMatches: number
+  blitzWins: number
+  blitzLosses: number
+  blitzDraws: number
+  blitzAnswered: number
+  blitzCorrect: number
+  activeDays: number
+}
+
+export type TaskNumberStat = {
+  taskNumber: number
+  attempts: number
+  correctAttempts: number
+  solvedTasks: number
+  accuracy: number
+}
+
+export type Achievement = {
+  code: string
+  title: string
+  description: string
+  progress: number
+  target: number
+  earned: boolean
+}
+
 export type BlitzMatchResult = 'win' | 'loss' | 'draw' | 'in_progress'
 
 export type BlitzMatchSummary = {

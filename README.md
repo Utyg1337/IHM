@@ -133,7 +133,8 @@ npm run content:check   # CI: последняя миграция должна �
 - `/practice/:sessionId` — задания, проверка ответа, решение после верного ответа,
   прогресс и досрочное завершение;
 - `/blitz` — быстрый поиск, приватная комната по коду и история матчей;
-- `/blitz/match/:matchId` — ожидание соперника, синхронные раунды, счёт и итоги.
+- `/blitz/match/:matchId` — ожидание соперника, синхронные раунды, счёт и итоги;
+- `/statistics` — сводная статистика, точность по номерам ЕГЭ и достижения.
 
 Практика: `start_practice_session`, `get_practice_session`, `submit_practice_answer`,
 `finish_practice_session`, `get_my_practice_stats`, `get_my_practice_sessions`.
@@ -142,6 +143,9 @@ npm run content:check   # CI: последняя миграция должна �
 `start_blitz_match`, `get_blitz_match` (лениво двигает раунды по серверному времени),
 `submit_blitz_answer` (проверка ответа, таймер и очки только на сервере),
 `get_my_blitz_matches`. Брошенные матчи без активности закрываются автоматически.
+
+Статистика: `get_my_statistics`, `get_my_task_number_stats`, `get_my_achievements`.
+Все агрегаты считаются на сервере по попыткам практики и ответам Блица.
 
 ## Авторизация
 

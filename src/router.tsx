@@ -14,6 +14,7 @@ const PracticeSetupPage = lazy(() => import('@/pages/PracticeSetupPage'))
 const PracticeSessionPage = lazy(() => import('@/pages/PracticeSessionPage'))
 const BlitzLobbyPage = lazy(() => import('@/pages/BlitzLobbyPage'))
 const BlitzMatchPage = lazy(() => import('@/pages/BlitzMatchPage'))
+const StatisticsPage = lazy(() => import('@/pages/StatisticsPage'))
 const ProfilePage = lazy(() => import('@/pages/ProfilePage'))
 const LoginPage = lazy(() => import('@/pages/LoginPage'))
 const RegisterPage = lazy(() => import('@/pages/RegisterPage'))
@@ -53,6 +54,7 @@ export const router = createBrowserRouter(
             { path: 'practice/:sessionId', element: <PracticeSessionPage /> },
             { path: 'blitz', element: <BlitzLobbyPage /> },
             { path: 'blitz/match/:matchId', element: <BlitzMatchPage /> },
+            { path: 'statistics', element: <StatisticsPage /> },
             { path: 'profile', element: <ProfilePage /> },
           ],
         },

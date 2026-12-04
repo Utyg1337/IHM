@@ -1,9 +1,9 @@
 import { useEffect } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { useForm } from 'react-hook-form'
-import { LogOut } from 'lucide-react'
+import { BarChart3, LogOut } from 'lucide-react'
 import { toast } from 'sonner'
 import { PageHeader } from '@/components/common/PageHeader'
 import { PageSkeleton } from '@/components/common/Skeletons'
@@ -120,7 +120,18 @@ function ProfileView({ userId, email }: { userId: string; email: string }) {
 
   return (
     <div className="mx-auto w-full max-w-5xl space-y-8 px-4 py-10">
-      <PageHeader title="Профиль" description="Личные данные и настройки аккаунта." />
+      <PageHeader
+        title="Профиль"
+        description="Личные данные и настройки аккаунта."
+        actions={
+          <Link to="/statistics">
+            <Button variant="outline">
+              <BarChart3 aria-hidden="true" />
+              Статистика и достижения
+            </Button>
+          </Link>
+        }
+      />
 
       <div className="grid gap-6 md:grid-cols-2">
         <Card>

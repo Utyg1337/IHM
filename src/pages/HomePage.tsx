@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { BookOpen, Library, Swords, Target, Trophy } from 'lucide-react'
+import { BarChart3, BookOpen, Library, Swords, Target, Trophy } from 'lucide-react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { buttonVariants } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -28,6 +28,12 @@ const FEATURES = [
     title: 'Блиц',
     description: 'Соревновательный режим: одинаковые задания, синхронные раунды, счёт.',
     to: '/blitz',
+  },
+  {
+    icon: BarChart3,
+    title: 'Статистика',
+    description: 'Точность по номерам ЕГЭ, прогресс практики и достижения.',
+    to: '/statistics',
   },
   {
     icon: Trophy,

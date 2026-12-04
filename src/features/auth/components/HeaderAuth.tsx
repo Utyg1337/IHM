@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
-import { ChevronDown, LogOut, UserRound } from 'lucide-react'
+import { BarChart3, ChevronDown, LogOut, UserRound } from 'lucide-react'
 import { toast } from 'sonner'
 import { Skeleton } from '@/components/ui/skeleton'
 import { cn } from '@/lib/utils'
@@ -104,6 +104,15 @@ export function HeaderAuth() {
             <UserRound className="size-4" aria-hidden="true" />
             Профиль
           </Link>
+          <Link
+            to="/statistics"
+            role="menuitem"
+            className="hover:bg-accent flex items-center gap-2 px-3 py-2 text-sm"
+            onClick={() => setOpen(false)}
+          >
+            <BarChart3 className="size-4" aria-hidden="true" />
+            Статистика
+          </Link>
           <button
             type="button"
             role="menuitem"
@@ -145,6 +154,11 @@ export function MobileAuthLinks({ onNavigate }: { onNavigate: () => void }) {
         <li>
           <NavLink to="/profile" onClick={onNavigate} className={mobileLinkClass}>
             Профиль
+          </NavLink>
+        </li>
+        <li>
+          <NavLink to="/statistics" onClick={onNavigate} className={mobileLinkClass}>
+            Статистика
           </NavLink>
         </li>
         <li>

@@ -39,10 +39,10 @@ export async function searchTasks(filters: TaskFilters = {}): Promise<TaskSearch
   const pageSize = filters.pageSize ?? 12
 
   const { data, error } = await getSupabase().rpc('search_tasks', {
-    p_query: filters.query?.trim() || null,
-    p_task_number: filters.taskNumber ?? null,
-    p_topic_slug: filters.topicSlug ?? null,
-    p_difficulty: filters.difficulty ?? null,
+    p_query: filters.query?.trim() || undefined,
+    p_task_number: filters.taskNumber ?? undefined,
+    p_topic_slug: filters.topicSlug ?? undefined,
+    p_difficulty: filters.difficulty ?? undefined,
     p_page: page,
     p_page_size: pageSize,
   })

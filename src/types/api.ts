@@ -1,4 +1,4 @@
-import type { AppRole, TaskAnswerType, TaskDifficulty } from './db'
+import type { AppRole, PracticeStatus, TaskAnswerType, TaskDifficulty } from './db'
 
 /** Данные профиля в том виде, в котором их использует интерфейс. */
 export type Profile = {
@@ -66,6 +66,58 @@ export type TaskDetails = TaskListItem & {
 export type AnswerCheckResult = {
   isCorrect: boolean
   solutionMd: string | null
+}
+
+/** Задание внутри тренировочной сессии. Решение приходит только после верного ответа. */
+export type PracticeTask = {
+  position: number
+  taskId: string
+  slug: string
+  taskNumber: number
+  difficulty: TaskDifficulty
+  statementMd: string
+  answerType: TaskAnswerType
+  imageUrl: string | null
+  source: string | null
+  isCorrect: boolean
+  attempts: number
+  solutionMd: string | null
+}
+
+export type PracticeSession = {
+  id: string
+  status: PracticeStatus
+  taskCount: number
+  solvedCount: number
+  createdAt: string
+  completedAt: string | null
+  tasks: PracticeTask[]
+}
+
+export type PracticeAnswerResult = {
+  isCorrect: boolean
+  alreadySolved: boolean
+  solutionMd: string | null
+  solvedCount: number
+  taskCount: number
+  sessionCompleted: boolean
+}
+
+export type PracticeStats = {
+  attempts: number
+  correctAttempts: number
+  solvedTasks: number
+  sessions: number
+  completedSessions: number
+}
+
+export type PracticeSessionSummary = {
+  id: string
+  status: PracticeStatus
+  taskCount: number
+  solvedCount: number
+  createdAt: string
+  completedAt: string | null
 }
 
 export type TheorySection = {

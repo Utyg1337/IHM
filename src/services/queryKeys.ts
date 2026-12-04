@@ -7,6 +7,7 @@ export type TaskSearchKey = {
   topicSlug: string | null
   difficulty: TaskDifficulty | null
   page: number
+  pageSize: number
 }
 
 export const queryKeys = {
@@ -20,4 +21,7 @@ export const queryKeys = {
   theorySection: (slug: string) => ['theory-section', slug] as const,
   theoryArticle: (sectionSlug: string, articleSlug: string) =>
     ['theory-article', sectionSlug, articleSlug] as const,
+  practiceSession: (sessionId: string) => ['practice-session', sessionId] as const,
+  practiceStats: () => ['practice-stats'] as const,
+  practiceSessions: () => ['practice-sessions'] as const,
 }

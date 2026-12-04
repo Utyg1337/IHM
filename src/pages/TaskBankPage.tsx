@@ -61,7 +61,14 @@ export default function TaskBankPage() {
   })
 
   const tasksQuery = useQuery({
-    queryKey: queryKeys.taskSearch({ query, taskNumber, topicSlug, difficulty, page }),
+    queryKey: queryKeys.taskSearch({
+      query,
+      taskNumber,
+      topicSlug,
+      difficulty,
+      page,
+      pageSize: PAGE_SIZE,
+    }),
     queryFn: () =>
       searchTasks({
         query,

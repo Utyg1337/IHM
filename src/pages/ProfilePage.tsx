@@ -15,6 +15,7 @@ import { Label } from '@/components/ui/label'
 import { FieldError } from '@/features/auth/components/AuthCard'
 import { useAuth } from '@/features/auth/auth-context'
 import { profileFormSchema, type ProfileFormValues } from '@/features/auth/validation'
+import { PracticeSummary } from '@/features/practice/PracticeSummary'
 import { fetchProfile, updateProfile } from '@/services/profile.service'
 import { queryKeys } from '@/services/queryKeys'
 import { toAppError } from '@/services/errors'
@@ -191,6 +192,8 @@ function ProfileView({ userId, email }: { userId: string; email: string }) {
           </CardContent>
         </Card>
       </div>
+
+      <PracticeSummary />
     </div>
   )
 }

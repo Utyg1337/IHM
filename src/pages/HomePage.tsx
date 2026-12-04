@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { BookOpen, Library, Swords, Trophy } from 'lucide-react'
+import { BookOpen, Library, Swords, Target, Trophy } from 'lucide-react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { buttonVariants } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -16,6 +16,12 @@ const FEATURES = [
     title: 'База заданий',
     description: 'Каталог задач с фильтрацией по номеру ЕГЭ, теме и уровню сложности.',
     to: '/tasks',
+  },
+  {
+    icon: Target,
+    title: 'Практика',
+    description: 'Тренировочные сессии с проверкой ответов и сохранением прогресса.',
+    to: '/practice',
   },
   {
     icon: Swords,
@@ -48,6 +54,9 @@ export default function HomePage() {
           </Link>
           <Link to="/tasks" className={cn(buttonVariants({ variant: 'outline', size: 'lg' }))}>
             Открыть каталог заданий
+          </Link>
+          <Link to="/practice" className={cn(buttonVariants({ variant: 'outline', size: 'lg' }))}>
+            Начать тренировку
           </Link>
         </div>
       </section>

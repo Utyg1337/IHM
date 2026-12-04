@@ -39,6 +39,98 @@ export type Database = {
   }
   public: {
     Tables: {
+      practice_session_tasks: {
+        Row: {
+          attempts: number
+          first_answered_at: string | null
+          is_correct: boolean
+          position: number
+          session_id: string
+          solved_at: string | null
+          task_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          attempts?: number
+          first_answered_at?: string | null
+          is_correct?: boolean
+          position: number
+          session_id: string
+          solved_at?: string | null
+          task_id: string
+        }
+        Update: {
+          attempts?: number
+          first_answered_at?: string | null
+          is_correct?: boolean
+          position?: number
+          session_id?: string
+          solved_at?: string | null
+          task_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "practice_session_tasks_session_id_fkey"
+            columns: ["session_id"]
+            isOneToOne: false
+            referencedRelation: "practice_sessions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "practice_session_tasks_task_id_fkey"
+            columns: ["task_id"]
+            isOneToOne: false
+            referencedRelation: "tasks"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      practice_sessions: {
+        Row: {
+          completed_at: string | null
+          created_at: string
+          id: string
+          solved_count: number
+          status: Database["public"]["Enums"]["practice_status"]
+          task_count: number
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          completed_at?: string | null
+          created_at?: string
+          id?: string
+          solved_count?: number
+          status?: Database["public"]["Enums"]["practice_status"]
+          task_count: number
+          user_id: string
+        }
+        Update: {
+          completed_at?: string | null
+          created_at?: string
+          id?: string
+          solved_count?: number
+          status?: Database["public"]["Enums"]["practice_status"]
+          task_count?: number
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "practice_sessions_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "practice_sessions_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       profiles: {
         Row: {
           avatar_url: string | null
@@ -96,6 +188,66 @@ export type Database = {
             columns: ["task_id"]
             isOneToOne: true
             referencedRelation: "tasks"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      task_attempts: {
+        Row: {
+          answer: string
+          created_at: string
+          id: string
+          is_correct: boolean
+          session_id: string | null
+          task_id: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          answer: string
+          created_at?: string
+          id?: string
+          is_correct: boolean
+          session_id?: string | null
+          task_id: string
+          user_id: string
+        }
+        Update: {
+          answer?: string
+          created_at?: string
+          id?: string
+          is_correct?: boolean
+          session_id?: string | null
+          task_id?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "task_attempts_session_id_fkey"
+            columns: ["session_id"]
+            isOneToOne: false
+            referencedRelation: "practice_sessions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "task_attempts_task_id_fkey"
+            columns: ["task_id"]
+            isOneToOne: false
+            referencedRelation: "tasks"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "task_attempts_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "task_attempts_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
             referencedColumns: ["id"]
           },
         ]
@@ -440,36 +592,69 @@ export type Database = {
       }
     }
     Functions: {
+      answers_match: {
+        Args: { expected: string; given: string }
+        Returns: boolean
+      }
       check_task_answer: {
         Args: { answer: string; task_id: string }
         Returns: Json
       }
+      finish_practice_session: { Args: { p_session_id: string }; Returns: Json }
+      get_my_practice_sessions: {
+        Args: { p_limit?: number }
+        Returns: {
+          completed_at: string
+          created_at: string
+          id: string
+          solved_count: number
+          status: Database["public"]["Enums"]["practice_status"]
+          task_count: number
+        }[]
+      }
+      get_my_practice_stats: { Args: Record<PropertyKey, never>; Returns: Json }
+      get_practice_session: { Args: { p_session_id: string }; Returns: Json }
       is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       is_username_available: { Args: { candidate: string }; Returns: boolean }
+      normalize_answer: { Args: { value: string }; Returns: string }
       search_tasks: {
         Args: {
-          p_difficulty?: Database["public"]["Enums"]["task_difficulty"] | null
-          p_page?: number | null
-          p_page_size?: number | null
-          p_query?: string | null
-          p_task_number?: number | null
-          p_topic_slug?: string | null
+          p_difficulty?: Database["public"]["Enums"]["task_difficulty"]
+          p_page?: number
+          p_page_size?: number
+          p_query?: string
+          p_task_number?: number
+          p_topic_slug?: string
         }
         Returns: {
           difficulty: Database["public"]["Enums"]["task_difficulty"]
           id: string
-          image_url: string | null
+          image_url: string
           slug: string
-          source: string | null
+          source: string
           statement_md: string
           task_number: number
           topics: Json
           total_count: number
         }[]
       }
+      start_practice_session: {
+        Args: {
+          p_difficulty?: Database["public"]["Enums"]["task_difficulty"]
+          p_size?: number
+          p_task_number?: number
+          p_topic_slug?: string
+        }
+        Returns: string
+      }
+      submit_practice_answer: {
+        Args: { p_answer: string; p_session_id: string; p_task_id: string }
+        Returns: Json
+      }
     }
     Enums: {
       app_role: "student" | "teacher" | "admin"
+      practice_status: "active" | "completed" | "abandoned"
       task_answer_type: "integer" | "decimal" | "fraction" | "text"
       task_difficulty: "basic" | "advanced" | "expert"
     }
@@ -516,11 +701,11 @@ export type TablesInsert<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -541,11 +726,11 @@ export type TablesUpdate<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -566,11 +751,11 @@ export type Enums<
   DefaultSchemaEnumNameOrOptions extends
     | keyof DefaultSchema["Enums"]
     | { schema: keyof DatabaseWithoutInternals },
-  EnumName extends DefaultSchemaEnumNameOrOptions extends {
+  EnumName extends (DefaultSchemaEnumNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaEnumNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -583,11 +768,11 @@ export type CompositeTypes<
   PublicCompositeTypeNameOrOptions extends
     | keyof DefaultSchema["CompositeTypes"]
     | { schema: keyof DatabaseWithoutInternals },
-  CompositeTypeName extends PublicCompositeTypeNameOrOptions extends {
+  CompositeTypeName extends (PublicCompositeTypeNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"]
-    : never = never,
+    : never) = never,
 > = PublicCompositeTypeNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -603,6 +788,7 @@ export const Constants = {
   public: {
     Enums: {
       app_role: ["student", "teacher", "admin"],
+      practice_status: ["active", "completed", "abandoned"],
       task_answer_type: ["integer", "decimal", "fraction", "text"],
       task_difficulty: ["basic", "advanced", "expert"],
     },

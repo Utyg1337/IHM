@@ -37,8 +37,6 @@ export const router = createBrowserRouter(
         { path: 'theory/:section/:topic', element: <TheoryArticlePage /> },
         { path: 'tasks', element: <TaskBankPage /> },
         { path: 'tasks/:taskId', element: <TaskDetailPage /> },
-        { path: 'practice', element: <PracticeSetupPage /> },
-        { path: 'practice/:sessionId', element: <PracticeSessionPage /> },
         { path: 'blitz', element: <BlitzLobbyPage /> },
         { path: 'blitz/match/:matchId', element: <BlitzMatchPage /> },
         { path: 'reset-password', element: <ResetPasswordPage /> },
@@ -52,7 +50,11 @@ export const router = createBrowserRouter(
         },
         {
           element: <ProtectedRoute />,
-          children: [{ path: 'profile', element: <ProfilePage /> }],
+          children: [
+            { path: 'practice', element: <PracticeSetupPage /> },
+            { path: 'practice/:sessionId', element: <PracticeSessionPage /> },
+            { path: 'profile', element: <ProfilePage /> },
+          ],
         },
         { path: '*', element: <NotFoundPage /> },
       ],

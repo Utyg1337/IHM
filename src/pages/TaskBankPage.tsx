@@ -22,6 +22,7 @@ import { queryKeys } from '@/services/queryKeys'
 import { fetchTopics } from '@/services/topics.service'
 import { searchTasks } from '@/services/tasks.service'
 import { toAppError } from '@/services/errors'
+import { resolveAssetUrl } from '@/lib/assets'
 import type { TaskDifficulty } from '@/types/db'
 
 const PAGE_SIZE = 12
@@ -221,6 +222,14 @@ export default function TaskBankPage() {
           {tasksQuery.data?.items.map((task) => (
             <Card key={task.id} className="flex h-full flex-col">
               <CardHeader className="gap-3">
+                {task.imageUrl ? (
+                  <img
+                    src={resolveAssetUrl(task.imageUrl) ?? undefined}
+                    alt={`Иллюстрация к заданию ${task.taskNumber}`}
+                    className="h-32 w-full rounded-md border bg-white object-contain"
+                    loading="lazy"
+                  />
+                ) : null}
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <Badge variant="secondary">Задание {task.taskNumber}</Badge>
                   <Badge variant={DIFFICULTY_BADGE[task.difficulty]}>

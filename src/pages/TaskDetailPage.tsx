@@ -22,6 +22,7 @@ import {
 import { queryKeys } from '@/services/queryKeys'
 import { checkTaskAnswer, fetchTaskBySlug } from '@/services/tasks.service'
 import { toAppError } from '@/services/errors'
+import { resolveAssetUrl } from '@/lib/assets'
 import type { AnswerCheckResult, TaskDetails } from '@/types/api'
 
 export default function TaskDetailPage() {
@@ -88,6 +89,7 @@ function TaskDetailContent({ task }: { task: TaskDetails }) {
   const [answer, setAnswer] = useState('')
   const [validationError, setValidationError] = useState<string | null>(null)
   const [result, setResult] = useState<AnswerCheckResult | null>(null)
+  const imageUrl = resolveAssetUrl(task.imageUrl)
 
   const checkMutation = useMutation({
     mutationFn: (value: string) => checkTaskAnswer(task.id, value),
@@ -145,10 +147,10 @@ function TaskDetailContent({ task }: { task: TaskDetails }) {
             </CardHeader>
             <CardContent>
               <RichText>{task.statementMd}</RichText>
-              {task.imageUrl ? (
+              {imageUrl ? (
                 <img
-                  src={task.imageUrl}
-                  alt="Иллюстрация к заданию"
+                  src={imageUrl}
+                  alt={`Иллюстрация к заданию ${task.taskNumber}`}
                   className="mt-4 max-w-full rounded-lg border"
                   loading="lazy"
                 />

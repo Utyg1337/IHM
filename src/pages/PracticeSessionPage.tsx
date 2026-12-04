@@ -27,6 +27,7 @@ import {
   submitPracticeAnswer,
 } from '@/services/practice.service'
 import { toAppError } from '@/services/errors'
+import { resolveAssetUrl } from '@/lib/assets'
 import type { PracticeAnswerResult, PracticeSession, PracticeTask } from '@/types/api'
 
 export default function PracticeSessionPage() {
@@ -367,9 +368,9 @@ function PracticeTaskCard({
           <RichText>{task.statementMd}</RichText>
           {task.imageUrl ? (
             <img
-              src={task.imageUrl}
-              alt="Иллюстрация к заданию"
-              className="mt-4 max-w-full rounded-lg border"
+              src={resolveAssetUrl(task.imageUrl) ?? undefined}
+              alt={`Иллюстрация к заданию ${task.taskNumber}`}
+              className="mt-4 max-w-full rounded-lg border bg-white"
               loading="lazy"
             />
           ) : null}

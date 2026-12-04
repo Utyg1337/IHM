@@ -8,6 +8,7 @@
       "answerType": "integer",
       "correctAnswer": "27",
       "solutionMd": "Объём куба равен кубу длины ребра:\n\n$$\nV=a^3=3^3=27.\n$$\n\n**Ответ:** 27.",
+      "imageUrl": "/images/tasks/stereometry-cube.svg",
       "source": "Авторская тренировочная задача по теме «Стереометрия»",
       "isPublished": true,
       "topics": [
@@ -29,6 +30,7 @@
       "answerType": "integer",
       "correctAnswer": "24",
       "solutionMd": "Объём прямоугольного параллелепипеда равен произведению трёх измерений:\n\n$$\nV=abc=2\\cdot 3\\cdot 4=24.\n$$\n\n**Ответ:** 24.",
+      "imageUrl": "/images/tasks/stereometry-box.svg",
       "source": "Авторская тренировочная задача по теме «Стереометрия»",
       "isPublished": true,
       "topics": [
@@ -50,6 +52,7 @@
       "answerType": "integer",
       "correctAnswer": "20",
       "solutionMd": "Объём цилиндра вычисляется по формуле $V=\\pi R^2h$. Тогда\n\n$$\n\\frac{V}{\\pi}=R^2h=2^2\\cdot 5=20.\n$$\n\n**Ответ:** 20.",
+      "imageUrl": "/images/tasks/stereometry-cylinder.svg",
       "source": "Авторская тренировочная задача по теме «Стереометрия»",
       "isPublished": true,
       "topics": [
@@ -71,6 +74,7 @@
       "answerType": "integer",
       "correctAnswer": "60",
       "solutionMd": "Площадь основания равна $6^2=36$. Объём пирамиды:\n\n$$\nV=\\frac13 S_{\\text{осн}}\\cdot h=\\frac13\\cdot 36\\cdot 5=60.\n$$\n\n**Ответ:** 60.",
+      "imageUrl": "/images/tasks/stereometry-pyramid-volume.svg",
       "source": "Авторская тренировочная задача по теме «Стереометрия»",
       "isPublished": true,
       "topics": [
@@ -92,6 +96,7 @@
       "answerType": "integer",
       "correctAnswer": "60",
       "solutionMd": "Боковая поверхность правильной пирамиды состоит из четырёх равных равнобедренных треугольников. Площадь одного треугольника:\n\n$$\nS_1=\\frac12\\cdot 6\\cdot 5=15.\n$$\n\nТогда площадь боковой поверхности:\n\n$$\nS_{\\text{бок}}=4S_1=4\\cdot 15=60.\n$$\n\n**Ответ:** 60.",
+      "imageUrl": "/images/tasks/stereometry-pyramid-apothem.svg",
       "source": "Авторская тренировочная задача по теме «Стереометрия»",
       "isPublished": true,
       "topics": [
@@ -113,6 +118,7 @@
       "answerType": "integer",
       "correctAnswer": "30",
       "solutionMd": "Боковая поверхность правильной треугольной призмы состоит из трёх равных прямоугольников со сторонами 2 и 5. Площадь одного прямоугольника:\n\n$$\nS_1=2\\cdot 5=10.\n$$\n\nТогда площадь боковой поверхности:\n\n$$\nS_{\\text{бок}}=3S_1=3\\cdot 10=30.\n$$\n\n**Ответ:** 30.",
+      "imageUrl": "/images/tasks/stereometry-prism.svg",
       "source": "Авторская тренировочная задача по теме «Стереометрия»",
       "isPublished": true,
       "topics": [

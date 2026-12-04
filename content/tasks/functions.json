@@ -8,6 +8,7 @@
       "answerType": "integer",
       "correctAnswer": "2",
       "solutionMd": "На оси абсцисс ордината равна нулю. Подставим $y=0$:\n\n$$\n0=3x-6,\\qquad 3x=6,\\qquad x=2.\n$$\n\n**Ответ:** 2.",
+      "imageUrl": "/images/tasks/functions-line-axis.svg",
       "source": "Авторская тренировочная задача по теме «Функции и графики»",
       "isPublished": true,
       "topics": [
@@ -29,6 +30,7 @@
       "answerType": "integer",
       "correctAnswer": "2",
       "solutionMd": "В точке пересечения значения функций равны:\n\n$$\n2x+1=-x+7.\n$$\n\nПеренесём слагаемые:\n\n$$\n3x=6,\\qquad x=2.\n$$\n\n**Ответ:** 2.",
+      "imageUrl": "/images/tasks/functions-two-lines.svg",
       "source": "Авторская тренировочная задача по теме «Функции и графики»",
       "isPublished": true,
       "topics": [
@@ -50,6 +52,7 @@
       "answerType": "integer",
       "correctAnswer": "5",
       "solutionMd": "На оси абсцисс $y=0$, поэтому нужно решить уравнение\n\n$$\nx^2-5x+6=0.\n$$\n\nПо теореме Виета сумма корней равна коэффициенту при $x$ с противоположным знаком:\n\n$$\nx_1+x_2=5.\n$$\n\nКорни равны 2 и 3, их сумма действительно равна 5.\n\n**Ответ:** 5.",
+      "imageUrl": "/images/tasks/functions-parabola.svg",
       "source": "Авторская тренировочная задача по теме «Функции и графики»",
       "isPublished": true,
       "topics": [

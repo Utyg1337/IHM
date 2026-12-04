@@ -46,6 +46,16 @@ const taskTopicSchema = z.object({
   isPrimary: z.boolean().default(false),
 })
 
+const imageUrlSchema = z
+  .string()
+  .trim()
+  .max(1000)
+  .refine(
+    (value) =>
+      /^https?:\/\//i.test(value) || /^\/[A-Za-z0-9/_.-]+$/.test(value),
+    'imageUrl: нужен http(s)-URL или путь от корня сайта',
+  )
+
 const taskSchema = z.object({
   slug: slugSchema,
   taskNumber: z.number().int().min(1).max(19),
@@ -54,7 +64,7 @@ const taskSchema = z.object({
   answerType: z.enum(['integer', 'decimal', 'fraction', 'text']),
   correctAnswer: z.string().trim().min(1).max(200),
   solutionMd: z.string().trim().min(1).max(20000),
-  imageUrl: z.string().url().max(1000).nullable().default(null),
+  imageUrl: imageUrlSchema.nullable().default(null),
   source: z.string().trim().max(300).nullable().default(null),
   isPublished: z.boolean().default(true),
   topics: z.array(taskTopicSchema).min(1),

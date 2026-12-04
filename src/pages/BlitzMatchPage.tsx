@@ -28,6 +28,7 @@ import {
   submitBlitzAnswer,
 } from '@/services/blitz.service'
 import { toAppError } from '@/services/errors'
+import { resolveAssetUrl } from '@/lib/assets'
 import type {
   BlitzActiveRound,
   BlitzFinishedRound,
@@ -405,9 +406,9 @@ function ActiveRound({
           <RichText>{round.task.statementMd}</RichText>
           {round.task.imageUrl ? (
             <img
-              src={round.task.imageUrl}
-              alt="Иллюстрация к заданию"
-              className="mt-4 max-w-full rounded-lg border"
+              src={resolveAssetUrl(round.task.imageUrl) ?? undefined}
+              alt={`Иллюстрация к заданию ${round.task.taskNumber}`}
+              className="mt-4 max-w-full rounded-lg border bg-white"
               loading="lazy"
             />
           ) : null}

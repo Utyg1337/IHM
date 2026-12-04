@@ -8,6 +8,7 @@
       "answerType": "integer",
       "correctAnswer": "-11",
       "solutionMd": "Скалярное произведение векторов, заданных координатами, равно сумме произведений одноимённых координат:\n\n$$\n\\vec a\\cdot\\vec b=3\\cdot(-1)+(-2)\\cdot 4=-3-8=-11.\n$$\n\n**Ответ:** −11.",
+      "imageUrl": "/images/tasks/vectors-dot-product.svg",
       "source": "Авторская тренировочная задача по теме «Векторы»",
       "isPublished": true,
       "topics": [
@@ -29,6 +30,7 @@
       "answerType": "integer",
       "correctAnswer": "6",
       "solutionMd": "Скалярное произведение выражается через длины векторов и угол между ними:\n\n$$\n\\vec a\\cdot\\vec b=|\\vec a|\\cdot|\\vec b|\\cdot\\cos\\varphi\n=3\\cdot 4\\cdot\\cos 60^\\circ\n=12\\cdot\\frac12=6.\n$$\n\n**Ответ:** 6.",
+      "imageUrl": "/images/tasks/vectors-angle.svg",
       "source": "Авторская тренировочная задача по теме «Векторы»",
       "isPublished": true,
       "topics": [
@@ -50,6 +52,7 @@
       "answerType": "integer",
       "correctAnswer": "5",
       "solutionMd": "Длина вектора с координатами $(x;y)$ равна $\\sqrt{x^2+y^2}$:\n\n$$\n|\\vec a|=\\sqrt{3^2+4^2}=\\sqrt{9+16}=\\sqrt{25}=5.\n$$\n\n**Ответ:** 5.",
+      "imageUrl": "/images/tasks/vectors-length.svg",
       "source": "Авторская тренировочная задача по теме «Векторы»",
       "isPublished": true,
       "topics": [

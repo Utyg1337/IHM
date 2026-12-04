@@ -134,6 +134,7 @@
       "answerType": "integer",
       "correctAnswer": "3",
       "solutionMd": "Угловой коэффициент касательной равен значению производной в точке касания. Найдём производную:\n\n$$\nf'(x)=3x^2.\n$$\n\nТогда\n\n$$\nk=f'(1)=3\\cdot 1^2=3.\n$$\n\n**Ответ:** 3.",
+      "imageUrl": "/images/tasks/derivative-tangent.svg",
       "source": "Авторская тренировочная задача по теме «Производная»",
       "isPublished": true,
       "topics": [

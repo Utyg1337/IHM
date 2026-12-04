@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img">
+  <rect width="400" height="300" fill="#ffffff"/>
+  
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  
+  <style>
+    .line { fill: none; stroke: #1e293b; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { fill: none; stroke: #64748b; stroke-width: 1.6; stroke-dasharray: 5 5; stroke-linecap: round; }
+    .accent { fill: none; stroke: #2563eb; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .red { fill: none; stroke: #dc2626; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .poly { fill: #dbeafe; stroke: #1e293b; stroke-width: 2.5; stroke-linejoin: round; }
+    .poly2 { fill: #e0f2fe; stroke: #1e293b; stroke-width: 2.5; stroke-linejoin: round; }
+    .dot { fill: #dc2626; stroke: #dc2626; stroke-width: 1; }
+    .label { font: 16px Arial, Helvetica, sans-serif; fill: #0f172a; }
+    .small { font: 13px Arial, Helvetica, sans-serif; fill: #475569; }
+    .axis { fill: none; stroke: #64748b; stroke-width: 1.6; marker-end: url(#arrow); }
+  </style>
+
+  
+    <path class="axis" d="M40,260 L370,260"/>
+    <path class="axis" d="M60,285 L60,20"/>
+    <path class="accent" d="M20,220 L320,60"/>
+    <path class="red" d="M20,60 L320,220"/>
+    <circle class="dot" cx="170" cy="140" r="4"/>
+    <text class="small" x="178" y="132">A</text>
+    <text class="small" x="86" y="46">y = −x + 7</text>
+    <text class="small" x="248" y="46">y = 2x + 1</text>
+    <text class="small" x="352" y="278">x</text>
+    <text class="small" x="66" y="30">y</text>
+  
+</svg>

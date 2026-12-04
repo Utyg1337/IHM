@@ -8,6 +8,7 @@
       "answerType": "integer",
       "correctAnswer": "15",
       "solutionMd": "По теореме Пифагора квадрат гипотенузы равен сумме квадратов катетов:\n\n$$\nc^2=9^2+12^2=81+144=225.\n$$\n\nОтсюда $c=15$.\n\n**Ответ:** 15.",
+      "imageUrl": "/images/tasks/planimetry-right-triangle-hypotenuse.svg",
       "source": "Авторская тренировочная задача по теме «Планиметрия»",
       "isPublished": true,
       "topics": [
@@ -29,6 +30,7 @@
       "answerType": "integer",
       "correctAnswer": "84",
       "solutionMd": "Найдём полупериметр:\n\n$$\np=\\frac{13+14+15}{2}=21.\n$$\n\nПо формуле Герона:\n\n$$\nS=\\sqrt{p(p-a)(p-b)(p-c)}\n=\\sqrt{21\\cdot 8\\cdot 7\\cdot 6}\n=\\sqrt{7056}=84.\n$$\n\n**Ответ:** 84.",
+      "imageUrl": "/images/tasks/planimetry-heron-area.svg",
       "source": "Авторская тренировочная задача по теме «Планиметрия»",
       "isPublished": true,
       "topics": [
@@ -50,6 +52,7 @@
       "answerType": "integer",
       "correctAnswer": "2",
       "solutionMd": "Гипотенуза треугольника равна\n\n$$\nc=\\sqrt{6^2+8^2}=\\sqrt{100}=10.\n$$\n\nДля прямоугольного треугольника радиус вписанной окружности вычисляется по формуле\n\n$$\nr=\\frac{a+b-c}{2}=\\frac{6+8-10}{2}=2.\n$$\n\n**Ответ:** 2.",
+      "imageUrl": "/images/tasks/planimetry-inradius.svg",
       "source": "Авторская тренировочная задача по теме «Планиметрия»",
       "isPublished": true,
       "topics": [
@@ -71,6 +74,7 @@
       "answerType": "integer",
       "correctAnswer": "32",
       "solutionMd": "Площадь трапеции равна произведению полусуммы оснований на высоту:\n\n$$\nS=\\frac{a+b}{2}\\cdot h=\\frac{6+10}{2}\\cdot 4=8\\cdot 4=32.\n$$\n\n**Ответ:** 32.",
+      "imageUrl": "/images/tasks/planimetry-trapezoid-area.svg",
       "source": "Авторская тренировочная задача по теме «Планиметрия»",
       "isPublished": true,
       "topics": [
@@ -92,6 +96,7 @@
       "answerType": "integer",
       "correctAnswer": "30",
       "solutionMd": "Пусть $R$ — радиус окружности, а $\\alpha$ — центральный угол, опирающийся на данную хорду. Тогда\n\n$$\n2R\\sin\\frac{\\alpha}{2}=R,\n\\qquad\n\\sin\\frac{\\alpha}{2}=\\frac12.\n$$\n\nЗначит, $\\frac{\\alpha}{2}=30^\\circ$, то есть центральный угол равен $60^\\circ$.\n\nВписанный угол, опирающийся на ту же дугу, равен половине центрального:\n\n$$\n\\beta=\\frac{60^\\circ}{2}=30^\\circ.\n$$\n\n**Ответ:** 30.",
+      "imageUrl": "/images/tasks/planimetry-chord-angle.svg",
       "source": "Авторская тренировочная задача по теме «Планиметрия»",
       "isPublished": true,
       "topics": [
@@ -113,6 +118,7 @@
       "answerType": "integer",
       "correctAnswer": "5",
       "solutionMd": "Сначала найдём гипотенузу по теореме Пифагора:\n\n$$\nAB=\\sqrt{6^2+8^2}=\\sqrt{100}=10.\n$$\n\nЦентр окружности, описанной около прямоугольного треугольника, лежит на середине гипотенузы, поэтому радиус равен её половине:\n\n$$\nR=\\frac{AB}{2}=5.\n$$\n\n**Ответ:** 5.",
+      "imageUrl": "/images/tasks/planimetry-circumradius.svg",
       "source": "Авторская тренировочная задача по теме «Планиметрия»",
       "isPublished": true,
       "topics": [

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { GraduationCap, Menu, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { HeaderAuth, MobileAuthLinks } from '@/features/auth/components/HeaderAuth'
 import { PRIMARY_NAV } from './nav-items'
 
 function navLinkClass({ isActive }: { isActive: boolean }) {
@@ -34,18 +35,7 @@ export function Header() {
         </nav>
 
         <div className="ml-auto hidden items-center gap-3 md:flex">
-          <Link
-            to="/profile"
-            className="text-muted-foreground hover:text-foreground text-sm transition-colors"
-          >
-            Профиль
-          </Link>
-          <Link
-            to="/login"
-            className="border-input hover:bg-accent rounded-md border px-3 py-1.5 text-sm transition-colors"
-          >
-            Войти
-          </Link>
+          <HeaderAuth />
         </div>
 
         <button
@@ -80,24 +70,7 @@ export function Header() {
                 </NavLink>
               </li>
             ))}
-            <li className="border-t pt-1">
-              <NavLink
-                to="/profile"
-                onClick={closeMobileNav}
-                className="text-muted-foreground block rounded-md px-3 py-2 text-sm"
-              >
-                Профиль
-              </NavLink>
-            </li>
-            <li>
-              <NavLink
-                to="/login"
-                onClick={closeMobileNav}
-                className="block rounded-md px-3 py-2 text-sm"
-              >
-                Войти
-              </NavLink>
-            </li>
+            <MobileAuthLinks onNavigate={closeMobileNav} />
           </ul>
         </nav>
       ) : null}

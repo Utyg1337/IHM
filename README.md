@@ -17,8 +17,8 @@
 - Node.js 26 LTS (см. `.nvmrc`)
 - npm 11+
 - Git
-- Docker Desktop — только для локального Supabase (этап 2 и далее)
 - Supabase CLI — для миграций и генерации типов
+- Docker Desktop — только если нужен локальный Supabase (`supabase start`)
 
 ## Установка
 
@@ -50,7 +50,40 @@ VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
 | `npm run lint` | ESLint |
 | `npm run test` | Модульные тесты (Vitest) |
 | `npm run content:build` | Генерация `supabase/seed.sql` из `content/**` |
-| `npm run db:types` | Генерация типов БД из локального Supabase |
+| `npm run db:types` | Генерация типов БД из связанного проекта Supabase |
+| `npm run db:types:local` | Генерация типов БД из локального Supabase |
+
+## База данных
+
+Схема БД описана SQL-миграциями в `supabase/migrations/`. Применение к удалённому
+проекту:
+
+```bash
+supabase login          # или переменная SUPABASE_ACCESS_TOKEN
+supabase link --project-ref <project-ref>
+supabase db push
+npm run db:types
+```
+
+`SUPABASE_ACCESS_TOKEN` можно хранить в `.env.local` — файл игнорируется Git.
+Локальный Supabase (`supabase start`, `supabase db reset`) требует Docker и нужен
+только для экспериментов: рабочая схема живёт в удалённом проекте.
+
+Типы в `src/types/database.types.ts` генерируются, поэтому меняйте схему
+миграциями, а не типами.
+
+## Авторизация
+
+Supabase Auth: e-mail и пароль, поток PKCE. Статус сессии хранится в `AuthProvider`,
+поэтому защищённые маршруты не редиректят, пока сессия восстанавливается.
+
+- `/login`, `/register` — только для гостей;
+- `/reset-password` — запрос ссылки и установка нового пароля;
+- `/auth/callback` — возврат после подтверждения e-mail;
+- `/profile` — только для авторизованных.
+
+Профиль создаётся триггером `handle_new_user` при регистрации: логин берётся из
+метаданных, при совпадении добавляется числовой суффикс.
 
 ## Структура
 

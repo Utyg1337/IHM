@@ -1,6 +1,8 @@
 import { lazy } from 'react'
 import { createBrowserRouter } from 'react-router-dom'
 import { AppLayout } from '@/components/layout/AppLayout'
+import { GuestOnlyRoute } from '@/features/auth/components/GuestOnlyRoute'
+import { ProtectedRoute } from '@/features/auth/components/ProtectedRoute'
 
 const HomePage = lazy(() => import('@/pages/HomePage'))
 const TheoryPage = lazy(() => import('@/pages/TheoryPage'))
@@ -39,11 +41,19 @@ export const router = createBrowserRouter(
         { path: 'practice/:sessionId', element: <PracticeSessionPage /> },
         { path: 'blitz', element: <BlitzLobbyPage /> },
         { path: 'blitz/match/:matchId', element: <BlitzMatchPage /> },
-        { path: 'profile', element: <ProfilePage /> },
-        { path: 'login', element: <LoginPage /> },
-        { path: 'register', element: <RegisterPage /> },
         { path: 'reset-password', element: <ResetPasswordPage /> },
         { path: 'auth/callback', element: <AuthCallbackPage /> },
+        {
+          element: <GuestOnlyRoute />,
+          children: [
+            { path: 'login', element: <LoginPage /> },
+            { path: 'register', element: <RegisterPage /> },
+          ],
+        },
+        {
+          element: <ProtectedRoute />,
+          children: [{ path: 'profile', element: <ProfilePage /> }],
+        },
         { path: '*', element: <NotFoundPage /> },
       ],
     },

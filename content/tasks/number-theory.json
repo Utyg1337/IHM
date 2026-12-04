@@ -1,0 +1,67 @@
+{
+  "tasks": [
+    {
+      "slug": "number-theory-remainders-01",
+      "taskNumber": 19,
+      "difficulty": "expert",
+      "statementMd": "Найдите наименьшее натуральное число, которое при делении на 7 даёт остаток 3, а при делении на 5 — остаток 1.",
+      "answerType": "integer",
+      "correctAnswer": "31",
+      "solutionMd": "Числа, дающие при делении на 7 остаток 3, имеют вид $7k+3$. Выпишем их по порядку и проверим остаток от деления на 5:\n\n$$\n3,\\ 10,\\ 17,\\ 24,\\ 31,\\ldots\n$$\n\nОстатки при делении на 5 равны соответственно $3,0,2,4,1$. Первое подходящее число — 31.\n\n**Ответ:** 31.",
+      "source": "Авторская тренировочная задача по теме «Теория чисел»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "number-theory",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "number-theory-divisibility-count-01",
+      "taskNumber": 19,
+      "difficulty": "advanced",
+      "statementMd": "Сколько натуральных чисел от 1 до 100 делятся на 3 или на 5?",
+      "answerType": "integer",
+      "correctAnswer": "47",
+      "solutionMd": "Чисел, кратных 3: $\\left\\lfloor 100/3\\right\\rfloor=33$.\n\nЧисел, кратных 5: $\\left\\lfloor 100/5\\right\\rfloor=20$.\n\nЧисел, кратных одновременно 3 и 5, то есть кратных 15: $\\left\\lfloor 100/15\\right\\rfloor=6$.\n\nПо формуле включений и исключений:\n\n$$\n33+20-6=47.\n$$\n\n**Ответ:** 47.",
+      "source": "Авторская тренировочная задача по теме «Теория чисел»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "number-theory",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "number-theory-gcd-01",
+      "taskNumber": 19,
+      "difficulty": "basic",
+      "statementMd": "Найдите наибольший общий делитель чисел 84 и 126.",
+      "answerType": "integer",
+      "correctAnswer": "42",
+      "solutionMd": "Разложим числа на простые множители:\n\n$$\n84=2^2\\cdot 3\\cdot 7,\\qquad 126=2\\cdot 3^2\\cdot 7.\n$$\n\nНОД равен произведению общих множителей в наименьших степенях:\n\n$$\n\\text{НОД}(84,126)=2\\cdot 3\\cdot 7=42.\n$$\n\n**Ответ:** 42.",
+      "source": "Авторская тренировочная задача по теме «Теория чисел»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "number-theory",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "tasks": [
+    {
+      "slug": "stereometry-cube-volume-01",
+      "taskNumber": 3,
+      "difficulty": "basic",
+      "statementMd": "Ребро куба равно 3. Найдите объём куба.",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionMd": "Объём куба равен кубу длины ребра:\n\n$$\nV=a^3=3^3=27.\n$$\n\n**Ответ:** 27.",
+      "source": "Авторская тренировочная задача по теме «Стереометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "stereometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "geometry",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "stereometry-box-volume-01",
+      "taskNumber": 3,
+      "difficulty": "basic",
+      "statementMd": "Измерения прямоугольного параллелепипеда равны 2, 3 и 4. Найдите его объём.",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionMd": "Объём прямоугольного параллелепипеда равен произведению трёх измерений:\n\n$$\nV=abc=2\\cdot 3\\cdot 4=24.\n$$\n\n**Ответ:** 24.",
+      "source": "Авторская тренировочная задача по теме «Стереометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "stereometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "geometry",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "stereometry-cylinder-volume-01",
+      "taskNumber": 3,
+      "difficulty": "advanced",
+      "statementMd": "Радиус основания цилиндра равен 2, высота равна 5. Найдите объём цилиндра, делённый на $\\pi$.",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionMd": "Объём цилиндра вычисляется по формуле $V=\\pi R^2h$. Тогда\n\n$$\n\\frac{V}{\\pi}=R^2h=2^2\\cdot 5=20.\n$$\n\n**Ответ:** 20.",
+      "source": "Авторская тренировочная задача по теме «Стереометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "stereometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "geometry",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "stereometry-pyramid-volume-01",
+      "taskNumber": 3,
+      "difficulty": "advanced",
+      "statementMd": "В основании пирамиды лежит квадрат со стороной 6. Высота пирамиды равна 5. Найдите объём пирамиды.",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "solutionMd": "Площадь основания равна $6^2=36$. Объём пирамиды:\n\n$$\nV=\\frac13 S_{\\text{осн}}\\cdot h=\\frac13\\cdot 36\\cdot 5=60.\n$$\n\n**Ответ:** 60.",
+      "source": "Авторская тренировочная задача по теме «Стереометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "stereometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "geometry",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "stereometry-pyramid-lateral-area-01",
+      "taskNumber": 14,
+      "difficulty": "advanced",
+      "statementMd": "В правильной четырёхугольной пирамиде сторона основания равна 6, а апофема равна 5. Найдите площадь боковой поверхности пирамиды.",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "solutionMd": "Боковая поверхность правильной пирамиды состоит из четырёх равных равнобедренных треугольников. Площадь одного треугольника:\n\n$$\nS_1=\\frac12\\cdot 6\\cdot 5=15.\n$$\n\nТогда площадь боковой поверхности:\n\n$$\nS_{\\text{бок}}=4S_1=4\\cdot 15=60.\n$$\n\n**Ответ:** 60.",
+      "source": "Авторская тренировочная задача по теме «Стереометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "stereometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "geometry",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "stereometry-prism-lateral-area-01",
+      "taskNumber": 14,
+      "difficulty": "advanced",
+      "statementMd": "В правильной треугольной призме сторона основания равна 2, а боковое ребро равно 5. Найдите площадь боковой поверхности призмы.",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionMd": "Боковая поверхность правильной треугольной призмы состоит из трёх равных прямоугольников со сторонами 2 и 5. Площадь одного прямоугольника:\n\n$$\nS_1=2\\cdot 5=10.\n$$\n\nТогда площадь боковой поверхности:\n\n$$\nS_{\\text{бок}}=3S_1=3\\cdot 10=30.\n$$\n\n**Ответ:** 30.",
+      "source": "Авторская тренировочная задача по теме «Стереометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "stereometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "geometry",
+          "isPrimary": false
+        }
+      ]
+    }
+  ]
+}

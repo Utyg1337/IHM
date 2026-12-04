@@ -1,0 +1,113 @@
+{
+  "tasks": [
+    {
+      "slug": "equations-exponential-01",
+      "taskNumber": 6,
+      "difficulty": "basic",
+      "statementMd": "Найдите корень уравнения $2^{x-3}=8$.",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionMd": "Представим правую часть в виде степени с основанием 2:\n\n$$\n2^{x-3}=2^3.\n$$\n\nОснования равны, поэтому равны и показатели:\n\n$$\nx-3=3,\\qquad x=6.\n$$\n\n**Ответ:** 6.",
+      "source": "Авторская тренировочная задача по теме «Уравнения»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "equations-logarithmic-01",
+      "taskNumber": 6,
+      "difficulty": "basic",
+      "statementMd": "Найдите корень уравнения $\\log_2(x-3)=3$.",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionMd": "По определению логарифма:\n\n$$\nx-3=2^3=8.\n$$\n\nОтсюда $x=11$. Проверка: $x-3=8>0$, значит, корень подходит.\n\n**Ответ:** 11.",
+      "source": "Авторская тренировочная задача по теме «Уравнения»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "equations-irrational-01",
+      "taskNumber": 6,
+      "difficulty": "basic",
+      "statementMd": "Найдите корень уравнения $\\sqrt{2x+5}=3$.",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionMd": "Возведём обе части уравнения в квадрат:\n\n$$\n2x+5=9.\n$$\n\nТогда $2x=4$, то есть $x=2$. Проверка: $\\sqrt{2\\cdot 2+5}=\\sqrt9=3$ — верно.\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача по теме «Уравнения»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "equations-quadratic-01",
+      "taskNumber": 6,
+      "difficulty": "basic",
+      "statementMd": "Найдите больший корень уравнения $x^2-5x+6=0$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionMd": "По теореме Виета сумма корней равна 5, а произведение равно 6. Подходят числа 2 и 3.\n\nМожно решить и через дискриминант:\n\n$$\nD=25-24=1,\\qquad x=\\frac{5\\pm 1}{2}.\n$$\n\nКорни равны 2 и 3, больший из них — 3.\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача по теме «Уравнения»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "equations-trig-roots-01",
+      "taskNumber": 13,
+      "difficulty": "advanced",
+      "statementMd": "Сколько корней имеет уравнение $2\\cos^2 x-\\cos x-1=0$ на отрезке $[0;2\\pi]$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionMd": "Сделаем замену $t=\\cos x$, где $t\\in[-1;1]$:\n\n$$\n2t^2-t-1=0.\n$$\n\nДискриминант $D=1+8=9$, поэтому\n\n$$\nt=\\frac{1\\pm 3}{4},\\qquad t_1=1,\\quad t_2=-\\frac12.\n$$\n\nНа отрезке $[0;2\\pi]$:\n\n- $\\cos x=1$ даёт $x=0$ и $x=2\\pi$ — два корня;\n- $\\cos x=-\\frac12$ даёт $x=\\frac{2\\pi}{3}$ и $x=\\frac{4\\pi}{3}$ — ещё два корня.\n\nВсего четыре корня.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача по теме «Уравнения»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        },
+        {
+          "slug": "trigonometry",
+          "isPrimary": false
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    }
+  ]
+}

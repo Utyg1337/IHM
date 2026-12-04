@@ -125,6 +125,90 @@
           "isPrimary": false
         }
       ]
+    },
+    {
+      "slug": "trig-cos-double-01",
+      "taskNumber": 7,
+      "difficulty": "basic",
+      "statementMd": "Найдите $\\cos 2\\alpha$, если $\\sin\\alpha=0{,}6$.",
+      "answerType": "decimal",
+      "correctAnswer": "0.28",
+      "solutionMd": "Используем формулу косинуса двойного угла $\\cos 2\\alpha=1-2\\sin^2\\alpha$:\n\n$$\n\\cos 2\\alpha=1-2\\cdot 0{,}6^2=1-2\\cdot 0{,}36=1-0{,}72=0{,}28.\n$$\n\n**Ответ:** 0,28.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "trig-expression-value-01",
+      "taskNumber": 7,
+      "difficulty": "basic",
+      "statementMd": "Найдите значение выражения $\\dfrac{4\\sin 30^\\circ}{\\cos 60^\\circ}$.",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionMd": "Известно, что $\\sin 30^\\circ=\\frac12$ и $\\cos 60^\\circ=\\frac12$. Поэтому\n\n$$\n\\frac{4\\sin 30^\\circ}{\\cos 60^\\circ}\n=\\frac{4\\cdot\\frac12}{\\frac12}=4.\n$$\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "trig-log-expression-01",
+      "taskNumber": 7,
+      "difficulty": "basic",
+      "statementMd": "Найдите значение выражения $\\log_3 54-\\log_3 2$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionMd": "Разность логарифмов с одинаковым основанием равна логарифму частного:\n\n$$\n\\log_3 54-\\log_3 2=\\log_3\\frac{54}{2}=\\log_3 27=3.\n$$\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "trig-log-power-01",
+      "taskNumber": 7,
+      "difficulty": "advanced",
+      "statementMd": "Найдите значение выражения $5^{2+\\log_5 3}$.",
+      "answerType": "integer",
+      "correctAnswer": "75",
+      "solutionMd": "Используем свойства степеней и основное логарифмическое тождество $5^{\\log_5 3}=3$:\n\n$$\n5^{2+\\log_5 3}=5^2\\cdot 5^{\\log_5 3}=25\\cdot 3=75.\n$$\n\n**Ответ:** 75.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
     }
   ]
 }

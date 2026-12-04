@@ -1,0 +1,88 @@
+{
+  "tasks": [
+    {
+      "slug": "inequalities-exponential-01",
+      "taskNumber": 15,
+      "difficulty": "advanced",
+      "statementMd": "Найдите наименьшее целое решение неравенства $2^x>8$.",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionMd": "Представим правую часть как степень двойки:\n\n$$\n2^x>2^3.\n$$\n\nТак как основание $2>1$, знак неравенства сохраняется:\n\n$$\nx>3.\n$$\n\nНаименьшее целое число, большее 3, равно 4.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача по теме «Неравенства»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "inequalities",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "inequalities-logarithmic-01",
+      "taskNumber": 15,
+      "difficulty": "advanced",
+      "statementMd": "Найдите наибольшее целое решение неравенства $\\log_2 x\\le 3$.",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionMd": "Область допустимых значений: $x>0$.\n\nПерейдём к степени:\n\n$$\nx\\le 2^3=8.\n$$\n\nС учётом ОДЗ получаем $0<x\\le 8$. Наибольшее целое решение равно 8.\n\n**Ответ:** 8.",
+      "source": "Авторская тренировочная задача по теме «Неравенства»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "inequalities",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "inequalities-quadratic-count-01",
+      "taskNumber": 15,
+      "difficulty": "advanced",
+      "statementMd": "Найдите количество целых решений неравенства $x^2-4x<0$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionMd": "Разложим левую часть на множители:\n\n$$\nx(x-4)<0.\n$$\n\nКорни равны 0 и 4, ветви параболы направлены вверх, поэтому неравенство выполняется между корнями:\n\n$$\n0<x<4.\n$$\n\nЦелые решения: 1, 2, 3 — всего три.\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача по теме «Неравенства»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "inequalities",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "inequalities-modulus-sum-01",
+      "taskNumber": 15,
+      "difficulty": "expert",
+      "statementMd": "Найдите сумму целых решений неравенства $|x-1|\\le 2$.",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionMd": "Неравенство $|x-1|\\le 2$ равносильно двойному неравенству:\n\n$$\n-2\\le x-1\\le 2.\n$$\n\nПрибавим 1 ко всем частям:\n\n$$\n-1\\le x\\le 3.\n$$\n\nЦелые решения: $-1,0,1,2,3$. Их сумма:\n\n$$\n-1+0+1+2+3=5.\n$$\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача по теме «Неравенства»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "inequalities",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    }
+  ]
+}

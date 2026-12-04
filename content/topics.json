@@ -1,11 +1,43 @@
 {
   "topics": [
     {
+      "slug": "geometry",
+      "parentSlug": null,
+      "title": "Геометрия",
+      "description": "Планиметрия, векторы и стереометрия: длины, углы, площади и объёмы.",
+      "examTaskNumbers": [1, 2, 3, 14, 17],
+      "sortOrder": 5
+    },
+    {
+      "slug": "planimetry",
+      "parentSlug": "geometry",
+      "title": "Планиметрия",
+      "description": "Треугольники, четырёхугольники, окружности и вычисление площадей.",
+      "examTaskNumbers": [1, 17],
+      "sortOrder": 6
+    },
+    {
+      "slug": "vectors",
+      "parentSlug": "geometry",
+      "title": "Векторы",
+      "description": "Длина вектора, координаты, скалярное произведение и угол между векторами.",
+      "examTaskNumbers": [2],
+      "sortOrder": 7
+    },
+    {
+      "slug": "stereometry",
+      "parentSlug": "geometry",
+      "title": "Стереометрия",
+      "description": "Многогранники и тела вращения: объёмы и площади поверхностей.",
+      "examTaskNumbers": [3, 14],
+      "sortOrder": 8
+    },
+    {
       "slug": "algebra",
       "parentSlug": null,
       "title": "Алгебра и начала анализа",
       "description": "Выражения, уравнения, функции, производная и текстовые задачи.",
-      "examTaskNumbers": [6, 7, 8, 9, 10, 11, 12, 13],
+      "examTaskNumbers": [6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 19],
       "sortOrder": 10
     },
     {
@@ -31,6 +63,54 @@
       "description": "Геометрический и физический смысл производной, экстремумы, наибольшие и наименьшие значения.",
       "examTaskNumbers": [8, 12],
       "sortOrder": 13
+    },
+    {
+      "slug": "equations",
+      "parentSlug": "algebra",
+      "title": "Уравнения",
+      "description": "Линейные, квадратные, иррациональные, показательные и логарифмические уравнения.",
+      "examTaskNumbers": [6, 13],
+      "sortOrder": 14
+    },
+    {
+      "slug": "functions",
+      "parentSlug": "algebra",
+      "title": "Функции и графики",
+      "description": "Свойства функций, точки пересечения графиков и чтение графиков.",
+      "examTaskNumbers": [11, 12],
+      "sortOrder": 15
+    },
+    {
+      "slug": "inequalities",
+      "parentSlug": "algebra",
+      "title": "Неравенства",
+      "description": "Показательные, логарифмические, квадратные и модульные неравенства.",
+      "examTaskNumbers": [15],
+      "sortOrder": 16
+    },
+    {
+      "slug": "economics",
+      "parentSlug": "algebra",
+      "title": "Экономические задачи",
+      "description": "Вклады, кредиты, капитализация процентов и изменение цен.",
+      "examTaskNumbers": [16],
+      "sortOrder": 17
+    },
+    {
+      "slug": "number-theory",
+      "parentSlug": "algebra",
+      "title": "Теория чисел",
+      "description": "Делимость, остатки, НОД и свойства натуральных чисел.",
+      "examTaskNumbers": [19],
+      "sortOrder": 18
+    },
+    {
+      "slug": "parameter",
+      "parentSlug": "algebra",
+      "title": "Задачи с параметром",
+      "description": "Исследование уравнений и неравенств в зависимости от параметра.",
+      "examTaskNumbers": [18],
+      "sortOrder": 19
     },
     {
       "slug": "probability-statistics",

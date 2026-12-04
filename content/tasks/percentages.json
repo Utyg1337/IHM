@@ -125,6 +125,69 @@
           "isPrimary": false
         }
       ]
+    },
+    {
+      "slug": "percent-work-pipes-01",
+      "taskNumber": 10,
+      "difficulty": "advanced",
+      "statementMd": "Первая труба наполняет бассейн за 6 часов, а вторая — за 12 часов. За сколько часов бассейн наполнится, если открыть обе трубы одновременно?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionMd": "За один час первая труба наполняет $\\frac16$ бассейна, вторая — $\\frac1{12}$. Вместе за час:\n\n$$\n\\frac16+\\frac1{12}=\\frac{2}{12}+\\frac{1}{12}=\\frac{3}{12}=\\frac14.\n$$\n\nЗначит, весь бассейн наполнится за 4 часа.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача по теме «Проценты»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "percent-average-speed-01",
+      "taskNumber": 10,
+      "difficulty": "advanced",
+      "statementMd": "Первую половину пути автомобиль проехал со скоростью 60 км/ч, а вторую — со скоростью 40 км/ч. Найдите среднюю скорость автомобиля на всём пути.",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionMd": "Пусть половина пути равна $S$. Время на первой половине $\\frac{S}{60}$, на второй — $\\frac{S}{40}$.\n\nСредняя скорость — это весь путь, делённый на всё время:\n\n$$\nv_{\\text{ср}}=\\frac{2S}{\\frac{S}{60}+\\frac{S}{40}}\n=\\frac{2}{\\frac{1}{60}+\\frac{1}{40}}\n=\\frac{2}{\\frac{2+3}{120}}\n=\\frac{2\\cdot 120}{5}=48.\n$$\n\n**Ответ:** 48.",
+      "source": "Авторская тренировочная задача по теме «Проценты»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "percent-work-workers-01",
+      "taskNumber": 10,
+      "difficulty": "basic",
+      "statementMd": "Один рабочий изготавливает 20 деталей в час, а другой — 30 деталей в час. За сколько часов они вместе изготовят 100 деталей?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionMd": "Вместе рабочие изготавливают $20+30=50$ деталей в час. Тогда 100 деталей они сделают за\n\n$$\n\\frac{100}{50}=2\\ \\text{часа}.\n$$\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача по теме «Проценты»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
     }
   ]
 }

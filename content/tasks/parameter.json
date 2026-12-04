@@ -1,0 +1,46 @@
+{
+  "tasks": [
+    {
+      "slug": "parameter-single-root-01",
+      "taskNumber": 18,
+      "difficulty": "advanced",
+      "statementMd": "При каком положительном значении параметра $a$ уравнение $x^2+ax+9=0$ имеет единственный корень?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionMd": "Квадратное уравнение имеет единственный корень, когда его дискриминант равен нулю:\n\n$$\nD=a^2-4\\cdot 1\\cdot 9=a^2-36.\n$$\n\nРешим уравнение $a^2-36=0$:\n\n$$\na=\\pm 6.\n$$\n\nПоложительное значение параметра равно 6.\n\n**Ответ:** 6.",
+      "source": "Авторская тренировочная задача по теме «Задачи с параметром»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "parameter",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "parameter-two-roots-01",
+      "taskNumber": 18,
+      "difficulty": "expert",
+      "statementMd": "При каких значениях параметра $a$ уравнение $x^2-4x+a=0$ имеет два различных корня? В ответе укажите наибольшее целое значение $a$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionMd": "Квадратное уравнение имеет два различных корня, когда дискриминант положителен:\n\n$$\nD=(-4)^2-4\\cdot 1\\cdot a=16-4a>0.\n$$\n\nОтсюда\n\n$$\n4a<16,\\qquad a<4.\n$$\n\nНаибольшее целое значение, удовлетворяющее условию, равно 3.\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача по теме «Задачи с параметром»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "parameter",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    }
+  ]
+}

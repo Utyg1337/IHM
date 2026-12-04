@@ -125,6 +125,90 @@
           "isPrimary": false
         }
       ]
+    },
+    {
+      "slug": "probability-white-balls-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "statementMd": "В урне 5 белых и 3 чёрных шара. Найдите вероятность того, что случайно выбранный шар окажется белым.",
+      "answerType": "decimal",
+      "correctAnswer": "0.625",
+      "solutionMd": "Всего в урне $5+3=8$ шаров, из них 5 белых. По классическому определению вероятности:\n\n$$\nP=\\frac{5}{8}=0{,}625.\n$$\n\n**Ответ:** 0,625.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "probability-exam-tickets-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "statementMd": "На экзамене 40 билетов, из них 8 билетов Сергей не выучил. Найдите вероятность того, что ему попадётся выученный билет.",
+      "answerType": "decimal",
+      "correctAnswer": "0.8",
+      "solutionMd": "Сергей выучил $40-8=32$ билета. Вероятность вытянуть выученный билет:\n\n$$\nP=\\frac{32}{40}=0{,}8.\n$$\n\n**Ответ:** 0,8.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "probability-independent-both-01",
+      "taskNumber": 5,
+      "difficulty": "advanced",
+      "statementMd": "Два стрелка независимо друг от друга стреляют по мишени. Вероятность попадания первого равна 0,7, второго — 0,6. Найдите вероятность того, что оба стрелка попадут в мишень.",
+      "answerType": "decimal",
+      "correctAnswer": "0.42",
+      "solutionMd": "События независимы, поэтому вероятность их совместного наступления равна произведению вероятностей:\n\n$$\nP=0{,}7\\cdot 0{,}6=0{,}42.\n$$\n\n**Ответ:** 0,42.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "probability-at-least-one-two-01",
+      "taskNumber": 5,
+      "difficulty": "advanced",
+      "statementMd": "Вероятность того, что хотя бы один из двух независимых приборов выйдет из строя в течение года, равна 0,51. Вероятность выхода из строя первого прибора равна 0,3. Найдите вероятность выхода из строя второго прибора.",
+      "answerType": "decimal",
+      "correctAnswer": "0.3",
+      "solutionMd": "Пусть $p$ — искомая вероятность. Событие «хотя бы один прибор выйдет из строя» противоположно событию «оба прибора исправны»:\n\n$$\n1-(1-0{,}3)(1-p)=0{,}51.\n$$\n\nТогда\n\n$$\n0{,}7(1-p)=0{,}49,\\qquad 1-p=0{,}7,\\qquad p=0{,}3.\n$$\n\n**Ответ:** 0,3.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
     }
   ]
 }

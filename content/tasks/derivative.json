@@ -125,6 +125,90 @@
           "isPrimary": false
         }
       ]
+    },
+    {
+      "slug": "derivative-slope-tangent-01",
+      "taskNumber": 8,
+      "difficulty": "basic",
+      "statementMd": "Найдите угловой коэффициент касательной к графику функции $f(x)=x^3$ в точке с абсциссой $x=1$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionMd": "Угловой коэффициент касательной равен значению производной в точке касания. Найдём производную:\n\n$$\nf'(x)=3x^2.\n$$\n\nТогда\n\n$$\nk=f'(1)=3\\cdot 1^2=3.\n$$\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача по теме «Производная»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "derivative-value-02",
+      "taskNumber": 8,
+      "difficulty": "basic",
+      "statementMd": "Найдите $f'(2)$, если $f(x)=x^2+3x$.",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionMd": "Дифференцируем функцию:\n\n$$\nf'(x)=2x+3.\n$$\n\nПодставляем $x=2$:\n\n$$\nf'(2)=2\\cdot 2+3=7.\n$$\n\n**Ответ:** 7.",
+      "source": "Авторская тренировочная задача по теме «Производная»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "derivative-max-on-segment-02",
+      "taskNumber": 12,
+      "difficulty": "advanced",
+      "statementMd": "Найдите наибольшее значение функции $f(x)=x^3-3x^2+2$ на отрезке $[-1;3]$.",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionMd": "Найдём производную:\n\n$$\nf'(x)=3x^2-6x=3x(x-2).\n$$\n\nКритические точки $x=0$ и $x=2$ лежат внутри отрезка. Вычислим значения функции в критических точках и на концах:\n\n$$\nf(-1)=-1-3+2=-2,\\quad f(0)=2,\n$$\n\n$$\nf(2)=8-12+2=-2,\\quad f(3)=27-27+2=2.\n$$\n\nНаибольшее значение равно 2.\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача по теме «Производная»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "derivative-min-quadratic-01",
+      "taskNumber": 12,
+      "difficulty": "basic",
+      "statementMd": "Найдите наименьшее значение функции $f(x)=x^2-8x+7$.",
+      "answerType": "integer",
+      "correctAnswer": "-9",
+      "solutionMd": "Выделим полный квадрат:\n\n$$\nf(x)=x^2-8x+7=(x-4)^2-16+7=(x-4)^2-9.\n$$\n\nКвадрат неотрицателен, поэтому наименьшее значение равно $-9$ при $x=4$.\n\n**Ответ:** −9.",
+      "source": "Авторская тренировочная задача по теме «Производная»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "tasks": [
+    {
+      "slug": "vectors-dot-product-01",
+      "taskNumber": 2,
+      "difficulty": "basic",
+      "statementMd": "Найдите скалярное произведение векторов $\\vec a=(3;-2)$ и $\\vec b=(-1;4)$.",
+      "answerType": "integer",
+      "correctAnswer": "-11",
+      "solutionMd": "Скалярное произведение векторов, заданных координатами, равно сумме произведений одноимённых координат:\n\n$$\n\\vec a\\cdot\\vec b=3\\cdot(-1)+(-2)\\cdot 4=-3-8=-11.\n$$\n\n**Ответ:** −11.",
+      "source": "Авторская тренировочная задача по теме «Векторы»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "vectors",
+          "isPrimary": true
+        },
+        {
+          "slug": "geometry",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "vectors-dot-product-angle-01",
+      "taskNumber": 2,
+      "difficulty": "basic",
+      "statementMd": "Найдите скалярное произведение векторов $\\vec a$ и $\\vec b$, если $|\\vec a|=3$, $|\\vec b|=4$, а угол между ними равен $60^\\circ$.",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionMd": "Скалярное произведение выражается через длины векторов и угол между ними:\n\n$$\n\\vec a\\cdot\\vec b=|\\vec a|\\cdot|\\vec b|\\cdot\\cos\\varphi\n=3\\cdot 4\\cdot\\cos 60^\\circ\n=12\\cdot\\frac12=6.\n$$\n\n**Ответ:** 6.",
+      "source": "Авторская тренировочная задача по теме «Векторы»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "vectors",
+          "isPrimary": true
+        },
+        {
+          "slug": "geometry",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "vectors-length-01",
+      "taskNumber": 2,
+      "difficulty": "basic",
+      "statementMd": "Найдите длину вектора $\\vec a=(3;4)$.",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionMd": "Длина вектора с координатами $(x;y)$ равна $\\sqrt{x^2+y^2}$:\n\n$$\n|\\vec a|=\\sqrt{3^2+4^2}=\\sqrt{9+16}=\\sqrt{25}=5.\n$$\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача по теме «Векторы»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "vectors",
+          "isPrimary": true
+        },
+        {
+          "slug": "geometry",
+          "isPrimary": false
+        }
+      ]
+    }
+  ]
+}

@@ -28,6 +28,9 @@ const AUTH_MESSAGES: Record<string, string> = {
   flow_state_not_found: 'Ссылка уже использована. Запросите новую.',
   flow_state_expired: 'Ссылка недействительна или устарела. Запросите новую.',
   validation_failed: 'Проверьте правильность заполнения полей.',
+  email_address_invalid:
+    'Почтовый сервис не принимает этот адрес. Используйте другой e-mail (например, Gmail или Яндекс).',
+  email_address_not_authorized: 'Отправка писем на этот адрес запрещена настройками проекта.',
   session_not_found: 'Сессия истекла. Войдите заново.',
   reauthentication_needed: 'Для этого действия нужно войти заново.',
 }

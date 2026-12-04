@@ -61,9 +61,12 @@ VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
 ```bash
 supabase login          # или переменная SUPABASE_ACCESS_TOKEN
 supabase link --project-ref <project-ref>
-supabase db push
+supabase db push --remote
 npm run db:types
 ```
+
+В Supabase CLI 3 команды без `--remote` работают с локальным стеком, поэтому
+флаг обязателен: миграции применяются к связанному облачному проекту.
 
 `SUPABASE_ACCESS_TOKEN` можно хранить в `.env.local` — файл игнорируется Git.
 Локальный Supabase (`supabase start`, `supabase db reset`) требует Docker и нужен

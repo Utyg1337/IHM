@@ -1,7 +1,7 @@
 import { getSupabase } from '@/lib/supabase'
 import { toAppError } from './errors'
 import type { Profile, ProfileInput, ThemeMode, UserRole, UserSettings } from '@/types/api'
-import type { ProfileRow, ProfileUpdate, UserSettingsRow } from '@/types/database.types'
+import type { ProfileRow, ProfileUpdate, UserSettingsRow } from '@/types/db'
 
 const THEMES: ThemeMode[] = ['light', 'dark', 'system']
 

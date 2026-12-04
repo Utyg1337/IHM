@@ -1,4 +1,4 @@
-import type { AppRole } from './database.types'
+import type { AppRole } from './db'
 
 /** Данные профиля в том виде, в котором их использует интерфейс. */
 export type Profile = {

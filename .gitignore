@@ -1,0 +1,38 @@
+# Зависимости
+node_modules/
+.pnp
+.pnp.js
+
+# Сборка
+dist/
+dist-ssr/
+*.local
+
+# Переменные окружения
+.env
+.env.*
+!.env.example
+
+# Кэш и временные файлы
+.vite/
+node_modules/.tmp/
+coverage/
+*.tsbuildinfo
+
+# Supabase (локальные артефакты CLI)
+supabase/.temp/
+supabase/.branches/
+
+# Локальная конфигурация агентов
+opencode.jsonc
+
+# Редакторы и ОС
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+npm-debug.log*

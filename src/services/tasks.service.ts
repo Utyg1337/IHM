@@ -111,11 +111,13 @@ export async function checkTaskAnswer(taskId: string, answer: string): Promise<A
   if (error) throw toAppError(error)
 
   if (!isRecord(data)) {
-    return { isCorrect: false, solutionMd: null }
+    return { isCorrect: false, solutionMd: null, correctAnswer: null }
   }
 
   return {
     isCorrect: data.is_correct === true,
     solutionMd: typeof data.solution_md === 'string' ? data.solution_md : null,
+    correctAnswer:
+      typeof data.correct_answer === 'string' ? data.correct_answer : null,
   }
 }

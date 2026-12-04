@@ -73,6 +73,7 @@ export type TaskDetails = TaskListItem & {
 export type AnswerCheckResult = {
   isCorrect: boolean
   solutionMd: string | null
+  correctAnswer: string | null
 }
 
 /** Задание внутри тренировочной сессии. Решение приходит только после верного ответа. */
@@ -89,6 +90,7 @@ export type PracticeTask = {
   isCorrect: boolean
   attempts: number
   solutionMd: string | null
+  correctAnswer: string | null
 }
 
 export type PracticeSession = {
@@ -105,6 +107,7 @@ export type PracticeAnswerResult = {
   isCorrect: boolean
   alreadySolved: boolean
   solutionMd: string | null
+  correctAnswer: string | null
   solvedCount: number
   taskCount: number
   sessionCompleted: boolean

@@ -69,6 +69,7 @@ function parsePracticeTask(value: unknown): PracticeTask | null {
     isCorrect: asBoolean(value.isCorrect),
     attempts: asNumber(value.attempts),
     solutionMd: asString(value.solutionMd),
+    correctAnswer: asString(value.correctAnswer),
   }
 }
 
@@ -103,6 +104,7 @@ function parseAnswerResult(value: unknown): PracticeAnswerResult {
     isCorrect: asBoolean(record.isCorrect),
     alreadySolved: asBoolean(record.alreadySolved),
     solutionMd: asString(record.solutionMd),
+    correctAnswer: asString(record.correctAnswer),
     solvedCount: asNumber(record.solvedCount),
     taskCount: asNumber(record.taskCount),
     sessionCompleted: asBoolean(record.sessionCompleted),

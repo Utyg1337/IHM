@@ -206,7 +206,15 @@ function TaskDetailContent({ task }: { task: TaskDetails }) {
                 {isSolved ? (
                   <div className="flex items-start gap-2 rounded-lg border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-800 dark:border-emerald-900/40 dark:bg-emerald-950/30 dark:text-emerald-200">
                     <CheckCircle2 className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-                    <p>Верно! Решение открыто ниже.</p>
+                    <div className="space-y-1">
+                      <p>Верно! Решение открыто ниже.</p>
+                      {result.correctAnswer ? (
+                        <p>
+                          Правильный ответ:{' '}
+                          <span className="font-semibold">{result.correctAnswer}</span>
+                        </p>
+                      ) : null}
+                    </div>
                   </div>
                 ) : null}
               </div>

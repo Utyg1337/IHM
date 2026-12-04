@@ -129,6 +129,7 @@ function PracticeSessionView({ sessionId }: { sessionId: string }) {
                   isCorrect: true,
                   attempts: result.alreadySolved ? task.attempts : task.attempts + 1,
                   solutionMd: result.solutionMd ?? task.solutionMd,
+                  correctAnswer: result.correctAnswer ?? task.correctAnswer,
                 }
               : task,
           ),
@@ -344,6 +345,7 @@ function PracticeTaskCard({
 
   const isSolved = task.isCorrect || result?.isCorrect === true
   const solution = result?.solutionMd ?? task.solutionMd
+  const correctAnswer = result?.correctAnswer ?? task.correctAnswer
   const attempts = task.attempts
   const mutationError = checkMutation.isError ? toAppError(checkMutation.error).message : null
 
@@ -391,6 +393,12 @@ function PracticeTaskCard({
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">
+            {correctAnswer ? (
+              <div className="rounded-lg border bg-emerald-50/50 p-4 text-sm dark:bg-emerald-950/20">
+                Правильный ответ:{' '}
+                <span className="font-semibold">{correctAnswer}</span>
+              </div>
+            ) : null}
             {solution ? (
               <div className="rounded-lg border bg-muted/30 p-4">
                 <h3 className="mb-2 text-sm font-semibold">Решение</h3>

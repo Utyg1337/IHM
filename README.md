@@ -49,7 +49,8 @@ VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
 | `npm run typecheck` | Проверка типов TypeScript |
 | `npm run lint` | ESLint |
 | `npm run test` | Модульные тесты (Vitest) |
-| `npm run content:build` | Генерация `supabase/seed.sql` из `content/**` |
+| `npm run content:build` | Новая миграция контента `supabase/migrations/*_content_seed.sql` из `content/**` |
+| `npm run content:check` | Проверка, что последняя миграция контента соответствует `content/**` |
 | `npm run db:types` | Генерация типов БД из связанного проекта Supabase |
 | `npm run db:types:local` | Генерация типов БД из локального Supabase |
 
@@ -74,6 +75,53 @@ npm run db:types
 
 Типы в `src/types/database.types.ts` генерируются, поэтому меняйте схему
 миграциями, а не типами.
+
+## Контент и банк заданий
+
+Задания и теория хранятся в БД, а авторские исходники — в `content/**`:
+
+```
+content/
+  topics.json                    дерево тем
+  tasks/<topic>.json              задания по темам
+  theory/sections.json           разделы теории
+  theory/<section>/<slug>.md     статьи с frontmatter
+```
+
+Формат проверяется zod-схемами в `scripts/build-seed.mjs`: уникальные slug, ссылки на
+существующие темы, корректный формат ответа и валидность каждой формулы KaTeX.
+
+```bash
+npm run content:build   # создать миграцию, если контент изменился
+npm run content:check   # CI: последняя миграция должна совпадать с content/**
+```
+
+Контент доставляется версионированными миграциями. Если `content/**` изменился,
+`content:build` создаёт новый файл `supabase/migrations/<версия>_content_seed.sql`
+с идемпотентными `insert ... on conflict ... do update`. Обычный `supabase db push
+--remote` применяет его на проде и обновляет изменённые темы, задания и статьи.
+
+Почему не `supabase/seed.sql`: в CLI 3.5 `db push --include-seed` обновлял хэш сида,
+но не выполнял сам сид, если миграций не было, — правки контента молча не доезжали
+до базы. Версионированная миграция запускается ровно один раз и гарантированно
+попадает в историю. Не редактируйте сгенерированный файл вручную — правьте
+`content/**`.
+
+Схема банка заданий:
+
+- `topics` — дерево тем, номера заданий ЕГЭ и порядок сортировки;
+- `tasks` — условия, номер задания, сложность, формат ответа, источник, публикация;
+- `task_answers` и `task_solutions` — приватные таблицы без грантов для `anon`/`authenticated`;
+- `task_topics` — связь многие-ко-многим с флагом основной темы;
+- `theory_sections`, `theory_articles` — разделы и статьи теории.
+
+Ответ проверяет `check_task_answer(task_id, answer)` на сервере: нормализуются регистр,
+пробелы, запятая/точка и числовые представления. Решение возвращается только при верном
+ответе. Поиск и фильтры выполняет `search_tasks(...)` с пагинацией; индексы покрывают
+номер задания, сложность, темы и поиск по тексту.
+
+Маршруты: `/tasks`, `/tasks/:taskId`, `/theory`, `/theory/:section`,
+`/theory/:section/:topic`.
 
 ## Авторизация
 

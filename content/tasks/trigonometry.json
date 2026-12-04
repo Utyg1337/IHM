@@ -1,0 +1,130 @@
+{
+  "tasks": [
+    {
+      "slug": "trig-double-angle-01",
+      "taskNumber": 7,
+      "difficulty": "basic",
+      "statementMd": "Найдите $10\\sin 2\\alpha$, если $\\sin\\alpha=0{,}8$ и $\\alpha$ — угол первой четверти.",
+      "answerType": "decimal",
+      "correctAnswer": "9.6",
+      "solutionMd": "Так как $\\alpha$ лежит в первой четверти, $\\cos\\alpha>0$.\n\n$$\n\\cos\\alpha=\\sqrt{1-0{,}8^2}=\\sqrt{0{,}36}=0{,}6.\n$$\n\nПо формуле синуса двойного угла:\n\n$$\n\\sin 2\\alpha=2\\sin\\alpha\\cos\\alpha=2\\cdot 0{,}8\\cdot 0{,}6=0{,}96.\n$$\n\nТогда $10\\sin 2\\alpha=9{,}6$.\n\n**Ответ:** 9,6.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "trig-tangent-sign-01",
+      "taskNumber": 7,
+      "difficulty": "basic",
+      "statementMd": "Найдите $12\\operatorname{tg}\\alpha$, если $\\sin\\alpha=-\\frac{5}{13}$ и $\\alpha\\in\\left(\\pi;\\frac{3\\pi}{2}\\right)$.",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionMd": "В третьей четверти и синус, и косинус отрицательны, а тангенс положителен.\n\n$$\n\\cos\\alpha=-\\sqrt{1-\\left(-\\frac{5}{13}\\right)^2}\n=-\\sqrt{\\frac{144}{169}}=-\\frac{12}{13}.\n$$\n\nТогда\n\n$$\n\\operatorname{tg}\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}\n=\\frac{-5/13}{-12/13}=\\frac{5}{12},\n\\qquad 12\\operatorname{tg}\\alpha=5.\n$$\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "trig-equation-roots-01",
+      "taskNumber": 13,
+      "difficulty": "advanced",
+      "statementMd": "Сколько корней имеет уравнение $2\\sin^2 x-3\\sin x+1=0$ на отрезке $[0;2\\pi]$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionMd": "Сделаем замену $t=\\sin x$, где $t\\in[-1;1]$:\n\n$$\n2t^2-3t+1=0.\n$$\n\nДискриминант $D=9-8=1$, поэтому\n\n$$\nt=\\frac{3\\pm 1}{4},\\qquad t_1=1,\\quad t_2=\\frac12.\n$$\n\nНа отрезке $[0;2\\pi]$:\n\n- $\\sin x=1$ даёт $x=\\frac{\\pi}{2}$;\n- $\\sin x=\\frac12$ даёт $x=\\frac{\\pi}{6}$ и $x=\\frac{5\\pi}{6}$.\n\nВсего три корня.\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "trig-equation-roots-02",
+      "taskNumber": 13,
+      "difficulty": "advanced",
+      "statementMd": "Сколько корней имеет уравнение $2\\cos^2 x+5\\sin x-4=0$ на отрезке $[0;2\\pi]$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionMd": "Используем основное тригонометрическое тождество $\\cos^2 x=1-\\sin^2 x$:\n\n$$\n2(1-\\sin^2 x)+5\\sin x-4=0.\n$$\n\nПусть $t=\\sin x$. Тогда\n\n$$\n-2t^2+5t-2=0\n\\quad\\Longleftrightarrow\\quad\n2t^2-5t+2=0.\n$$\n\nКорни: $t=\\frac{5\\pm 3}{4}$, то есть $t=2$ или $t=\\frac12$. Значение $2$ не подходит, так как $|\\sin x|\\le 1$.\n\nУравнение $\\sin x=\\frac12$ на $[0;2\\pi]$ имеет два корня: $\\frac{\\pi}{6}$ и $\\frac{5\\pi}{6}$.\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "trig-amplitude-max-01",
+      "taskNumber": 12,
+      "difficulty": "advanced",
+      "statementMd": "Найдите наибольшее значение функции $y=3\\sin x+4\\cos x$.",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionMd": "Выражение вида $a\\sin x+b\\cos x$ можно записать как $R\\sin(x+\\varphi)$, где\n\n$$\nR=\\sqrt{a^2+b^2}.\n$$\n\nВ нашем случае $R=\\sqrt{3^2+4^2}=5$. Значит, наибольшее значение функции равно $5$.\n\nМожно проверить через неравенство Коши — Буняковского:\n\n$$\n(3\\sin x+4\\cos x)^2\\le (3^2+4^2)(\\sin^2 x+\\cos^2 x)=25.\n$$\n\nРавенство достигается, например, при $\\sin x=\\frac35$, $\\cos x=\\frac45$.\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "trig-double-angle-02",
+      "taskNumber": 7,
+      "difficulty": "expert",
+      "statementMd": "Найдите $16\\sin^2 x$, если $\\cos 2x=0{,}5$.",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionMd": "Из формулы косинуса двойного угла $\\cos 2x=1-2\\sin^2 x$ выразим:\n\n$$\n\\sin^2 x=\\frac{1-\\cos 2x}{2}=\\frac{1-0{,}5}{2}=0{,}25.\n$$\n\nТогда $16\\sin^2 x=16\\cdot 0{,}25=4$.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача по теме «Тригонометрия»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    }
+  ]
+}

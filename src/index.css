@@ -91,4 +91,76 @@
   .katex-display {
     @apply overflow-x-auto overflow-y-hidden py-1;
   }
+
+  .rich-text {
+    @apply text-sm leading-7;
+  }
+
+  .rich-text > :first-child {
+    margin-top: 0;
+  }
+
+  .rich-text > * + * {
+    @apply mt-4;
+  }
+
+  .rich-text h2 {
+    @apply mt-10 scroll-mt-24 text-xl font-semibold tracking-tight sm:text-2xl;
+  }
+
+  .rich-text h3 {
+    @apply mt-8 scroll-mt-24 text-lg font-semibold tracking-tight;
+  }
+
+  .rich-text p {
+    @apply text-foreground/90;
+  }
+
+  .rich-text ul {
+    @apply list-disc space-y-1 pl-6;
+  }
+
+  .rich-text ol {
+    @apply list-decimal space-y-1 pl-6;
+  }
+
+  .rich-text blockquote {
+    @apply text-muted-foreground border-l-4 pl-4 italic;
+  }
+
+  .rich-text a {
+    @apply text-primary font-medium underline-offset-4 hover:underline;
+  }
+
+  .rich-text hr {
+    @apply border-border my-8;
+  }
+
+  .rich-text img {
+    @apply max-w-full rounded-lg border;
+  }
+
+  .rich-text pre {
+    @apply bg-muted overflow-x-auto rounded-lg border p-4 text-xs leading-relaxed;
+  }
+
+  .rich-text :not(pre) > code {
+    @apply bg-muted rounded px-1.5 py-0.5 text-[0.9em];
+  }
+
+  .rich-text-table {
+    @apply my-5 overflow-x-auto;
+  }
+
+  .rich-text-table table {
+    @apply w-full border-collapse text-sm;
+  }
+
+  .rich-text-table th {
+    @apply bg-muted border px-3 py-2 text-left font-medium;
+  }
+
+  .rich-text-table td {
+    @apply border px-3 py-2 align-top;
+  }
 }

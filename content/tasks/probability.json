@@ -1,0 +1,130 @@
+{
+  "tasks": [
+    {
+      "slug": "probability-die-even-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "statementMd": "Игральный кубик бросают один раз. Найдите вероятность того, что выпадет чётное число очков.",
+      "answerType": "decimal",
+      "correctAnswer": "0.5",
+      "solutionMd": "Всего равновозможных исходов шесть: $1,2,3,4,5,6$.\n\nЧётные исходы: $2,4,6$ — три благоприятных исхода.\n\n$$\nP=\\frac{3}{6}=0{,}5.\n$$\n\n**Ответ:** 0,5.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "probability-lottery-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "statementMd": "В лотерее 25 билетов, из них 3 выигрышных. Найдите вероятность того, что случайно выбранный билет окажется выигрышным.",
+      "answerType": "decimal",
+      "correctAnswer": "0.12",
+      "solutionMd": "По классическому определению вероятности:\n\n$$\nP=\\frac{\\text{число выигрышных билетов}}{\\text{общее число билетов}}\n=\\frac{3}{25}=0{,}12.\n$$\n\n**Ответ:** 0,12.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "probability-coins-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "statementMd": "Монету бросают дважды. Найдите вероятность того, что оба раза выпадет орёл.",
+      "answerType": "decimal",
+      "correctAnswer": "0.25",
+      "solutionMd": "Возможные исходы двух бросков: ОО, ОР, РО, РР — всего 4 равновозможных исхода.\n\nБлагоприятный исход только один — ОО. Поэтому\n\n$$\nP=\\frac{1}{4}=0{,}25.\n$$\n\n**Ответ:** 0,25.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "probability-exactly-one-01",
+      "taskNumber": 5,
+      "difficulty": "advanced",
+      "statementMd": "Стрелок попадает в цель с вероятностью 0,8. Он делает два независимых выстрела. Найдите вероятность того, что он попадёт ровно один раз.",
+      "answerType": "decimal",
+      "correctAnswer": "0.32",
+      "solutionMd": "Ровно одно попадание возможно в двух случаях: попадание при первом выстреле и промах при втором или наоборот.\n\nВероятность попадания $0{,}8$, промаха $0{,}2$. Так как выстрелы независимы:\n\n$$\nP=0{,}8\\cdot 0{,}2+0{,}2\\cdot 0{,}8=0{,}16+0{,}16=0{,}32.\n$$\n\n**Ответ:** 0,32.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "probability-at-least-one-01",
+      "taskNumber": 5,
+      "difficulty": "advanced",
+      "statementMd": "Прибор состоит из трёх независимо работающих элементов. Вероятность отказа каждого элемента за год равна 0,2. Найдите вероятность того, что за год откажет хотя бы один элемент.",
+      "answerType": "decimal",
+      "correctAnswer": "0.488",
+      "solutionMd": "Перейдём к противоположному событию: за год не откажет ни один элемент.\n\nВероятность безотказной работы одного элемента равна $1-0{,}2=0{,}8$. Для трёх независимых элементов:\n\n$$\nP(\\text{ни одного отказа})=0{,}8^3=0{,}512.\n$$\n\nТогда вероятность хотя бы одного отказа:\n\n$$\nP=1-0{,}512=0{,}488.\n$$\n\n**Ответ:** 0,488.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "probability-total-01",
+      "taskNumber": 5,
+      "difficulty": "expert",
+      "statementMd": "В первой коробке 3 белых и 2 чёрных шара, во второй — 1 белый и 4 чёрных. Случайно выбирают коробку и из неё достают один шар. Найдите вероятность того, что шар окажется белым.",
+      "answerType": "decimal",
+      "correctAnswer": "0.4",
+      "solutionMd": "Коробки выбираются равновероятно, поэтому вероятность выбрать каждую равна $\\frac12$.\n\nВероятность вынуть белый шар из первой коробки: $\\frac35$. Из второй: $\\frac15$.\n\nПо формуле полной вероятности:\n\n$$\nP=\\frac12\\cdot\\frac35+\\frac12\\cdot\\frac15\n=\\frac{3}{10}+\\frac{1}{10}=0{,}4.\n$$\n\n**Ответ:** 0,4.",
+      "source": "Авторская тренировочная задача по теме «Вероятность»",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        },
+        {
+          "slug": "probability-statistics",
+          "isPrimary": false
+        }
+      ]
+    }
+  ]
+}

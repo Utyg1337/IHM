@@ -8,7 +8,16 @@ import type { Database } from './database.types'
 type PublicTables = Database['public']['Tables']
 
 export type AppRole = Database['public']['Enums']['app_role']
+export type TaskDifficulty = Database['public']['Enums']['task_difficulty']
+export type TaskAnswerType = Database['public']['Enums']['task_answer_type']
+
 export type ProfileRow = PublicTables['profiles']['Row']
 export type ProfileUpdate = PublicTables['profiles']['Update']
 export type UserSettingsRow = PublicTables['user_settings']['Row']
 export type UserRoleRow = PublicTables['user_roles']['Row']
+
+export type TopicRow = PublicTables['topics']['Row']
+export type TaskRow = PublicTables['tasks']['Row']
+export type TaskTopicRow = PublicTables['task_topics']['Row']
+export type TheorySectionRow = PublicTables['theory_sections']['Row']
+export type TheoryArticleRow = PublicTables['theory_articles']['Row']

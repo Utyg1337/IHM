@@ -15,6 +15,7 @@
     "test": "vitest run --passWithNoTests",
     "test:watch": "vitest",
     "content:build": "node scripts/build-seed.mjs",
+    "content:check": "node scripts/build-seed.mjs --check",
     "db:types": "supabase gen types typescript --remote > src/types/database.types.ts",
     "db:types:local": "supabase gen types typescript --local > src/types/database.types.ts"
   },

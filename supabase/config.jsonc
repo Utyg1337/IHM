@@ -75,11 +75,10 @@
     },
 
     "seed": {
-      // If enabled, seeds the database after migrations during a db reset.
-      "enabled": true,
-      // Specifies an ordered list of seed files to load during db reset.
-      // Supports glob patterns relative to supabase directory: "./seeds/*.sql"
-      "sql_paths": ["./seed.sql"]
+      // Контент доставляется сгенерированными миграциями
+      // supabase/migrations/*_content_seed.sql, отдельный seed.sql не нужен.
+      "enabled": false,
+      "sql_paths": []
     },
 
     "network_restrictions": {

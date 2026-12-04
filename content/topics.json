@@ -1,0 +1,52 @@
+{
+  "topics": [
+    {
+      "slug": "algebra",
+      "parentSlug": null,
+      "title": "Алгебра и начала анализа",
+      "description": "Выражения, уравнения, функции, производная и текстовые задачи.",
+      "examTaskNumbers": [6, 7, 8, 9, 10, 11, 12, 13],
+      "sortOrder": 10
+    },
+    {
+      "slug": "percentages",
+      "parentSlug": "algebra",
+      "title": "Проценты и текстовые задачи",
+      "description": "Проценты, доли, растворы, вклады и последовательные изменения величины.",
+      "examTaskNumbers": [9, 10],
+      "sortOrder": 11
+    },
+    {
+      "slug": "trigonometry",
+      "parentSlug": "algebra",
+      "title": "Тригонометрия",
+      "description": "Тождества, преобразования, тригонометрические уравнения и отбор корней.",
+      "examTaskNumbers": [7, 13],
+      "sortOrder": 12
+    },
+    {
+      "slug": "derivative",
+      "parentSlug": "algebra",
+      "title": "Производная и исследование функций",
+      "description": "Геометрический и физический смысл производной, экстремумы, наибольшие и наименьшие значения.",
+      "examTaskNumbers": [8, 12],
+      "sortOrder": 13
+    },
+    {
+      "slug": "probability-statistics",
+      "parentSlug": null,
+      "title": "Вероятность и статистика",
+      "description": "Классическая вероятность, независимые события, дополнение и формула полной вероятности.",
+      "examTaskNumbers": [4, 5],
+      "sortOrder": 20
+    },
+    {
+      "slug": "probability",
+      "parentSlug": "probability-statistics",
+      "title": "Вероятность",
+      "description": "Вероятность событий, противоположные события и независимые испытания.",
+      "examTaskNumbers": [4, 5],
+      "sortOrder": 21
+    }
+  ]
+}

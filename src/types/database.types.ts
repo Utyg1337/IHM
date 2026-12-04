@@ -39,6 +39,257 @@ export type Database = {
   }
   public: {
     Tables: {
+      blitz_answers: {
+        Row: {
+          answer: string
+          is_correct: boolean
+          match_id: string
+          points: number
+          round_id: string
+          submitted_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          answer: string
+          is_correct?: boolean
+          match_id: string
+          points?: number
+          round_id: string
+          submitted_at?: string
+          user_id: string
+        }
+        Update: {
+          answer?: string
+          is_correct?: boolean
+          match_id?: string
+          points?: number
+          round_id?: string
+          submitted_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "blitz_answers_match_id_fkey"
+            columns: ["match_id"]
+            isOneToOne: false
+            referencedRelation: "blitz_matches"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "blitz_answers_round_id_fkey"
+            columns: ["round_id"]
+            isOneToOne: false
+            referencedRelation: "blitz_rounds"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "blitz_answers_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "blitz_answers_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      blitz_match_players: {
+        Row: {
+          correct_count: number
+          joined_at: string
+          last_seen_at: string
+          match_id: string
+          position: number
+          score: number
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          correct_count?: number
+          joined_at?: string
+          last_seen_at?: string
+          match_id: string
+          position: number
+          score?: number
+          user_id: string
+        }
+        Update: {
+          correct_count?: number
+          joined_at?: string
+          last_seen_at?: string
+          match_id?: string
+          position?: number
+          score?: number
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "blitz_match_players_match_id_fkey"
+            columns: ["match_id"]
+            isOneToOne: false
+            referencedRelation: "blitz_matches"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "blitz_match_players_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "blitz_match_players_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      blitz_matches: {
+        Row: {
+          code: string | null
+          completed_at: string | null
+          created_at: string
+          current_round: number
+          host_id: string
+          id: string
+          kind: Database["public"]["Enums"]["blitz_match_kind"]
+          round_count: number
+          round_seconds: number
+          started_at: string | null
+          status: Database["public"]["Enums"]["blitz_match_status"]
+        }
+        ComputedFields: never
+        Insert: {
+          code?: string | null
+          completed_at?: string | null
+          created_at?: string
+          current_round?: number
+          host_id: string
+          id?: string
+          kind: Database["public"]["Enums"]["blitz_match_kind"]
+          round_count?: number
+          round_seconds?: number
+          started_at?: string | null
+          status?: Database["public"]["Enums"]["blitz_match_status"]
+        }
+        Update: {
+          code?: string | null
+          completed_at?: string | null
+          created_at?: string
+          current_round?: number
+          host_id?: string
+          id?: string
+          kind?: Database["public"]["Enums"]["blitz_match_kind"]
+          round_count?: number
+          round_seconds?: number
+          started_at?: string | null
+          status?: Database["public"]["Enums"]["blitz_match_status"]
+        }
+        Relationships: [
+          {
+            foreignKeyName: "blitz_matches_host_id_fkey"
+            columns: ["host_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "blitz_matches_host_id_fkey"
+            columns: ["host_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      blitz_queue: {
+        Row: {
+          enqueued_at: string
+          last_seen_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          enqueued_at?: string
+          last_seen_at?: string
+          user_id: string
+        }
+        Update: {
+          enqueued_at?: string
+          last_seen_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "blitz_queue_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "blitz_queue_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      blitz_rounds: {
+        Row: {
+          ends_at: string | null
+          id: string
+          match_id: string
+          round_number: number
+          started_at: string | null
+          status: Database["public"]["Enums"]["blitz_round_status"]
+          task_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          ends_at?: string | null
+          id?: string
+          match_id: string
+          round_number: number
+          started_at?: string | null
+          status?: Database["public"]["Enums"]["blitz_round_status"]
+          task_id: string
+        }
+        Update: {
+          ends_at?: string | null
+          id?: string
+          match_id?: string
+          round_number?: number
+          started_at?: string | null
+          status?: Database["public"]["Enums"]["blitz_round_status"]
+          task_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "blitz_rounds_match_id_fkey"
+            columns: ["match_id"]
+            isOneToOne: false
+            referencedRelation: "blitz_matches"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "blitz_rounds_task_id_fkey"
+            columns: ["task_id"]
+            isOneToOne: false
+            referencedRelation: "tasks"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       practice_session_tasks: {
         Row: {
           attempts: number
@@ -596,11 +847,37 @@ export type Database = {
         Args: { expected: string; given: string }
         Returns: boolean
       }
+      blitz_activate_round: {
+        Args: { p_match_id: string; p_round: number }
+        Returns: undefined
+      }
+      blitz_close_stale_matches: {
+        Args: { p_user_id: string }
+        Returns: undefined
+      }
+      blitz_seed_rounds: { Args: { p_match_id: string }; Returns: undefined }
+      cancel_blitz_match: { Args: { p_match_id: string }; Returns: Json }
       check_task_answer: {
         Args: { answer: string; task_id: string }
         Returns: Json
       }
+      create_blitz_room: { Args: Record<PropertyKey, never>; Returns: Json }
+      enter_blitz_queue: { Args: Record<PropertyKey, never>; Returns: string }
       finish_practice_session: { Args: { p_session_id: string }; Returns: Json }
+      get_blitz_match: { Args: { p_match_id: string }; Returns: Json }
+      get_my_blitz_matches: {
+        Args: { p_limit?: number }
+        Returns: {
+          id: string
+          kind: Database["public"]["Enums"]["blitz_match_kind"]
+          my_score: number
+          opponent_name: string
+          opponent_score: number
+          played_at: string
+          result: string
+          status: Database["public"]["Enums"]["blitz_match_status"]
+        }[]
+      }
       get_my_practice_sessions: {
         Args: { p_limit?: number }
         Returns: {
@@ -615,7 +892,13 @@ export type Database = {
       get_my_practice_stats: { Args: Record<PropertyKey, never>; Returns: Json }
       get_practice_session: { Args: { p_session_id: string }; Returns: Json }
       is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      is_blitz_participant: { Args: { p_match_id: string }; Returns: boolean }
       is_username_available: { Args: { candidate: string }; Returns: boolean }
+      join_blitz_room: { Args: { p_code: string }; Returns: string }
+      leave_blitz_queue: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       normalize_answer: { Args: { value: string }; Returns: string }
       search_tasks: {
         Args: {
@@ -638,6 +921,7 @@ export type Database = {
           total_count: number
         }[]
       }
+      start_blitz_match: { Args: { p_match_id: string }; Returns: Json }
       start_practice_session: {
         Args: {
           p_difficulty?: Database["public"]["Enums"]["task_difficulty"]
@@ -647,6 +931,10 @@ export type Database = {
         }
         Returns: string
       }
+      submit_blitz_answer: {
+        Args: { p_answer: string; p_match_id: string }
+        Returns: Json
+      }
       submit_practice_answer: {
         Args: { p_answer: string; p_session_id: string; p_task_id: string }
         Returns: Json
@@ -654,6 +942,9 @@ export type Database = {
     }
     Enums: {
       app_role: "student" | "teacher" | "admin"
+      blitz_match_kind: "quick" | "private"
+      blitz_match_status: "waiting" | "active" | "completed" | "cancelled"
+      blitz_round_status: "pending" | "active" | "finished"
       practice_status: "active" | "completed" | "abandoned"
       task_answer_type: "integer" | "decimal" | "fraction" | "text"
       task_difficulty: "basic" | "advanced" | "expert"
@@ -788,6 +1079,9 @@ export const Constants = {
   public: {
     Enums: {
       app_role: ["student", "teacher", "admin"],
+      blitz_match_kind: ["quick", "private"],
+      blitz_match_status: ["waiting", "active", "completed", "cancelled"],
+      blitz_round_status: ["pending", "active", "finished"],
       practice_status: ["active", "completed", "abandoned"],
       task_answer_type: ["integer", "decimal", "fraction", "text"],
       task_difficulty: ["basic", "advanced", "expert"],

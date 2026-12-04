@@ -1,4 +1,11 @@
-import type { AppRole, PracticeStatus, TaskAnswerType, TaskDifficulty } from './db'
+import type {
+  AppRole,
+  BlitzMatchKind,
+  BlitzMatchStatus,
+  PracticeStatus,
+  TaskAnswerType,
+  TaskDifficulty,
+} from './db'
 
 /** Данные профиля в том виде, в котором их использует интерфейс. */
 export type Profile = {
@@ -118,6 +125,98 @@ export type PracticeSessionSummary = {
   solvedCount: number
   createdAt: string
   completedAt: string | null
+}
+
+/** Задание, которое видит игрок в активном раунде Blitz. */
+export type BlitzTask = {
+  slug: string
+  taskNumber: number
+  difficulty: TaskDifficulty
+  statementMd: string
+  answerType: TaskAnswerType
+  imageUrl: string | null
+  source: string | null
+}
+
+export type BlitzAnswerView = {
+  answer: string
+  isCorrect: boolean
+  points: number
+}
+
+export type BlitzPlayer = {
+  userId: string
+  username: string
+  displayName: string | null
+  position: number
+  score: number
+  correctCount: number
+  isMe: boolean
+  online: boolean
+}
+
+export type BlitzActiveRound = {
+  number: number
+  task: BlitzTask
+  startedAt: string | null
+  endsAt: string | null
+  myAnswer: BlitzAnswerView | null
+}
+
+export type BlitzFinishedRound = {
+  number: number
+  taskNumber: number
+  statementMd: string
+  correctAnswer: string | null
+  solutionMd: string | null
+  myAnswer: BlitzAnswerView | null
+  opponentAnswer: BlitzAnswerView | null
+  myPoints: number
+  opponentPoints: number
+}
+
+export type BlitzMatch = {
+  id: string
+  kind: BlitzMatchKind
+  status: BlitzMatchStatus
+  code: string | null
+  roundCount: number
+  roundSeconds: number
+  currentRound: number
+  createdAt: string
+  startedAt: string | null
+  completedAt: string | null
+  myUserId: string
+  isHost: boolean
+  canStart: boolean
+  players: BlitzPlayer[]
+  activeRound: BlitzActiveRound | null
+  lastRound: BlitzFinishedRound | null
+}
+
+export type BlitzRoom = {
+  matchId: string
+  code: string | null
+}
+
+export type BlitzAnswerResult = {
+  isCorrect: boolean
+  points: number
+  totalScore: number
+  correctCount: number
+}
+
+export type BlitzMatchResult = 'win' | 'loss' | 'draw' | 'in_progress'
+
+export type BlitzMatchSummary = {
+  id: string
+  kind: BlitzMatchKind
+  status: BlitzMatchStatus
+  playedAt: string
+  myScore: number
+  opponentScore: number
+  opponentName: string
+  result: BlitzMatchResult
 }
 
 export type TheorySection = {

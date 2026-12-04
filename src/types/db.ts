@@ -11,6 +11,8 @@ export type AppRole = Database['public']['Enums']['app_role']
 export type TaskDifficulty = Database['public']['Enums']['task_difficulty']
 export type TaskAnswerType = Database['public']['Enums']['task_answer_type']
 export type PracticeStatus = Database['public']['Enums']['practice_status']
+export type BlitzMatchKind = Database['public']['Enums']['blitz_match_kind']
+export type BlitzMatchStatus = Database['public']['Enums']['blitz_match_status']
 
 export type ProfileRow = PublicTables['profiles']['Row']
 export type ProfileUpdate = PublicTables['profiles']['Update']

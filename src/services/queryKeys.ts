@@ -24,4 +24,7 @@ export const queryKeys = {
   practiceSession: (sessionId: string) => ['practice-session', sessionId] as const,
   practiceStats: () => ['practice-stats'] as const,
   practiceSessions: () => ['practice-sessions'] as const,
+  blitzMatch: (matchId: string) => ['blitz-match', matchId] as const,
+  blitzMatches: () => ['blitz-matches'] as const,
+  blitzQueue: () => ['blitz-queue'] as const,
 }

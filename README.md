@@ -123,6 +123,26 @@ npm run content:check   # CI: последняя миграция должна �
 Маршруты: `/tasks`, `/tasks/:taskId`, `/theory`, `/theory/:section`,
 `/theory/:section/:topic`.
 
+## Практика и Блиц
+
+Оба режима требуют входа. Клиент не пишет в таблицы напрямую: сессии, ответы и очки
+создаются только через `security definer` RPC, а RLS оставляет пользователю чтение
+своих записей.
+
+- `/practice` — сборка тренировки по номеру ЕГЭ, теме, сложности и размеру;
+- `/practice/:sessionId` — задания, проверка ответа, решение после верного ответа,
+  прогресс и досрочное завершение;
+- `/blitz` — быстрый поиск, приватная комната по коду и история матчей;
+- `/blitz/match/:matchId` — ожидание соперника, синхронные раунды, счёт и итоги.
+
+Практика: `start_practice_session`, `get_practice_session`, `submit_practice_answer`,
+`finish_practice_session`, `get_my_practice_stats`, `get_my_practice_sessions`.
+
+Блиц: `enter_blitz_queue` (FIFO-очередь), `create_blitz_room` / `join_blitz_room`,
+`start_blitz_match`, `get_blitz_match` (лениво двигает раунды по серверному времени),
+`submit_blitz_answer` (проверка ответа, таймер и очки только на сервере),
+`get_my_blitz_matches`. Брошенные матчи без активности закрываются автоматически.
+
 ## Авторизация
 
 Supabase Auth: e-mail и пароль, поток PKCE. Статус сессии хранится в `AuthProvider`,

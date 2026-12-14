@@ -2,7 +2,7 @@
   "tasks": [
     {
       "slug": "applied-distance-integral-01",
-      "taskNumber": 9,
+      "taskNumber": 10,
       "difficulty": "advanced",
       "statementMd": "Скорость движения тела задана формулой $v(t)=3t^2-2t$ (м/с). Какой путь пройдёт тело за первые 2 секунды движения?",
       "answerType": "integer",
@@ -23,7 +23,7 @@
     },
     {
       "slug": "applied-fall-time-01",
-      "taskNumber": 9,
+      "taskNumber": 10,
       "difficulty": "basic",
       "statementMd": "Высота тела над землёй меняется по закону $h(t)=5t-t^2$ (метры), где $t$ — время в секундах. Через сколько секунд тело упадёт на землю?",
       "answerType": "integer",

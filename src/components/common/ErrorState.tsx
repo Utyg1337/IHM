@@ -11,24 +11,24 @@ type ErrorStateProps = {
 
 export function ErrorState({
   title = 'Не удалось загрузить данные',
-  description = 'Проверьте подключение к интернету и попробуйте ещё раз.',
+  description = 'Попробуйте обновить страницу или повторить действие чуть позже.',
   onRetry,
   children,
 }: ErrorStateProps) {
   return (
     <div
       role="alert"
-      className="text-destructive flex flex-col items-start gap-3 rounded-lg border border-red-200 bg-red-50 p-4 text-sm dark:border-red-900/40 dark:bg-red-950/30"
+      className="flex flex-col items-start gap-3 rounded-xl border border-red-400/25 bg-red-500/[0.08] p-4 text-sm text-red-200"
     >
       <div className="flex items-center gap-2">
         <AlertCircle className="size-4 shrink-0" aria-hidden="true" />
         <p className="font-medium">{title}</p>
       </div>
-      <p className="text-foreground/80">{description}</p>
+      <p className="text-red-100/75">{description}</p>
       {children}
       {onRetry ? (
         <Button variant="outline" size="sm" onClick={onRetry}>
-          Повторить
+          Попробовать снова
         </Button>
       ) : null}
     </div>

@@ -6,6 +6,7 @@ import { PageHeader } from '@/components/common/PageHeader'
 import { ErrorState } from '@/components/common/ErrorState'
 import { EmptyState } from '@/components/common/EmptyState'
 import { RichText } from '@/components/content/RichText'
+import { DraftPanel } from '@/features/draft/DraftPanel'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader } from '@/components/ui/card'
@@ -220,18 +221,23 @@ export default function TaskBankPage() {
       {!tasksQuery.isError && (tasksQuery.data?.items.length ?? 0) > 0 ? (
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {tasksQuery.data?.items.map((task) => (
-            <Card key={task.id} className="flex h-full flex-col">
+            <Card key={task.id} className="card-lift flex h-full flex-col overflow-hidden">
               <CardHeader className="gap-3">
                 {task.imageUrl ? (
-                  <img
-                    src={resolveAssetUrl(task.imageUrl) ?? undefined}
-                    alt={`Иллюстрация к заданию ${task.taskNumber}`}
-                    className="h-32 w-full rounded-md border bg-white object-contain"
-                    loading="lazy"
-                  />
+                  <div className="overflow-hidden rounded-xl border border-white/10 bg-white">
+                    <img
+                      src={resolveAssetUrl(task.imageUrl) ?? undefined}
+                      alt={`Иллюстрация к заданию ${task.taskNumber}`}
+                      className="h-32 w-full object-contain"
+                      loading="lazy"
+                    />
+                  </div>
                 ) : null}
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <Badge variant="secondary">Задание {task.taskNumber}</Badge>
+                  <Badge variant="secondary" className="gap-1.5">
+                    <span className="text-primary font-semibold">{task.taskNumber}</span>
+                    задание ЕГЭ
+                  </Badge>
                   <Badge variant={DIFFICULTY_BADGE[task.difficulty]}>
                     {DIFFICULTY_LABELS[task.difficulty]}
                   </Badge>
@@ -254,12 +260,26 @@ export default function TaskBankPage() {
                     </Link>
                   ))}
                 </div>
-                <Link
-                  to={`/tasks/${task.slug}`}
-                  className="text-primary inline-flex text-sm font-medium underline-offset-4 hover:underline"
-                >
-                  Открыть задание
-                </Link>
+                {task.source ? (
+                  <p className="text-muted-foreground/70 line-clamp-2 text-[11px] leading-relaxed">
+                    {task.source}
+                  </p>
+                ) : null}
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/[0.07] pt-3">
+                  <Link
+                    to={`/tasks/${task.slug}`}
+                    className="text-primary inline-flex items-center gap-1 text-sm font-medium underline-offset-4 hover:underline"
+                  >
+                    Открыть задание
+                  </Link>
+                  <DraftPanel
+                    taskKey={`task:${task.slug}`}
+                    title={`Черновик · задание ${task.taskNumber}`}
+                    description="Лист сохранится автоматически и только для этого задания."
+                    variant="ghost"
+                    className="h-8 px-2 text-xs"
+                  />
+                </div>
               </CardContent>
             </Card>
           ))}

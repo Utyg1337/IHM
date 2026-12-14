@@ -1,0 +1,505 @@
+{
+  "tasks": [
+    {
+      "slug": "trigonometry-equation-count-03",
+      "taskNumber": 13,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "statementMd": "Сколько корней имеет уравнение $\\sin x=\\dfrac{1}{2}$ на отрезке $[0;2\\pi]$?",
+      "solutionMd": "На отрезке $[0;2\\pi]$ решения:\n$$\nx=\\frac{\\pi}{6},\\qquad x=\\frac{5\\pi}{6}.\n$$\nВсего два корня.\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "equations",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "trigonometry-equation-count-04",
+      "taskNumber": 13,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "statementMd": "Сколько корней имеет уравнение $\\sin 2x=0$ на отрезке $[0;2\\pi]$?",
+      "solutionMd": "$$\n2x=\\pi k \\quad\\Rightarrow\\quad x=\\frac{\\pi k}{2}.\n$$\nНа отрезке $[0;2\\pi]$ подходят $k=0,1,2,3,4$, то есть пять корней.\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        },
+        {
+          "slug": "equations",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "equations-exponential-combined-01",
+      "taskNumber": 13,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "statementMd": "Найдите корень уравнения $3^{x+2}-3^x=72$.",
+      "solutionMd": "$$\n3^{x+2}-3^x=9\\cdot 3^x-3^x=8\\cdot 3^x.\n$$\nЗначит, $8\\cdot 3^x=72$, то есть $3^x=9$, откуда $x=2$.\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-logarithmic-product-01",
+      "taskNumber": 13,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "statementMd": "Найдите корень уравнения $\\log_2 x+\\log_2(x-3)=2$.",
+      "solutionMd": "Область определения: $x>3$. Тогда\n$$\n\\log_2\\bigl(x(x-3)\\bigr)=2 \\quad\\Rightarrow\\quad x(x-3)=4.\n$$\nПолучаем $x^2-3x-4=0$, корни $4$ и $-1$. Условию $x>3$ удовлетворяет только $x=4$.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-exponential-quadratic-01",
+      "taskNumber": 13,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "statementMd": "Найдите больший корень уравнения $4^x-5\\cdot 2^x+4=0$.",
+      "solutionMd": "Обозначим $t=2^x>0$. Тогда\n$$\nt^2-5t+4=0 \\quad\\Rightarrow\\quad t=1 \\text{ или } t=4.\n$$\nОтсюда $2^x=1$ или $2^x=4$, то есть $x=0$ или $x=2$. Больший корень равен $2$.\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "inequalities-exponential-02",
+      "taskNumber": 15,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "statementMd": "Найдите наименьшее целое решение неравенства $3^x>27$.",
+      "solutionMd": "$$\n3^x>3^3 \\quad\\Rightarrow\\quad x>3.\n$$\nНаименьшее целое решение — $4$.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "inequalities",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "inequalities-logarithmic-count-01",
+      "taskNumber": 15,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "statementMd": "Найдите количество целых решений неравенства $\\log_2(x-1)<2$.",
+      "solutionMd": "Область определения: $x>1$. Далее\n$$\nx-1<2^2=4 \\quad\\Rightarrow\\quad x<5.\n$$\nЦелые решения: $2$, $3$, $4$ — всего три.\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "inequalities",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "inequalities-quadratic-count-02",
+      "taskNumber": 15,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "statementMd": "Найдите количество целых решений неравенства $x^2-6x+8\\le 0$.",
+      "solutionMd": "$$\nx^2-6x+8=(x-2)(x-4)\\le 0 \\quad\\Rightarrow\\quad 2\\le x\\le 4.\n$$\nЦелые решения: $2$, $3$, $4$ — всего три.\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "inequalities",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "inequalities-modulus-count-01",
+      "taskNumber": 15,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "statementMd": "Найдите количество целых решений неравенства $|x+2|<3$.",
+      "solutionMd": "$$\n-3<x+2<3 \\quad\\Rightarrow\\quad -5<x<1.\n$$\nЦелые решения: $-4,-3,-2,-1,0$ — всего пять.\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "inequalities",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "inequalities-exponential-03",
+      "taskNumber": 15,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "-1",
+      "statementMd": "Найдите наименьшее целое решение неравенства $\\left(\\dfrac{1}{3}\\right)^x<9$.",
+      "solutionMd": "$$\n\\left(\\frac{1}{3}\\right)^x=3^{-x}<3^2 \\quad\\Rightarrow\\quad -x<2 \\quad\\Rightarrow\\quad x>-2.\n$$\nНаименьшее целое решение — $-1$.\n\n**Ответ:** -1.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "inequalities",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "economics-discount-01",
+      "taskNumber": 16,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "3400",
+      "statementMd": "Цену товара $4000$ рублей снизили на $15\\%$. Найдите новую цену товара.",
+      "solutionMd": "$$\n4000\\cdot(1-0.15)=4000\\cdot 0.85=3400.\n$$\n\n**Ответ:** 3400.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "economics",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "economics-simple-deposit-01",
+      "taskNumber": 16,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "62000",
+      "statementMd": "Вклад $50\\,000$ рублей открыт под $12\\%$ годовых. Проценты начисляются один раз в год и не капитализируются. Какая сумма будет на вкладе через два года?",
+      "solutionMd": "За каждый год начисляется $50\\,000\\cdot 0.12=6000$ рублей. За два года:\n$$\n50\\,000+2\\cdot 6000=62\\,000.\n$$\n\n**Ответ:** 62000.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "economics",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "economics-loan-interest-02",
+      "taskNumber": 16,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "60000",
+      "statementMd": "Кредит $300\\,000$ рублей взят на один год под $20\\%$ годовых. Проценты начисляются один раз в конце срока. Найдите сумму процентов.",
+      "solutionMd": "$$\n300\\,000\\cdot 0.20=60\\,000.\n$$\n\n**Ответ:** 60000.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "economics",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "economics-compound-deposit-02",
+      "taskNumber": 16,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "242000",
+      "statementMd": "Вклад $200\\,000$ рублей открыт под $10\\%$ годовых с ежегодной капитализацией. Какая сумма будет на вкладе через два года?",
+      "solutionMd": "$$\n200\\,000\\cdot(1.1)^2=200\\,000\\cdot 1.21=242\\,000.\n$$\n\n**Ответ:** 242000.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "economics",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "economics-share-price-01",
+      "taskNumber": 16,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "198",
+      "statementMd": "Цена акции была $200$ рублей. Сначала она выросла на $10\\%$, затем упала на $10\\%$. Найдите новую цену акции.",
+      "solutionMd": "$$\n200\\cdot 1.1\\cdot 0.9=200\\cdot 0.99=198.\n$$\n\n**Ответ:** 198.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "economics",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "geometry-inscribed-angle-03",
+      "taskNumber": 17,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "70",
+      "statementMd": "Вписанный угол равен $35^\\circ$. Найдите градусную меру дуги, на которую он опирается.",
+      "solutionMd": "Дуга в два раза больше вписанного угла:\n$$\n35^\\circ\\cdot 2=70^\\circ.\n$$\n\n**Ответ:** 70.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "planimetry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "geometry-central-angle-01",
+      "taskNumber": 17,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "statementMd": "Центральный угол равен $80^\\circ$. Найдите вписанный угол, опирающийся на ту же дугу. Ответ дайте в градусах.",
+      "solutionMd": "Вписанный угол равен половине центрального:\n$$\n\\frac{80^\\circ}{2}=40^\\circ.\n$$\n\n**Ответ:** 40.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "planimetry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "geometry-chord-length-02",
+      "taskNumber": 17,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "statementMd": "Радиус окружности равен $10$, расстояние от центра до хорды равно $8$. Найдите длину хорды.",
+      "solutionMd": "Половина хорды равна\n$$\n\\sqrt{10^2-8^2}=\\sqrt{36}=6.\n$$\nТогда вся хорда равна $12$.\n\n**Ответ:** 12.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "planimetry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "geometry-radius-tangent-01",
+      "taskNumber": 17,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "statementMd": "Чему равен угол между радиусом окружности и касательной, проведённой в точке касания? Ответ дайте в градусах.",
+      "solutionMd": "Радиус, проведённый в точку касания, перпендикулярен касательной, поэтому угол равен $90^\\circ$.\n\n**Ответ:** 90.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "planimetry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "parameter-one-root-02",
+      "taskNumber": 18,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "statementMd": "При каком положительном значении параметра $a$ уравнение $x^2-2ax+16=0$ имеет единственный корень?",
+      "solutionMd": "Квадратное уравнение имеет единственный корень при нулевом дискриминанте:\n$$\nD=(-2a)^2-4\\cdot 16=4a^2-64=0.\n$$\nОтсюда $a^2=16$, значит, $a=\\pm 4$. Положительное значение: $a=4$.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "parameter",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "parameter-one-root-sum-01",
+      "taskNumber": 18,
+      "difficulty": "expert",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "statementMd": "Найдите сумму значений параметра $a$, при которых уравнение $x^2+(a-3)x+1=0$ имеет единственный корень.",
+      "solutionMd": "$$\nD=(a-3)^2-4=0 \\quad\\Rightarrow\\quad a-3=\\pm 2.\n$$\nЗначит, $a=1$ или $a=5$. Сумма значений равна $6$.\n\n**Ответ:** 6.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "parameter",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "parameter-no-roots-01",
+      "taskNumber": 18,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "statementMd": "При каком наименьшем целом значении параметра $a$ уравнение $x^2-4x+a=0$ не имеет корней?",
+      "solutionMd": "Уравнение не имеет корней при $D<0$:\n$$\n16-4a<0 \\quad\\Rightarrow\\quad a>4.\n$$\nНаименьшее целое значение — $5$.\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "parameter",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "parameter-quadratic-one-root-01",
+      "taskNumber": 18,
+      "difficulty": "expert",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "statementMd": "При каком значении параметра $a$ квадратное уравнение $ax^2-6x+3=0$ имеет единственный корень?",
+      "solutionMd": "Для квадратного уравнения $a\\ne 0$ единственный корень возможен при $D=0$:\n$$\n36-12a=0 \\quad\\Rightarrow\\quad a=3.\n$$\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "parameter",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "number-gcd-02",
+      "taskNumber": 19,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "statementMd": "Найдите наибольший общий делитель чисел $48$ и $180$.",
+      "solutionMd": "$$\n180=3\\cdot 48+36,\\qquad 48=1\\cdot 36+12,\\qquad 36=3\\cdot 12.\n$$\nПоследний ненулевой остаток равен $12$, поэтому НОД равен $12$.\n\n**Ответ:** 12.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "number-theory",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "number-lcm-01",
+      "taskNumber": 19,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "statementMd": "Найдите наименьшее общее кратное чисел $12$ и $18$.",
+      "solutionMd": "$$\n12=2^2\\cdot 3,\\qquad 18=2\\cdot 3^2.\n$$\nНОК равно $2^2\\cdot 3^2=36$.\n\n**Ответ:** 36.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "number-theory",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "number-remainders-02",
+      "taskNumber": 19,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "statementMd": "Найдите наименьшее натуральное число, которое при делении на $5$ даёт остаток $2$, а при делении на $3$ — остаток $1$.",
+      "solutionMd": "Числа с остатком $2$ при делении на $5$: $2,7,12,\\ldots$ Проверяем:\n$$\n2\\bmod 3=2,\\qquad 7\\bmod 3=1.\n$$\nЗначит, наименьшее подходящее число равно $7$.\n\n**Ответ:** 7.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "number-theory",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "number-divisibility-count-02",
+      "taskNumber": 19,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "statementMd": "Сколько натуральных чисел от $1$ до $120$ делятся на $3$ или на $4$?",
+      "solutionMd": "Кратных $3$: $\\lfloor 120/3\\rfloor=40$. Кратных $4$: $\\lfloor 120/4\\rfloor=30$. Кратных $12$: $\\lfloor 120/12\\rfloor=10$. По формуле включений-исключений:\n$$\n40+30-10=60.\n$$\n\n**Ответ:** 60.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "number-theory",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "number-power-remainder-01",
+      "taskNumber": 19,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "statementMd": "Найдите остаток от деления $2^{10}$ на $7$.",
+      "solutionMd": "$$\n2^{10}=1024=7\\cdot 146+2.\n$$\nОстаток равен $2$.\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "number-theory",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "number-two-digit-divisible-01",
+      "taskNumber": 19,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "statementMd": "Сколько двузначных чисел делятся на $6$?",
+      "solutionMd": "Наименьшее двузначное число, кратное $6$, равно $12$, наибольшее — $96$. Количество:\n$$\n\\frac{96-12}{6}+1=14+1=15.\n$$\n\n**Ответ:** 15.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "number-theory",
+          "isPrimary": true
+        }
+      ]
+    }
+  ]
+}

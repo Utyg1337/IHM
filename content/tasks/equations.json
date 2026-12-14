@@ -2,7 +2,7 @@
   "tasks": [
     {
       "slug": "equations-exponential-01",
-      "taskNumber": 6,
+      "taskNumber": 5,
       "difficulty": "basic",
       "statementMd": "Найдите корень уравнения $2^{x-3}=8$.",
       "answerType": "integer",
@@ -23,7 +23,7 @@
     },
     {
       "slug": "equations-logarithmic-01",
-      "taskNumber": 6,
+      "taskNumber": 5,
       "difficulty": "basic",
       "statementMd": "Найдите корень уравнения $\\log_2(x-3)=3$.",
       "answerType": "integer",
@@ -44,7 +44,7 @@
     },
     {
       "slug": "equations-irrational-01",
-      "taskNumber": 6,
+      "taskNumber": 5,
       "difficulty": "basic",
       "statementMd": "Найдите корень уравнения $\\sqrt{2x+5}=3$.",
       "answerType": "integer",
@@ -65,7 +65,7 @@
     },
     {
       "slug": "equations-quadratic-01",
-      "taskNumber": 6,
+      "taskNumber": 5,
       "difficulty": "basic",
       "statementMd": "Найдите больший корень уравнения $x^2-5x+6=0$.",
       "answerType": "integer",

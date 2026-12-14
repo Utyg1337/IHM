@@ -76,6 +76,7 @@ function parseTask(value: unknown): BlitzTask | null {
   return {
     slug,
     taskNumber: asNumber(value.taskNumber),
+    category: asString(value.category),
     difficulty: asDifficulty(value.difficulty),
     statementMd,
     answerType: asAnswerType(value.answerType),
@@ -132,6 +133,8 @@ function parsePlayers(value: unknown): BlitzPlayer[] {
         position: asNumber(item.position),
         score: asNumber(item.score),
         correctCount: asNumber(item.correctCount),
+        answeredCount: asNumber(item.answeredCount),
+        currentStreak: asNumber(item.currentStreak),
         isMe: asBoolean(item.isMe),
         online: asBoolean(item.online),
       },

@@ -134,6 +134,7 @@ export type PracticeSessionSummary = {
 export type BlitzTask = {
   slug: string
   taskNumber: number
+  category: string | null
   difficulty: TaskDifficulty
   statementMd: string
   answerType: TaskAnswerType
@@ -154,6 +155,8 @@ export type BlitzPlayer = {
   position: number
   score: number
   correctCount: number
+  answeredCount: number
+  currentStreak: number
   isMe: boolean
   online: boolean
 }

@@ -2,7 +2,7 @@
   "tasks": [
     {
       "slug": "derivative-value-01",
-      "taskNumber": 8,
+      "taskNumber": 7,
       "difficulty": "basic",
       "statementMd": "Найдите $f'(1)$, если $f(x)=x^3-3x^2+2$.",
       "answerType": "integer",
@@ -23,7 +23,7 @@
     },
     {
       "slug": "derivative-velocity-01",
-      "taskNumber": 9,
+      "taskNumber": 7,
       "difficulty": "basic",
       "statementMd": "Материальная точка движется по закону $x(t)=t^3-3t^2+2t$ (координата в метрах, время в секундах). Найдите её скорость в момент $t=2$ с.",
       "answerType": "integer",
@@ -128,7 +128,7 @@
     },
     {
       "slug": "derivative-slope-tangent-01",
-      "taskNumber": 8,
+      "taskNumber": 7,
       "difficulty": "basic",
       "statementMd": "Найдите угловой коэффициент касательной к графику функции $f(x)=x^3$ в точке с абсциссой $x=1$.",
       "answerType": "integer",
@@ -150,7 +150,7 @@
     },
     {
       "slug": "derivative-value-02",
-      "taskNumber": 8,
+      "taskNumber": 7,
       "difficulty": "basic",
       "statementMd": "Найдите $f'(2)$, если $f(x)=x^2+3x$.",
       "answerType": "integer",

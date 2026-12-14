@@ -65,7 +65,7 @@
     },
     {
       "slug": "probability-exactly-one-01",
-      "taskNumber": 5,
+      "taskNumber": 4,
       "difficulty": "advanced",
       "statementMd": "Стрелок попадает в цель с вероятностью 0,8. Он делает два независимых выстрела. Найдите вероятность того, что он попадёт ровно один раз.",
       "answerType": "decimal",
@@ -86,7 +86,7 @@
     },
     {
       "slug": "probability-at-least-one-01",
-      "taskNumber": 5,
+      "taskNumber": 4,
       "difficulty": "advanced",
       "statementMd": "Прибор состоит из трёх независимо работающих элементов. Вероятность отказа каждого элемента за год равна 0,2. Найдите вероятность того, что за год откажет хотя бы один элемент.",
       "answerType": "decimal",
@@ -107,7 +107,7 @@
     },
     {
       "slug": "probability-total-01",
-      "taskNumber": 5,
+      "taskNumber": 4,
       "difficulty": "expert",
       "statementMd": "В первой коробке 3 белых и 2 чёрных шара, во второй — 1 белый и 4 чёрных. Случайно выбирают коробку и из неё достают один шар. Найдите вероятность того, что шар окажется белым.",
       "answerType": "decimal",
@@ -170,7 +170,7 @@
     },
     {
       "slug": "probability-independent-both-01",
-      "taskNumber": 5,
+      "taskNumber": 4,
       "difficulty": "advanced",
       "statementMd": "Два стрелка независимо друг от друга стреляют по мишени. Вероятность попадания первого равна 0,7, второго — 0,6. Найдите вероятность того, что оба стрелка попадут в мишень.",
       "answerType": "decimal",
@@ -191,7 +191,7 @@
     },
     {
       "slug": "probability-at-least-one-two-01",
-      "taskNumber": 5,
+      "taskNumber": 4,
       "difficulty": "advanced",
       "statementMd": "Вероятность того, что хотя бы один из двух независимых приборов выйдет из строя в течение года, равна 0,51. Вероятность выхода из строя первого прибора равна 0,3. Найдите вероятность выхода из строя второго прибора.",
       "answerType": "decimal",

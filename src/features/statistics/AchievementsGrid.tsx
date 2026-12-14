@@ -90,10 +90,10 @@ function AchievementCard({ achievement }: { achievement: Achievement }) {
   return (
     <li
       className={cn(
-        'rounded-lg border p-4',
+        'rounded-xl border p-4',
         achievement.earned
-          ? 'border-emerald-200 bg-emerald-50/60 dark:border-emerald-900/40 dark:bg-emerald-950/20'
-          : 'bg-muted/20',
+          ? 'border-emerald-400/25 bg-emerald-400/[0.07]'
+          : 'bg-white/[0.025]',
       )}
     >
       <div className="flex items-start justify-between gap-2">
@@ -102,7 +102,7 @@ function AchievementCard({ achievement }: { achievement: Achievement }) {
             className={cn(
               'flex size-9 items-center justify-center rounded-full border',
               achievement.earned
-                ? 'border-emerald-300 bg-emerald-100 text-emerald-700 dark:border-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300'
+                ? 'border-emerald-400/30 bg-emerald-400/15 text-emerald-300'
                 : 'text-muted-foreground bg-background',
             )}
           >

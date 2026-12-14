@@ -5,7 +5,13 @@
       "parentSlug": null,
       "title": "Геометрия",
       "description": "Планиметрия, векторы и стереометрия: длины, углы, площади и объёмы.",
-      "examTaskNumbers": [1, 2, 3, 14, 17],
+      "examTaskNumbers": [
+        1,
+        2,
+        3,
+        14,
+        17
+      ],
       "sortOrder": 5
     },
     {
@@ -13,7 +19,10 @@
       "parentSlug": "geometry",
       "title": "Планиметрия",
       "description": "Треугольники, четырёхугольники, окружности и вычисление площадей.",
-      "examTaskNumbers": [1, 17],
+      "examTaskNumbers": [
+        1,
+        17
+      ],
       "sortOrder": 6
     },
     {
@@ -21,7 +30,9 @@
       "parentSlug": "geometry",
       "title": "Векторы",
       "description": "Длина вектора, координаты, скалярное произведение и угол между векторами.",
-      "examTaskNumbers": [2],
+      "examTaskNumbers": [
+        2
+      ],
       "sortOrder": 7
     },
     {
@@ -29,7 +40,10 @@
       "parentSlug": "geometry",
       "title": "Стереометрия",
       "description": "Многогранники и тела вращения: объёмы и площади поверхностей.",
-      "examTaskNumbers": [3, 14],
+      "examTaskNumbers": [
+        3,
+        14
+      ],
       "sortOrder": 8
     },
     {
@@ -37,7 +51,20 @@
       "parentSlug": null,
       "title": "Алгебра и начала анализа",
       "description": "Выражения, уравнения, функции, производная и текстовые задачи.",
-      "examTaskNumbers": [6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 19],
+      "examTaskNumbers": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
       "sortOrder": 10
     },
     {
@@ -45,7 +72,9 @@
       "parentSlug": "algebra",
       "title": "Проценты и текстовые задачи",
       "description": "Проценты, доли, растворы, вклады и последовательные изменения величины.",
-      "examTaskNumbers": [9, 10],
+      "examTaskNumbers": [
+        8
+      ],
       "sortOrder": 11
     },
     {
@@ -53,7 +82,12 @@
       "parentSlug": "algebra",
       "title": "Тригонометрия",
       "description": "Тождества, преобразования, тригонометрические уравнения и отбор корней.",
-      "examTaskNumbers": [7, 13],
+      "examTaskNumbers": [
+        6,
+        7,
+        12,
+        13
+      ],
       "sortOrder": 12
     },
     {
@@ -61,7 +95,11 @@
       "parentSlug": "algebra",
       "title": "Производная и исследование функций",
       "description": "Геометрический и физический смысл производной, экстремумы, наибольшие и наименьшие значения.",
-      "examTaskNumbers": [8, 12],
+      "examTaskNumbers": [
+        7,
+        10,
+        12
+      ],
       "sortOrder": 13
     },
     {
@@ -69,7 +107,9 @@
       "parentSlug": "algebra",
       "title": "Уравнения",
       "description": "Линейные, квадратные, иррациональные, показательные и логарифмические уравнения.",
-      "examTaskNumbers": [6, 13],
+      "examTaskNumbers": [
+        5
+      ],
       "sortOrder": 14
     },
     {
@@ -77,7 +117,11 @@
       "parentSlug": "algebra",
       "title": "Функции и графики",
       "description": "Свойства функций, точки пересечения графиков и чтение графиков.",
-      "examTaskNumbers": [11, 12],
+      "examTaskNumbers": [
+        9,
+        11,
+        12
+      ],
       "sortOrder": 15
     },
     {
@@ -85,7 +129,9 @@
       "parentSlug": "algebra",
       "title": "Неравенства",
       "description": "Показательные, логарифмические, квадратные и модульные неравенства.",
-      "examTaskNumbers": [15],
+      "examTaskNumbers": [
+        15
+      ],
       "sortOrder": 16
     },
     {
@@ -93,7 +139,9 @@
       "parentSlug": "algebra",
       "title": "Экономические задачи",
       "description": "Вклады, кредиты, капитализация процентов и изменение цен.",
-      "examTaskNumbers": [16],
+      "examTaskNumbers": [
+        16
+      ],
       "sortOrder": 17
     },
     {
@@ -101,7 +149,9 @@
       "parentSlug": "algebra",
       "title": "Теория чисел",
       "description": "Делимость, остатки, НОД и свойства натуральных чисел.",
-      "examTaskNumbers": [19],
+      "examTaskNumbers": [
+        19
+      ],
       "sortOrder": 18
     },
     {
@@ -109,7 +159,9 @@
       "parentSlug": "algebra",
       "title": "Задачи с параметром",
       "description": "Исследование уравнений и неравенств в зависимости от параметра.",
-      "examTaskNumbers": [18],
+      "examTaskNumbers": [
+        18
+      ],
       "sortOrder": 19
     },
     {
@@ -117,7 +169,10 @@
       "parentSlug": null,
       "title": "Вероятность и статистика",
       "description": "Классическая вероятность, независимые события, дополнение и формула полной вероятности.",
-      "examTaskNumbers": [4, 5],
+      "examTaskNumbers": [
+        4,
+        5
+      ],
       "sortOrder": 20
     },
     {
@@ -125,7 +180,9 @@
       "parentSlug": "probability-statistics",
       "title": "Вероятность",
       "description": "Вероятность событий, противоположные события и независимые испытания.",
-      "examTaskNumbers": [4, 5],
+      "examTaskNumbers": [
+        4
+      ],
       "sortOrder": 21
     }
   ]

@@ -44,7 +44,7 @@
     },
     {
       "slug": "economics-salary-increase-01",
-      "taskNumber": 16,
+      "taskNumber": 8,
       "difficulty": "advanced",
       "statementMd": "Зарплату сотрудника повысили на 20%, а затем ещё на 10%. На сколько процентов выросла зарплата по сравнению с первоначальной?",
       "answerType": "integer",

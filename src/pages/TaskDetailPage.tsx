@@ -9,6 +9,7 @@ import { PageSkeleton } from '@/components/common/Skeletons'
 import { ErrorState } from '@/components/common/ErrorState'
 import { EmptyState } from '@/components/common/EmptyState'
 import { RichText } from '@/components/content/RichText'
+import { DraftPanel } from '@/features/draft/DraftPanel'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
@@ -210,9 +211,16 @@ function TaskDetailContent({ task }: { task: TaskDetails }) {
                     </p>
                   ) : null}
                 </div>
-                <Button type="submit" disabled={checkMutation.isPending || isSolved}>
-                  {checkMutation.isPending ? 'Проверяем…' : 'Проверить ответ'}
-                </Button>
+                <div className="flex flex-wrap gap-2">
+                  <Button type="submit" disabled={checkMutation.isPending || isSolved}>
+                    {checkMutation.isPending ? 'Проверяем…' : 'Проверить ответ'}
+                  </Button>
+                  <DraftPanel
+                    taskKey={`task:${task.slug}`}
+                    title={`Черновик · задание ${task.taskNumber}`}
+                    description="Решайте на листе, не переключаясь на другую страницу."
+                  />
+                </div>
               </form>
 
               <div aria-live="polite" className="space-y-3">
@@ -221,12 +229,12 @@ function TaskDetailContent({ task }: { task: TaskDetails }) {
                 ) : null}
 
                 {result && !result.isCorrect ? (
-                  <div className="flex items-start gap-2 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800 dark:border-red-900/40 dark:bg-red-950/30 dark:text-red-200">
+                  <div className="flex items-start gap-2 rounded-xl border border-red-400/25 bg-red-500/[0.08] p-3 text-sm text-red-200">
                     <XCircle className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
                     <div className="space-y-1">
                       <p>Ответ неверный. Проверьте вычисления и попробуйте снова.</p>
                       {!isSolved && !revealedAnswer && wrongAttempts < 3 ? (
-                        <p className="text-xs">
+                        <p className="text-xs text-red-200/75">
                           До показа ответа осталось попыток: {3 - wrongAttempts}.
                         </p>
                       ) : null}
@@ -247,7 +255,7 @@ function TaskDetailContent({ task }: { task: TaskDetails }) {
                 ) : null}
 
                 {revealedAnswer && !isSolved ? (
-                  <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900 dark:border-amber-900/40 dark:bg-amber-950/30 dark:text-amber-200">
+                  <div className="rounded-xl border border-amber-400/25 bg-amber-400/[0.08] p-3 text-sm text-amber-200">
                     <p>
                       Правильный ответ:{' '}
                       <span className="font-semibold">{revealedAnswer}</span>
@@ -259,7 +267,7 @@ function TaskDetailContent({ task }: { task: TaskDetails }) {
                 ) : null}
 
                 {isSolved ? (
-                  <div className="flex items-start gap-2 rounded-lg border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-800 dark:border-emerald-900/40 dark:bg-emerald-950/30 dark:text-emerald-200">
+                  <div className="flex items-start gap-2 rounded-xl border border-emerald-400/25 bg-emerald-400/[0.08] p-3 text-sm text-emerald-200">
                     <CheckCircle2 className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
                     <div className="space-y-1">
                       <p>Верно! Решение открыто ниже.</p>

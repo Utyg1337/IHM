@@ -2,7 +2,7 @@
   "tasks": [
     {
       "slug": "percent-discount-01",
-      "taskNumber": 10,
+      "taskNumber": 8,
       "difficulty": "basic",
       "statementMd": "Товар стоил 2400 рублей. На распродаже цену снизили на 15%. Сколько рублей стал стоить товар?",
       "answerType": "integer",
@@ -23,7 +23,7 @@
     },
     {
       "slug": "percent-simple-interest-01",
-      "taskNumber": 10,
+      "taskNumber": 8,
       "difficulty": "basic",
       "statementMd": "Вкладчик положил в банк 50 000 рублей под 8% годовых. Проценты начисляются один раз в год и не капитализируются. Сколько рублей составит доход за два года?",
       "answerType": "integer",
@@ -44,7 +44,7 @@
     },
     {
       "slug": "percent-sequential-change-01",
-      "taskNumber": 10,
+      "taskNumber": 8,
       "difficulty": "advanced",
       "statementMd": "Цену товара сначала повысили на 20%, а затем новую цену снизили на 20%. На сколько процентов изменилась первоначальная цена? Если цена уменьшилась, запишите ответ со знаком минус.",
       "answerType": "integer",
@@ -65,7 +65,7 @@
     },
     {
       "slug": "percent-compound-interest-01",
-      "taskNumber": 10,
+      "taskNumber": 8,
       "difficulty": "advanced",
       "statementMd": "Вклад 100 000 рублей размещён под 10% годовых с ежегодной капитализацией. Какая сумма будет на счёте через 3 года?",
       "answerType": "integer",
@@ -86,7 +86,7 @@
     },
     {
       "slug": "percent-mixture-01",
-      "taskNumber": 10,
+      "taskNumber": 8,
       "difficulty": "advanced",
       "statementMd": "Смешали 3 кг 20%-го и 7 кг 45%-го растворов кислоты. Найдите концентрацию получившегося раствора в процентах.",
       "answerType": "decimal",
@@ -107,7 +107,7 @@
     },
     {
       "slug": "percent-three-changes-01",
-      "taskNumber": 10,
+      "taskNumber": 8,
       "difficulty": "expert",
       "statementMd": "Цена акции в первый месяц выросла на 25%, во второй месяц упала на 20%, а в третий снова выросла на 10%. На сколько процентов изменилась цена по сравнению с исходной?",
       "answerType": "integer",
@@ -128,7 +128,7 @@
     },
     {
       "slug": "percent-work-pipes-01",
-      "taskNumber": 10,
+      "taskNumber": 8,
       "difficulty": "advanced",
       "statementMd": "Первая труба наполняет бассейн за 6 часов, а вторая — за 12 часов. За сколько часов бассейн наполнится, если открыть обе трубы одновременно?",
       "answerType": "integer",
@@ -149,7 +149,7 @@
     },
     {
       "slug": "percent-average-speed-01",
-      "taskNumber": 10,
+      "taskNumber": 8,
       "difficulty": "advanced",
       "statementMd": "Первую половину пути автомобиль проехал со скоростью 60 км/ч, а вторую — со скоростью 40 км/ч. Найдите среднюю скорость автомобиля на всём пути.",
       "answerType": "integer",
@@ -170,7 +170,7 @@
     },
     {
       "slug": "percent-work-workers-01",
-      "taskNumber": 10,
+      "taskNumber": 8,
       "difficulty": "basic",
       "statementMd": "Один рабочий изготавливает 20 деталей в час, а другой — 30 деталей в час. За сколько часов они вместе изготовят 100 деталей?",
       "answerType": "integer",

@@ -1,0 +1,1120 @@
+{
+  "tasks": [
+    {
+      "slug": "equations-linear-02",
+      "taskNumber": 5,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "statementMd": "Найдите корень уравнения $3x-7=11$.",
+      "solutionMd": "$$\n3x=18 \\quad\\Rightarrow\\quad x=6.\n$$\n\n**Ответ:** 6.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-quadratic-02",
+      "taskNumber": 5,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "statementMd": "Найдите больший корень уравнения $x^2-7x+12=0$.",
+      "solutionMd": "Разложим на множители:\n$$\nx^2-7x+12=(x-3)(x-4).\n$$\nКорни $3$ и $4$, больший из них — $4$.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-exponential-02",
+      "taskNumber": 5,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "statementMd": "Найдите корень уравнения $5^{x-2}=25$.",
+      "solutionMd": "Так как $25=5^2$, получаем $x-2=2$, откуда $x=4$.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-logarithmic-02",
+      "taskNumber": 5,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "statementMd": "Найдите корень уравнения $\\log_3(x+2)=2$.",
+      "solutionMd": "По определению логарифма:\n$$\nx+2=3^2=9,\n$$\nпоэтому $x=7$.\n\n**Ответ:** 7.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-irrational-02",
+      "taskNumber": 5,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "statementMd": "Найдите корень уравнения $\\sqrt{3x+4}=5$.",
+      "solutionMd": "Возведём обе части в квадрат:\n$$\n3x+4=25 \\quad\\Rightarrow\\quad 3x=21 \\quad\\Rightarrow\\quad x=7.\n$$\nПроверка: $\\sqrt{25}=5$ — верно.\n\n**Ответ:** 7.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-exponential-03",
+      "taskNumber": 5,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "statementMd": "Найдите корень уравнения $2^{x+1}=32$.",
+      "solutionMd": "Так как $32=2^5$, получаем $x+1=5$, откуда $x=4$.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-rational-01",
+      "taskNumber": 5,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "statementMd": "Найдите корень уравнения $\\dfrac{1}{x-2}=\\dfrac{1}{3}$.",
+      "solutionMd": "При $x\\ne 2$ приравняем знаменатели:\n$$\nx-2=3 \\quad\\Rightarrow\\quad x=5.\n$$\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-exponential-04",
+      "taskNumber": 5,
+      "difficulty": "advanced",
+      "answerType": "decimal",
+      "correctAnswer": "-0.5",
+      "statementMd": "Найдите корень уравнения $9^x=\\dfrac{1}{3}$.",
+      "solutionMd": "$$\n9^x=3^{2x},\\qquad \\frac{1}{3}=3^{-1}.\n$$\nЗначит, $2x=-1$, откуда $x=-0.5$.\n\n**Ответ:** -0.5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "equations-logarithmic-03",
+      "taskNumber": 5,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "statementMd": "Найдите корень уравнения $\\log_2(3x-1)=3$.",
+      "solutionMd": "$$\n3x-1=2^3=8 \\quad\\Rightarrow\\quad 3x=9 \\quad\\Rightarrow\\quad x=3.\n$$\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "equations",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "derivative-quadratic-01",
+      "taskNumber": 7,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "statementMd": "Найдите $f'(3)$, если $f(x)=x^2-4x+1$.",
+      "solutionMd": "$$\nf'(x)=2x-4,\\qquad f'(3)=2\\cdot 3-4=2.\n$$\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "derivative-cubic-01",
+      "taskNumber": 7,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "statementMd": "Найдите $f'(-1)$, если $f(x)=x^3+2x$.",
+      "solutionMd": "$$\nf'(x)=3x^2+2,\\qquad f'(-1)=3+2=5.\n$$\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "derivative-zero-01",
+      "taskNumber": 7,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "statementMd": "Найдите $f'(1)$, если $f(x)=x^4-4x$.",
+      "solutionMd": "$$\nf'(x)=4x^3-4,\\qquad f'(1)=4-4=0.\n$$\n\n**Ответ:** 0.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "derivative-tangent-slope-02",
+      "taskNumber": 7,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "statementMd": "Найдите угловой коэффициент касательной к графику функции $f(x)=x^2$ в точке с абсциссой $x_0=3$.",
+      "solutionMd": "Угловой коэффициент касательной равен производной в точке:\n$$\nk=f'(x_0)=2x_0=6.\n$$\n\n**Ответ:** 6.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "trigonometry-derivative-01",
+      "taskNumber": 7,
+      "difficulty": "advanced",
+      "answerType": "decimal",
+      "correctAnswer": "0.5",
+      "statementMd": "Найдите $f'\\left(\\dfrac{\\pi}{3}\\right)$, если $f(x)=\\sin x$.",
+      "solutionMd": "$$\nf'(x)=\\cos x,\\qquad f'\\left(\\frac{\\pi}{3}\\right)=\\frac{1}{2}=0.5.\n$$\n\n**Ответ:** 0.5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "trigonometry-expression-02",
+      "taskNumber": 6,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "statementMd": "Найдите значение выражения $8\\sin 30^\\circ\\cos 60^\\circ$.",
+      "solutionMd": "$$\n8\\cdot\\frac{1}{2}\\cdot\\frac{1}{2}=2.\n$$\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "trigonometry-log-difference-01",
+      "taskNumber": 6,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "statementMd": "Найдите значение выражения $\\log_2 48-\\log_2 3$.",
+      "solutionMd": "$$\n\\log_2 48-\\log_2 3=\\log_2\\frac{48}{3}=\\log_2 16=4.\n$$\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "trigonometry-log-power-02",
+      "taskNumber": 6,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "statementMd": "Найдите значение выражения $7^{1+\\log_7 2}$.",
+      "solutionMd": "$$\n7^{1+\\log_7 2}=7^1\\cdot 7^{\\log_7 2}=7\\cdot 2=14.\n$$\n\n**Ответ:** 14.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "trigonometry-double-angle-03",
+      "taskNumber": 6,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "statementMd": "Найдите $4\\sin^2 x$, если $\\cos 2x=0.5$.",
+      "solutionMd": "Из формулы $\\cos 2x=1-2\\sin^2 x$:\n$$\n\\sin^2 x=\\frac{1-\\cos 2x}{2}=\\frac{1-0.5}{2}=0.25.\n$$\nТогда $4\\sin^2 x=1$.\n\n**Ответ:** 1.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "trigonometry-cos-double-02",
+      "taskNumber": 6,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "2.8",
+      "statementMd": "Найдите $10\\cos 2\\alpha$, если $\\sin\\alpha=0.6$.",
+      "solutionMd": "$$\n\\cos 2\\alpha=1-2\\sin^2\\alpha=1-2\\cdot 0.36=0.28.\n$$\nТогда $10\\cos 2\\alpha=2.8$.\n\n**Ответ:** 2.8.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "trigonometry-tangent-value-01",
+      "taskNumber": 6,
+      "difficulty": "advanced",
+      "answerType": "decimal",
+      "correctAnswer": "4.5",
+      "statementMd": "Найдите $6\\operatorname{tg}\\alpha$, если $\\sin\\alpha=0.6$ и $\\alpha$ — острый угол.",
+      "solutionMd": "Так как угол острый, $\\cos\\alpha>0$:\n$$\n\\cos\\alpha=\\sqrt{1-0.36}=0.8,\\qquad \\operatorname{tg}\\alpha=\\frac{0.6}{0.8}=0.75.\n$$\nТогда $6\\operatorname{tg}\\alpha=4.5$.\n\n**Ответ:** 4.5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "trigonometry",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-discount-02",
+      "taskNumber": 8,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "1200",
+      "statementMd": "Товар стоил $1500$ рублей. На распродаже цену снизили на $20\\%$. Сколько рублей стал стоить товар?",
+      "solutionMd": "Новая цена составляет $80\\%$ от старой:\n$$\n1500\\cdot 0.8=1200.\n$$\n\n**Ответ:** 1200.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-simple-interest-02",
+      "taskNumber": 8,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "2000",
+      "statementMd": "Вкладчик положил в банк $40\\,000$ рублей под $5\\%$ годовых. Проценты начисляются один раз в год и не капитализируются. Сколько рублей составит доход за первый год?",
+      "solutionMd": "$$\n40\\,000\\cdot 0.05=2000.\n$$\n\n**Ответ:** 2000.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-discount-03",
+      "taskNumber": 8,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "1350",
+      "statementMd": "Футболка стоила $1800$ рублей. Скидка составила $25\\%$. Сколько рублей стоит футболка со скидкой?",
+      "solutionMd": "$$\n1800\\cdot(1-0.25)=1800\\cdot 0.75=1350.\n$$\n\n**Ответ:** 1350.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-work-pipes-02",
+      "taskNumber": 8,
+      "difficulty": "advanced",
+      "answerType": "decimal",
+      "correctAnswer": "7.2",
+      "statementMd": "Первая труба наполняет резервуар за $12$ часов, вторая — за $18$ часов. За сколько часов они наполнят резервуар вместе?",
+      "solutionMd": "Совместная производительность:\n$$\n\\frac{1}{12}+\\frac{1}{18}=\\frac{3+2}{36}=\\frac{5}{36}.\n$$\nВремя:\n$$\nt=\\frac{36}{5}=7.2.\n$$\n\n**Ответ:** 7.2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-motion-01",
+      "taskNumber": 8,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "statementMd": "Автомобиль проехал $180$ км со скоростью $60$ км/ч. Сколько часов он был в пути?",
+      "solutionMd": "$$\nt=\\frac{s}{v}=\\frac{180}{60}=3.\n$$\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-speed-01",
+      "taskNumber": 8,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "80",
+      "statementMd": "Поезд прошёл $240$ км за $3$ часа. Найдите его среднюю скорость в км/ч.",
+      "solutionMd": "$$\nv=\\frac{240}{3}=80.\n$$\n\n**Ответ:** 80.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-solution-salt-01",
+      "taskNumber": 8,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "statementMd": "В $200$ г раствора содержится $15\\%$ соли. Сколько граммов соли в растворе?",
+      "solutionMd": "$$\n200\\cdot 0.15=30.\n$$\n\n**Ответ:** 30.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-mixture-02",
+      "taskNumber": 8,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "statementMd": "Смешали $2$ кг $10\\%$-го и $3$ кг $30\\%$-го растворов некоторого вещества. Найдите концентрацию получившегося раствора в процентах.",
+      "solutionMd": "Масса вещества:\n$$\n2\\cdot 0.10+3\\cdot 0.30=0.2+0.9=1.1\\text{ кг}.\n$$\nМасса смеси $5$ кг, концентрация:\n$$\n\\frac{1.1}{5}\\cdot 100\\%=22\\%.\n$$\n\n**Ответ:** 22.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-average-speed-02",
+      "taskNumber": 8,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "statementMd": "Первую половину пути автомобиль проехал со скоростью $40$ км/ч, вторую — со скоростью $60$ км/ч. Найдите среднюю скорость на всём пути.",
+      "solutionMd": "Средняя скорость при равных участках пути:\n$$\nv_{\\text{ср}}=\\frac{2v_1v_2}{v_1+v_2}=\\frac{2\\cdot 40\\cdot 60}{100}=48.\n$$\n\n**Ответ:** 48.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-percent-change-02",
+      "taskNumber": 8,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "-9",
+      "statementMd": "Цену товара снизили на $30\\%$, а затем новую цену повысили на $30\\%$. На сколько процентов изменилась первоначальная цена?",
+      "solutionMd": "После двух изменений цена равна\n$$\n1\\cdot 0.7\\cdot 1.3=0.91\n$$\nот первоначальной, то есть уменьшилась на $9\\%$.\n\n**Ответ:** -9.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "word-workers-02",
+      "taskNumber": 8,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "statementMd": "Пять рабочих выполняют работу за $12$ дней. За сколько дней ту же работу выполнят шесть рабочих той же производительности?",
+      "solutionMd": "Объём работы в человеко-днях:\n$$\n5\\cdot 12=60.\n$$\nШесть рабочих выполнят её за\n$$\n\\frac{60}{6}=10\\text{ дней}.\n$$\n\n**Ответ:** 10.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "percentages",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "functions-value-01",
+      "taskNumber": 9,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "statementMd": "Найдите значение функции $f(x)=2x^2-3x+1$ в точке $x=2$.",
+      "solutionMd": "$$\nf(2)=2\\cdot 4-3\\cdot 2+1=8-6+1=3.\n$$\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "functions-value-02",
+      "taskNumber": 9,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "-4",
+      "statementMd": "Найдите значение функции $f(x)=x^3-2x$ в точке $x=-2$.",
+      "solutionMd": "$$\nf(-2)=(-2)^3-2\\cdot(-2)=-8+4=-4.\n$$\n\n**Ответ:** -4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "functions-value-03",
+      "taskNumber": 9,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "statementMd": "Найдите значение функции $f(x)=3^x$ в точке $x=2$.",
+      "solutionMd": "$$\nf(2)=3^2=9.\n$$\n\n**Ответ:** 9.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "functions-log-value-01",
+      "taskNumber": 9,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "statementMd": "Найдите значение функции $f(x)=\\log_2 x$ в точке $x=8$.",
+      "solutionMd": "$$\nf(8)=\\log_2 8=3.\n$$\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "functions-root-value-01",
+      "taskNumber": 9,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "statementMd": "Найдите значение функции $f(x)=\\sqrt{x+7}$ в точке $x=2$.",
+      "solutionMd": "$$\nf(2)=\\sqrt{2+7}=\\sqrt{9}=3.\n$$\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "functions-rational-value-01",
+      "taskNumber": 9,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "0.5",
+      "statementMd": "Найдите значение функции $f(x)=\\dfrac{x-1}{x+1}$ в точке $x=3$.",
+      "solutionMd": "$$\nf(3)=\\frac{3-1}{3+1}=\\frac{2}{4}=0.5.\n$$\n\n**Ответ:** 0.5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "functions-linear-value-01",
+      "taskNumber": 9,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "23",
+      "statementMd": "Линейная функция $f(x)=kx+b$ принимает значения $f(2)=7$ и $f(4)=11$. Найдите $f(10)$.",
+      "solutionMd": "Из условий:\n$$\n2k+b=7,\\qquad 4k+b=11.\n$$\nВычитая первое уравнение из второго, получаем $2k=4$, то есть $k=2$. Тогда $b=7-4=3$, значит,\n$$\nf(10)=2\\cdot 10+3=23.\n$$\n\n**Ответ:** 23.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "functions-quadratic-root-01",
+      "taskNumber": 9,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "statementMd": "Найдите меньший корень уравнения $x^2-6x+5=0$.",
+      "solutionMd": "$$\nx^2-6x+5=(x-1)(x-5).\n$$\nКорни $1$ и $5$, меньший равен $1$.\n\n**Ответ:** 1.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "functions-sine-max-01",
+      "taskNumber": 9,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "statementMd": "Найдите наибольшее значение функции $f(x)=2\\sin x$.",
+      "solutionMd": "Синус принимает значения от $-1$ до $1$, поэтому $2\\sin x$ — от $-2$ до $2$. Наибольшее значение равно $2$.\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "applied-max-height-01",
+      "taskNumber": 10,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "statementMd": "Высота тела над землёй меняется по закону $h(t)=20t-5t^2$ (метры). Найдите наибольшую высоту подъёма тела.",
+      "solutionMd": "Квадратичная функция $h(t)=-5t^2+20t$ достигает максимума в вершине:\n$$\nt=\\frac{-20}{2\\cdot(-5)}=2.\n$$\nТогда\n$$\nh(2)=20\\cdot 2-5\\cdot 4=40-20=20.\n$$\n\n**Ответ:** 20.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "applied-fall-time-02",
+      "taskNumber": 10,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "statementMd": "Высота тела над землёй меняется по закону $h(t)=30t-5t^2$ (метры). Через сколько секунд тело упадёт на землю?",
+      "solutionMd": "В момент падения $h(t)=0$:\n$$\n30t-5t^2=5t(6-t)=0.\n$$\nКорень $t=0$ соответствует началу движения, поэтому тело упадёт через $t=6$ секунд.\n\n**Ответ:** 6.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "applied-distance-02",
+      "taskNumber": 10,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "33",
+      "statementMd": "Скорость движения тела задана формулой $v(t)=6t+2$ (м/с). Какой путь пройдёт тело за первые $3$ секунды?",
+      "solutionMd": "Путь равен интегралу от скорости:\n$$\ns=\\int_0^3(6t+2)\\,dt=\\left[3t^2+2t\\right]_0^3=27+6=33.\n$$\n\n**Ответ:** 33.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "applied-distance-03",
+      "taskNumber": 10,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "statementMd": "Скорость движения тела задана формулой $v(t)=4t^3$ (м/с). Какой путь пройдёт тело за первые $2$ секунды?",
+      "solutionMd": "$$\ns=\\int_0^2 4t^3\\,dt=\\left[t^4\\right]_0^2=16.\n$$\n\n**Ответ:** 16.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "applied-minimum-01",
+      "taskNumber": 10,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "statementMd": "Температура нагревательного элемента меняется по закону $T(t)=t^2-6t+10$ (градусы). Найдите минимальную температуру.",
+      "solutionMd": "Вершина параболы:\n$$\nt=\\frac{6}{2}=3,\\qquad T(3)=9-18+10=1.\n$$\n\n**Ответ:** 1.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "applied-cost-01",
+      "taskNumber": 10,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "statementMd": "Затраты на производство $q$ единиц продукции равны $C(q)=q^2-8q+25$ (тысячи рублей). Найдите минимальные затраты.",
+      "solutionMd": "Минимум квадратичной функции достигается в вершине:\n$$\nq=\\frac{8}{2}=4,\\qquad C(4)=16-32+25=9.\n$$\n\n**Ответ:** 9.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "applied-max-height-02",
+      "taskNumber": 10,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "25",
+      "statementMd": "Высота тела над землёй меняется по закону $h(t)=5+20t-5t^2$ (метры). Найдите наибольшую высоту подъёма.",
+      "solutionMd": "Вершина параболы:\n$$\nt=\\frac{-20}{2\\cdot(-5)}=2,\\qquad h(2)=5+40-20=25.\n$$\n\n**Ответ:** 25.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        },
+        {
+          "slug": "algebra",
+          "isPrimary": false
+        }
+      ]
+    },
+    {
+      "slug": "graphs-axis-crossing-02",
+      "taskNumber": 11,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "-2",
+      "statementMd": "Прямая $y=4x+8$ пересекает ось абсцисс в точке $A$. Найдите абсциссу точки $A$.",
+      "solutionMd": "На оси абсцисс $y=0$:\n$$\n4x+8=0 \\quad\\Rightarrow\\quad x=-2.\n$$\n\n**Ответ:** -2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "graphs-intersection-02",
+      "taskNumber": 11,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "statementMd": "Графики функций $y=3x-2$ и $y=x+4$ пересекаются в точке $A$. Найдите абсциссу точки $A$.",
+      "solutionMd": "Приравняем правые части:\n$$\n3x-2=x+4 \\quad\\Rightarrow\\quad 2x=6 \\quad\\Rightarrow\\quad x=3.\n$$\n\n**Ответ:** 3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "graphs-roots-sum-02",
+      "taskNumber": 11,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "statementMd": "Найдите сумму абсцисс точек пересечения графика функции $y=x^2-9$ с осью абсцисс.",
+      "solutionMd": "Корни уравнения $x^2-9=0$ равны $-3$ и $3$. Их сумма равна $0$.\n\n**Ответ:** 0.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "graphs-roots-sum-03",
+      "taskNumber": 11,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "statementMd": "Найдите сумму абсцисс точек пересечения графика функции $y=x^2-4x+3$ с осью абсцисс.",
+      "solutionMd": "По теореме Виета сумма корней уравнения $x^2-4x+3=0$ равна $4$.\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "graphs-vertex-01",
+      "taskNumber": 11,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "statementMd": "Найдите абсциссу вершины параболы $y=x^2-4x+7$.",
+      "solutionMd": "$$\nx_0=-\\frac{b}{2a}=-\\frac{-4}{2}=2.\n$$\n\n**Ответ:** 2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "graphs-modulus-min-01",
+      "taskNumber": 11,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "statementMd": "Найдите наименьшее значение функции $y=|x-3|$.",
+      "solutionMd": "Модуль неотрицателен и равен нулю при $x=3$. Наименьшее значение равно $0$.\n\n**Ответ:** 0.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "graphs-hyperbola-value-01",
+      "taskNumber": 11,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "0.5",
+      "statementMd": "Найдите значение функции $y=\\dfrac{1}{x}$ при $x=2$.",
+      "solutionMd": "$$\ny=\\frac{1}{2}=0.5.\n$$\n\n**Ответ:** 0.5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "graphs-roots-sum-04",
+      "taskNumber": 11,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "-2",
+      "statementMd": "Найдите сумму абсцисс точек пересечения графика функции $y=x^2+2x-3$ с осью абсцисс.",
+      "solutionMd": "Сумма корней уравнения $x^2+2x-3=0$ по теореме Виета равна $-2$.\n\n**Ответ:** -2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "graphs-parabola-max-01",
+      "taskNumber": 11,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "statementMd": "Найдите наибольшее значение функции $y=-x^2+6x-5$.",
+      "solutionMd": "Вершина параболы:\n$$\nx_0=-\\frac{6}{2\\cdot(-1)}=3,\\qquad y(3)=-9+18-5=4.\n$$\n\n**Ответ:** 4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "functions",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "maximum-quadratic-01",
+      "taskNumber": 12,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "statementMd": "Найдите наименьшее значение функции $f(x)=x^2-10x+30$.",
+      "solutionMd": "Вершина параболы:\n$$\nx_0=\\frac{10}{2}=5,\\qquad f(5)=25-50+30=5.\n$$\n\n**Ответ:** 5.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "maximum-quadratic-02",
+      "taskNumber": 12,
+      "difficulty": "basic",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "statementMd": "Найдите наибольшее значение функции $f(x)=-x^2+8x-7$.",
+      "solutionMd": "$$\nx_0=\\frac{-8}{2\\cdot(-1)}=4,\\qquad f(4)=-16+32-7=9.\n$$\n\n**Ответ:** 9.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "maximum-cubic-segment-01",
+      "taskNumber": 12,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "statementMd": "Найдите наибольшее значение функции $f(x)=x^3-3x$ на отрезке $[0;3]$.",
+      "solutionMd": "Производная:\n$$\nf'(x)=3x^2-3=3(x-1)(x+1).\n$$\nНа отрезке $[0;3]$ критическая точка $x=1$. Значения:\n$$\nf(0)=0,\\qquad f(1)=-2,\\qquad f(3)=27-9=18.\n$$\nНаибольшее значение равно $18$.\n\n**Ответ:** 18.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "maximum-x-plus-kx-01",
+      "taskNumber": 12,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "statementMd": "Найдите наименьшее значение функции $f(x)=x+\\dfrac{9}{x}$ на отрезке $[1;6]$.",
+      "solutionMd": "Производная:\n$$\nf'(x)=1-\\frac{9}{x^2}.\n$$\nНа отрезке $[1;6]$ критическая точка $x=3$. Значения:\n$$\nf(1)=10,\\qquad f(3)=3+3=6,\\qquad f(6)=6+1.5=7.5.\n$$\nНаименьшее значение равно $6$.\n\n**Ответ:** 6.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "minimum-cubic-segment-01",
+      "taskNumber": 12,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "-16",
+      "statementMd": "Найдите наименьшее значение функции $f(x)=x^3-12x$ на отрезке $[0;3]$.",
+      "solutionMd": "$$\nf'(x)=3x^2-12=3(x-2)(x+2).\n$$\nНа отрезке $[0;3]$ критическая точка $x=2$. Значения:\n$$\nf(0)=0,\\qquad f(2)=8-24=-16,\\qquad f(3)=27-36=-9.\n$$\nНаименьшее значение равно $-16$.\n\n**Ответ:** -16.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "maximum-cubic-segment-02",
+      "taskNumber": 12,
+      "difficulty": "expert",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "statementMd": "Найдите наибольшее значение функции $f(x)=2x^3-3x^2-12x+5$ на отрезке $[-2;3]$.",
+      "solutionMd": "$$\nf'(x)=6x^2-6x-12=6(x-2)(x+1).\n$$\nКритические точки $x=-1$ и $x=2$. Значения:\n$$\nf(-2)=1,\\quad f(-1)=12,\\quad f(2)=-15,\\quad f(3)=-4.\n$$\nНаибольшее значение равно $12$.\n\n**Ответ:** 12.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "minimum-quadratic-segment-01",
+      "taskNumber": 12,
+      "difficulty": "advanced",
+      "answerType": "integer",
+      "correctAnswer": "-1",
+      "statementMd": "Найдите наименьшее значение функции $f(x)=x^2-4x+3$ на отрезке $[0;3]$.",
+      "solutionMd": "Вершина параболы $x_0=2$ принадлежит отрезку. Тогда\n$$\nf(2)=4-8+3=-1.\n$$\nЭто наименьшее значение.\n\n**Ответ:** -1.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "maximum-even-quartic-01",
+      "taskNumber": 12,
+      "difficulty": "expert",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "statementMd": "Найдите наибольшее значение функции $f(x)=x^4-2x^2$ на отрезке $[-1;1]$.",
+      "solutionMd": "$$\nf'(x)=4x^3-4x=4x(x-1)(x+1).\n$$\nКритические точки $-1$, $0$, $1$. Значения:\n$$\nf(-1)=-1,\\quad f(0)=0,\\quad f(1)=-1.\n$$\nНаибольшее значение равно $0$.\n\n**Ответ:** 0.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "derivative",
+          "isPrimary": true
+        }
+      ]
+    }
+  ]
+}

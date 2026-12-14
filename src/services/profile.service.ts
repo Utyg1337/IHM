@@ -69,6 +69,25 @@ export async function fetchUserSettings(userId: string): Promise<UserSettings> {
   return mapSettings(data)
 }
 
+export async function updateUserSettings(
+  userId: string,
+  patch: { blitzSound?: boolean },
+): Promise<UserSettings> {
+  const update: { blitz_sound?: boolean } = {}
+
+  if (patch.blitzSound !== undefined) update.blitz_sound = patch.blitzSound
+
+  const { data, error } = await getSupabase()
+    .from('user_settings')
+    .update(update)
+    .eq('user_id', userId)
+    .select('*')
+    .single()
+
+  if (error) throw toAppError(error)
+  return mapSettings(data)
+}
+
 export async function fetchUserRoles(userId: string): Promise<UserRole[]> {
   const { data, error } = await getSupabase()
     .from('user_roles')

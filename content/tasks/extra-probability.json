@@ -1,0 +1,276 @@
+{
+  "tasks": [
+    {
+      "slug": "probability-die-greater-four-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "answerType": "fraction",
+      "correctAnswer": "1/3",
+      "statementMd": "Игральный кубик бросают один раз. Найдите вероятность того, что выпадет число больше $4$.",
+      "solutionMd": "Подходят исходы $5$ и $6$ — всего $2$ из $6$:\n$$\nP=\\frac{2}{6}=\\frac{1}{3}.\n$$\n\n**Ответ:** $\\frac{1}{3}$.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-coins-two-heads-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "0.375",
+      "statementMd": "Монету бросают трижды. Найдите вероятность того, что орёл выпадет ровно два раза.",
+      "solutionMd": "Всего $2^3=8$ равновозможных исходов. Ровно два орла соответствуют исходам ООР, ОРО, РОО — три исхода. Тогда\n$$\nP=\\frac{3}{8}=0.375.\n$$\n\n**Ответ:** 0.375.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-lottery-02",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "0.2",
+      "statementMd": "В лотерее $10$ билетов, из них $2$ выигрышных. Найдите вероятность того, что случайно выбранный билет окажется выигрышным.",
+      "solutionMd": "$$\nP=\\frac{2}{10}=0.2.\n$$\n\n**Ответ:** 0.2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-good-bulbs-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "0.85",
+      "statementMd": "В партии $20$ лампочек, из них $3$ бракованные. Найдите вероятность того, что случайно выбранная лампочка исправна.",
+      "solutionMd": "Исправных лампочек $20-3=17$, поэтому\n$$\nP=\\frac{17}{20}=0.85.\n$$\n\n**Ответ:** 0.85.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-cards-ace-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "answerType": "fraction",
+      "correctAnswer": "1/9",
+      "statementMd": "Из колоды в $36$ карт случайно выбирают одну карту. Найдите вероятность того, что это туз.",
+      "solutionMd": "В колоде $4$ туза, поэтому\n$$\nP=\\frac{4}{36}=\\frac{1}{9}.\n$$\n\n**Ответ:** $\\frac{1}{9}$.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-urn-red-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "0.4",
+      "statementMd": "В урне $4$ красных и $6$ синих шаров. Найдите вероятность того, что случайно выбранный шар красный.",
+      "solutionMd": "Всего шаров $4+6=10$, красных $4$:\n$$\nP=\\frac{4}{10}=0.4.\n$$\n\n**Ответ:** 0.4.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-dice-sum-seven-01",
+      "taskNumber": 4,
+      "difficulty": "advanced",
+      "answerType": "fraction",
+      "correctAnswer": "1/6",
+      "statementMd": "Два игральных кубика бросают одновременно. Найдите вероятность того, что сумма выпавших чисел равна $7$.",
+      "solutionMd": "Всего $36$ равновозможных пар. Сумму $7$ дают пары $(1;6)$, $(2;5)$, $(3;4)$, $(4;3)$, $(5;2)$, $(6;1)$ — шесть пар. Поэтому\n$$\nP=\\frac{6}{36}=\\frac{1}{6}.\n$$\n\n**Ответ:** $\\frac{1}{6}$.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-dice-sum-eleven-01",
+      "taskNumber": 4,
+      "difficulty": "advanced",
+      "answerType": "fraction",
+      "correctAnswer": "1/12",
+      "statementMd": "Два игральных кубика бросают одновременно. Найдите вероятность того, что сумма выпавших чисел больше $10$.",
+      "solutionMd": "Сумма больше $10$ — это $11$ или $12$. Подходят пары $(5;6)$, $(6;5)$, $(6;6)$ — три пары из $36$. Тогда\n$$\nP=\\frac{3}{36}=\\frac{1}{12}.\n$$\n\n**Ответ:** $\\frac{1}{12}$.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-two-digit-five-01",
+      "taskNumber": 4,
+      "difficulty": "advanced",
+      "answerType": "decimal",
+      "correctAnswer": "0.2",
+      "statementMd": "Наугад выбирают одно двузначное число. Найдите вероятность того, что оно делится на $5$.",
+      "solutionMd": "Двузначных чисел от $10$ до $99$ всего $90$. Кратных пяти среди них $18$ (от $10$ до $95$). Поэтому\n$$\nP=\\frac{18}{90}=0.2.\n$$\n\n**Ответ:** 0.2.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-both-events-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "0.56",
+      "statementMd": "События $A$ и $B$ независимы, $P(A)=0.7$, $P(B)=0.8$. Найдите вероятность того, что произойдут оба события.",
+      "solutionMd": "Для независимых событий:\n$$\nP(A\\cap B)=P(A)\\cdot P(B)=0.7\\cdot 0.8=0.56.\n$$\n\n**Ответ:** 0.56.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-at-least-one-03",
+      "taskNumber": 4,
+      "difficulty": "advanced",
+      "answerType": "decimal",
+      "correctAnswer": "0.94",
+      "statementMd": "Два независимых события происходят с вероятностями $0.8$ и $0.7$. Найдите вероятность того, что произойдёт хотя бы одно из них.",
+      "solutionMd": "Сначала найдём вероятность того, что не произойдёт ни одно:\n$$\nP(\\bar A\\cap\\bar B)=0.2\\cdot 0.3=0.06.\n$$\nТогда искомая вероятность:\n$$\n1-0.06=0.94.\n$$\n\n**Ответ:** 0.94.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-two-lamps-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "0.81",
+      "statementMd": "Вероятность исправной работы каждой из двух независимых ламп равна $0.9$. Найдите вероятность того, что обе лампы исправны.",
+      "solutionMd": "$$\nP=0.9\\cdot 0.9=0.81.\n$$\n\n**Ответ:** 0.81.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-two-misses-01",
+      "taskNumber": 4,
+      "difficulty": "basic",
+      "answerType": "decimal",
+      "correctAnswer": "0.16",
+      "statementMd": "Стрелок попадает в цель с вероятностью $0.6$. Найдите вероятность того, что при двух независимых выстрелах он оба раза промахнётся.",
+      "solutionMd": "Вероятность промаха равна $1-0.6=0.4$. Тогда\n$$\nP=0.4\\cdot 0.4=0.16.\n$$\n\n**Ответ:** 0.16.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-neither-01",
+      "taskNumber": 4,
+      "difficulty": "advanced",
+      "answerType": "decimal",
+      "correctAnswer": "0.3",
+      "statementMd": "События $A$ и $B$ независимы, $P(A)=0.5$, $P(B)=0.4$. Найдите вероятность того, что не произойдёт ни одно из них.",
+      "solutionMd": "$$\nP(\\bar A\\cap\\bar B)=(1-0.5)(1-0.4)=0.5\\cdot 0.6=0.3.\n$$\n\n**Ответ:** 0.3.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-three-coins-01",
+      "taskNumber": 4,
+      "difficulty": "advanced",
+      "answerType": "decimal",
+      "correctAnswer": "0.875",
+      "statementMd": "Монету бросают трижды. Найдите вероятность того, что хотя бы один раз выпадет орёл.",
+      "solutionMd": "Вероятность того, что орла не будет ни разу, равна $\\left(\\frac{1}{2}\\right)^3=\\frac{1}{8}$. Тогда\n$$\nP=1-\\frac{1}{8}=0.875.\n$$\n\n**Ответ:** 0.875.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    },
+    {
+      "slug": "probability-two-red-cards-01",
+      "taskNumber": 4,
+      "difficulty": "advanced",
+      "answerType": "decimal",
+      "correctAnswer": "0.1",
+      "statementMd": "В коробке $2$ красных и $3$ синих карточки. Наугад достают две карточки без возвращения. Найдите вероятность того, что обе окажутся красными.",
+      "solutionMd": "$$\nP=\\frac{2}{5}\\cdot\\frac{1}{4}=\\frac{1}{10}=0.1.\n$$\n\n**Ответ:** 0.1.",
+      "source": "Авторская тренировочная задача, составлена по структуре ЕГЭ",
+      "isPublished": true,
+      "topics": [
+        {
+          "slug": "probability",
+          "isPrimary": true
+        }
+      ]
+    }
+  ]
+}

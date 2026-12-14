@@ -2,7 +2,7 @@
   "tasks": [
     {
       "slug": "trig-double-angle-01",
-      "taskNumber": 7,
+      "taskNumber": 6,
       "difficulty": "basic",
       "statementMd": "Найдите $10\\sin 2\\alpha$, если $\\sin\\alpha=0{,}8$ и $\\alpha$ — угол первой четверти.",
       "answerType": "decimal",
@@ -23,7 +23,7 @@
     },
     {
       "slug": "trig-tangent-sign-01",
-      "taskNumber": 7,
+      "taskNumber": 6,
       "difficulty": "basic",
       "statementMd": "Найдите $12\\operatorname{tg}\\alpha$, если $\\sin\\alpha=-\\frac{5}{13}$ и $\\alpha\\in\\left(\\pi;\\frac{3\\pi}{2}\\right)$.",
       "answerType": "integer",
@@ -107,7 +107,7 @@
     },
     {
       "slug": "trig-double-angle-02",
-      "taskNumber": 7,
+      "taskNumber": 6,
       "difficulty": "expert",
       "statementMd": "Найдите $16\\sin^2 x$, если $\\cos 2x=0{,}5$.",
       "answerType": "integer",
@@ -128,7 +128,7 @@
     },
     {
       "slug": "trig-cos-double-01",
-      "taskNumber": 7,
+      "taskNumber": 6,
       "difficulty": "basic",
       "statementMd": "Найдите $\\cos 2\\alpha$, если $\\sin\\alpha=0{,}6$.",
       "answerType": "decimal",
@@ -149,7 +149,7 @@
     },
     {
       "slug": "trig-expression-value-01",
-      "taskNumber": 7,
+      "taskNumber": 6,
       "difficulty": "basic",
       "statementMd": "Найдите значение выражения $\\dfrac{4\\sin 30^\\circ}{\\cos 60^\\circ}$.",
       "answerType": "integer",
@@ -170,7 +170,7 @@
     },
     {
       "slug": "trig-log-expression-01",
-      "taskNumber": 7,
+      "taskNumber": 6,
       "difficulty": "basic",
       "statementMd": "Найдите значение выражения $\\log_3 54-\\log_3 2$.",
       "answerType": "integer",
@@ -191,7 +191,7 @@
     },
     {
       "slug": "trig-log-power-01",
-      "taskNumber": 7,
+      "taskNumber": 6,
       "difficulty": "advanced",
       "statementMd": "Найдите значение выражения $5^{2+\\log_5 3}$.",
       "answerType": "integer",

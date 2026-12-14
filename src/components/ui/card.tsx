@@ -4,7 +4,12 @@ import { cn } from '@/lib/utils'
 export function Card({ className, ...props }: ComponentProps<'div'>) {
   return (
     <div
-      className={cn('bg-card text-card-foreground rounded-xl border shadow-sm', className)}
+      className={cn(
+        'bg-card text-card-foreground relative rounded-2xl border border-white/10',
+        'bg-gradient-to-b from-white/[0.045] via-transparent to-transparent',
+        'shadow-[0_24px_60px_-38px_rgba(0,0,0,0.9)]',
+        className,
+      )}
       {...props}
     />
   )

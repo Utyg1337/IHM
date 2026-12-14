@@ -9,6 +9,7 @@ import { PageSkeleton } from '@/components/common/Skeletons'
 import { ErrorState } from '@/components/common/ErrorState'
 import { EmptyState } from '@/components/common/EmptyState'
 import { RichText } from '@/components/content/RichText'
+import { DraftPanel } from '@/features/draft/DraftPanel'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -179,10 +180,10 @@ function PracticeSessionView({ sessionId }: { sessionId: string }) {
       </div>
 
       {session.status === 'completed' ? (
-        <Card className="border-emerald-200 bg-emerald-50/60 dark:border-emerald-900/40 dark:bg-emerald-950/20">
+        <Card className="border-emerald-400/25 bg-[linear-gradient(140deg,rgba(52,211,153,0.12),rgba(13,23,48,0.9))]">
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
-              <CheckCircle2 className="size-5 text-emerald-600" aria-hidden="true" />
+              <CheckCircle2 className="size-5 text-emerald-300" aria-hidden="true" />
               Сессия завершена
             </CardTitle>
             <CardDescription>
@@ -263,7 +264,10 @@ function SessionProgress({ session }: { session: PracticeSession }) {
         aria-valuenow={session.solvedCount}
         aria-label="Прогресс тренировки"
       >
-        <div className="h-full bg-emerald-500 transition-all" style={{ width: `${percent}%` }} />
+        <div
+          className="h-full bg-[linear-gradient(90deg,#34d399,#38d6ff)] transition-all"
+          style={{ width: `${percent}%` }}
+        />
       </div>
     </div>
   )
@@ -293,7 +297,7 @@ function TaskNavigator({
               isActive && 'ring-2 ring-ring ring-offset-1',
               task.isCorrect &&
                 !isActive &&
-                'border-emerald-300 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 hover:text-emerald-800 dark:border-emerald-900/50 dark:bg-emerald-950/30 dark:text-emerald-300',
+                'border-emerald-400/30 bg-emerald-400/10 text-emerald-300 hover:bg-emerald-400/15 hover:text-emerald-200',
             )}
             aria-current={isActive ? 'step' : undefined}
             aria-label={`Задание ${task.position}${task.isCorrect ? ', решено' : ''}`}
@@ -399,10 +403,10 @@ function PracticeTaskCard({
       </Card>
 
       {isSolved ? (
-        <Card className="border-emerald-200 dark:border-emerald-900/40">
+        <Card className="border-emerald-400/25">
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-base">
-              <CheckCircle2 className="size-5 text-emerald-600" aria-hidden="true" />
+              <CheckCircle2 className="size-5 text-emerald-300" aria-hidden="true" />
               Задание решено
             </CardTitle>
             <CardDescription>
@@ -413,9 +417,9 @@ function PracticeTaskCard({
           </CardHeader>
           <CardContent className="space-y-4">
             {correctAnswer ? (
-              <div className="rounded-lg border bg-emerald-50/50 p-4 text-sm dark:bg-emerald-950/20">
+              <div className="rounded-xl border border-emerald-400/25 bg-emerald-400/[0.08] p-4 text-sm">
                 Правильный ответ:{' '}
-                <span className="font-semibold">{correctAnswer}</span>
+                <span className="font-semibold text-emerald-200">{correctAnswer}</span>
               </div>
             ) : null}
             {solution ? (
@@ -474,9 +478,16 @@ function PracticeTaskCard({
                   </p>
                 ) : null}
               </div>
-              <Button type="submit" disabled={checkMutation.isPending}>
-                {checkMutation.isPending ? 'Проверяем…' : 'Проверить ответ'}
-              </Button>
+              <div className="flex flex-wrap gap-2">
+                <Button type="submit" disabled={checkMutation.isPending}>
+                  {checkMutation.isPending ? 'Проверяем…' : 'Проверить ответ'}
+                </Button>
+                <DraftPanel
+                  taskKey={`task:${task.slug}`}
+                  title={`Черновик · задание ${task.taskNumber}`}
+                  description="Лист сохранится автоматически и только для этого задания."
+                />
+              </div>
             </form>
 
             <div aria-live="polite" className="space-y-3">
@@ -485,12 +496,12 @@ function PracticeTaskCard({
               ) : null}
 
               {result && !result.isCorrect ? (
-                <div className="flex items-start gap-2 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800 dark:border-red-900/40 dark:bg-red-950/30 dark:text-red-200">
+                <div className="flex items-start gap-2 rounded-xl border border-red-400/25 bg-red-500/[0.08] p-3 text-sm text-red-200">
                   <XCircle className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
                   <div className="space-y-1">
                     <p>Ответ неверный. Проверьте вычисления и попробуйте снова.</p>
                     {!revealedAnswer && wrongAttempts < 3 ? (
-                      <p className="text-xs">
+                      <p className="text-xs text-red-200/75">
                         До показа ответа осталось попыток: {3 - wrongAttempts}.
                       </p>
                     ) : null}
@@ -511,7 +522,7 @@ function PracticeTaskCard({
               ) : null}
 
               {revealedAnswer ? (
-                <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900 dark:border-amber-900/40 dark:bg-amber-950/30 dark:text-amber-200">
+                <div className="rounded-xl border border-amber-400/25 bg-amber-400/[0.08] p-3 text-sm text-amber-200">
                   <p>
                     Правильный ответ:{' '}
                     <span className="font-semibold">{revealedAnswer}</span>

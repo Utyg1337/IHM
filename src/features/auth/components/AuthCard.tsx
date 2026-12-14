@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react'
+import { Link } from 'react-router-dom'
+import { BrandLogo } from '@/components/brand/BrandLogo'
 import {
   Card,
   CardContent,
@@ -17,7 +19,12 @@ type AuthCardProps = {
 /** Единая рамка для страниц входа, регистрации и восстановления пароля. */
 export function AuthCard({ title, description, children, footer }: AuthCardProps) {
   return (
-    <div className="mx-auto w-full max-w-md px-4 py-12">
+    <div className="mx-auto w-full max-w-md px-4 py-10 sm:py-12">
+      <div className="mb-6 flex justify-center">
+        <Link to="/" className="rounded-xl transition-opacity hover:opacity-90">
+          <BrandLogo className="h-14 w-auto sm:h-16" />
+        </Link>
+      </div>
       <Card>
         <CardHeader className="space-y-1.5">
           <h1 className="text-2xl leading-none font-semibold tracking-tight">{title}</h1>

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
-import { GraduationCap, Menu, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
+import { BrandLogo } from '@/components/brand/BrandLogo'
 import { cn } from '@/lib/utils'
 import { HeaderAuth, MobileAuthLinks } from '@/features/auth/components/HeaderAuth'
 import { PRIMARY_NAV } from './nav-items'
@@ -21,17 +22,15 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-white/[0.08] bg-[#080d1c]/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center gap-3 px-4">
-        <Link to="/" className="group flex items-center gap-2.5 font-semibold">
-          <span className="relative flex size-9 items-center justify-center rounded-xl border border-white/10 bg-[linear-gradient(135deg,#2d4ea8,#6d4bc4)] shadow-[0_8px_24px_-10px_rgba(90,110,255,0.9)]">
-            <GraduationCap className="size-5 text-white" aria-hidden="true" />
-            <span className="absolute inset-0 rounded-xl bg-white/10 opacity-0 transition-opacity group-hover:opacity-100" />
-          </span>
-          <span className="text-base tracking-tight sm:text-lg">
-            ЕГЭ <span className="text-muted-foreground hidden font-normal sm:inline">Математика</span>
-          </span>
+        <Link
+          to="/"
+          aria-label="I Hate Math — на главную"
+          className="group flex shrink-0 items-center rounded-lg transition-opacity hover:opacity-90"
+        >
+          <BrandLogo className="h-11 w-auto sm:h-12" />
         </Link>
 
-        <nav aria-label="Основная навигация" className="ml-4 hidden items-center gap-0.5 md:flex">
+        <nav aria-label="Основная навигация" className="ml-3 hidden items-center gap-0.5 md:flex">
           {PRIMARY_NAV.map((item) => (
             <NavLink key={item.to} to={item.to} end={item.end} className={navLinkClass}>
               {item.label}

@@ -1,14 +1,38 @@
+const PARTICLES = Array.from({ length: 16 }, (_, index) => ({
+  left: `${(index * 17 + 9) % 100}%`,
+  delay: `${(index * 1.7) % 14}s`,
+  duration: `${16 + (index % 6) * 3.5}s`,
+  size: `${2 + (index % 3)}px`,
+}))
+
 /**
- * Многослойный фон приложения: световые пятна, сетка, абстрактные кривые
- * и геометрические фигуры. Все слои декоративные и не перехватывают события.
+ * Многослойный фон приложения: световые пятна, сетка, абстрактные кривые,
+ * геометрические фигуры и медленно поднимающиеся частицы.
+ * Все слои декоративные и не перехватывают события.
  */
 export function AppBackground() {
   return (
     <div className="space-backdrop" aria-hidden="true">
+      <div className="space-backdrop__aurora" />
       <div className="space-backdrop__grid" />
       <div className="space-backdrop__glow space-backdrop__glow--blue" />
       <div className="space-backdrop__glow space-backdrop__glow--violet" />
       <div className="space-backdrop__glow space-backdrop__glow--cyan" />
+      <div className="space-backdrop__particles">
+        {PARTICLES.map((particle, index) => (
+          <span
+            key={index}
+            className="space-backdrop__particle"
+            style={{
+              left: particle.left,
+              width: particle.size,
+              height: particle.size,
+              animationDelay: particle.delay,
+              animationDuration: particle.duration,
+            }}
+          />
+        ))}
+      </div>
 
       <svg
         className="space-backdrop__curves"

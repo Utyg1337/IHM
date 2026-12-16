@@ -27,7 +27,7 @@ export function Header() {
           aria-label="I Hate Math — на главную"
           className="group flex shrink-0 items-center rounded-lg transition-opacity hover:opacity-90"
         >
-          <BrandLogo className="h-11 w-auto sm:h-12" />
+          <BrandLogo className="h-12 w-auto sm:h-[3.25rem]" />
         </Link>
 
         <nav aria-label="Основная навигация" className="ml-3 hidden items-center gap-0.5 md:flex">

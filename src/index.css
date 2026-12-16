@@ -252,15 +252,36 @@
     pointer-events: none;
   }
 
+  .space-backdrop__aurora {
+    position: absolute;
+    inset: -30%;
+    background:
+      radial-gradient(ellipse 40% 34% at 24% 28%, rgb(79 124 255 / 24%), transparent 70%),
+      radial-gradient(ellipse 36% 30% at 78% 24%, rgb(155 108 255 / 20%), transparent 72%),
+      radial-gradient(ellipse 42% 28% at 58% 82%, rgb(56 214 255 / 12%), transparent 70%);
+    filter: blur(30px);
+    opacity: 0.75;
+    animation: aurora-drift 34s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+
   .space-backdrop__grid {
     position: absolute;
     inset: -10%;
+    mask-image: radial-gradient(ellipse 75% 60% at 50% 0%, black 10%, transparent 72%);
+    opacity: 0.7;
+  }
+
+  .space-backdrop__grid::before {
+    content: '';
+    position: absolute;
+    inset: -56px;
     background-image:
       linear-gradient(to right, rgb(148 170 255 / 5%) 1px, transparent 1px),
       linear-gradient(to bottom, rgb(148 170 255 / 5%) 1px, transparent 1px);
     background-size: 56px 56px;
-    mask-image: radial-gradient(ellipse 75% 60% at 50% 0%, black 10%, transparent 72%);
-    opacity: 0.7;
+    animation: grid-pan 36s linear infinite;
+    will-change: transform;
   }
 
   .space-backdrop__glow {
@@ -305,12 +326,36 @@
     width: 100%;
     height: 100%;
     opacity: 0.5;
+    animation: backdrop-float 28s ease-in-out infinite alternate;
+    will-change: transform;
   }
 
   .space-backdrop__shapes {
     position: absolute;
     inset: 0;
     opacity: 0.4;
+    animation: shapes-drift 24s ease-in-out infinite alternate-reverse;
+    will-change: transform;
+  }
+
+  .space-backdrop__particles {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .space-backdrop__particle {
+    position: absolute;
+    bottom: -4vh;
+    display: block;
+    border-radius: 9999px;
+    background: #7c9cff;
+    box-shadow: 0 0 10px rgb(124 156 255 / 55%);
+    opacity: 0;
+    animation-name: particle-rise;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    will-change: transform, opacity;
   }
 
   .glass-panel {
@@ -435,6 +480,62 @@
   }
 }
 
+@keyframes aurora-drift {
+  0% {
+    transform: translate3d(-3%, -2%, 0) rotate(-2deg) scale(1);
+  }
+  50% {
+    transform: translate3d(2%, 1%, 0) rotate(1.5deg) scale(1.05);
+  }
+  100% {
+    transform: translate3d(4%, -1%, 0) rotate(3deg) scale(1.02);
+  }
+}
+
+@keyframes grid-pan {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(56px, 56px, 0);
+  }
+}
+
+@keyframes backdrop-float {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-1.5%, 1.2%, 0) scale(1.03);
+  }
+}
+
+@keyframes shapes-drift {
+  from {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  to {
+    transform: translate3d(1.6%, -1.4%, 0) rotate(1.8deg);
+  }
+}
+
+@keyframes particle-rise {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.5;
+  }
+  78% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(24px, -112vh, 0);
+    opacity: 0;
+  }
+}
+
 @keyframes blitz-correct {
   0% {
     transform: translate3d(0, 0, 0) scale(1);
@@ -494,9 +595,19 @@
   }
 
   .space-backdrop__glow,
+  .space-backdrop__aurora,
+  .space-backdrop__grid,
+  .space-backdrop__grid::before,
+  .space-backdrop__curves,
+  .space-backdrop__shapes,
+  .space-backdrop__particle,
   .blitz-card--correct,
   .blitz-card--wrong {
     animation: none !important;
+  }
+
+  .space-backdrop__particles {
+    display: none;
   }
 
   .blitz-card--correct {
